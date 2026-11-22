@@ -30,7 +30,7 @@ jobs:
         run: |
           set +e
           for s in snapshots/*/; do python -m auditor run "$s"; echo "code de sortie $?"; done
-      - name: Autres villes : archivage et recalcul de chaque relevé archivé
+      - name: "Autres villes : archivage et recalcul de chaque relevé archivé"
         run: |
           set +e
           for v in cannes antibes cagnes-sur-mer menton grasse; do

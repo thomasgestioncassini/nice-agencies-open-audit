@@ -58,7 +58,7 @@ jobs:
             [ "$RECALCULER" != "true" ] && grep -ls "\"snapshot\": \"snapshots/${d}\"" reports/*/manifest.json >/dev/null 2>&1 && continue
             python -m auditor run "$s"; echo "code de sortie $?"
           done
-      - name: Autres villes (Cannes, Antibes, Cagnes-sur-Mer, Menton, Grasse) : archivage et recalcul, sans tirage ni IA
+      - name: "Autres villes (Cannes, Antibes, Cagnes-sur-Mer, Menton, Grasse) : archivage et recalcul, sans tirage ni IA"
         env:
           RECALCULER: ${{ inputs.recalculer }}
         run: |
