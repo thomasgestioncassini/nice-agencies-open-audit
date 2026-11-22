@@ -100,3 +100,47 @@ class EngagementsDesVilles(unittest.TestCase):
         eng = C.engagements_from_github('2026-11-23', deadline, get)
         self.assertEqual(list(eng), ['2026-11-23'])
         self.assertEqual(eng['2026-11-23']['sha256'], 'a' * 64)
+        eng = C.engagements_from_github('2026-11-23', deadline, get, ville='cannes')
+        self.assertEqual(list(eng), ['cannes/2026-11-23'])
+        self.assertEqual(eng['cannes/2026-11-23']['sha256'], 'b' * 64)
+        self.assertEqual(C.engagements_from_github('2026-11-23', deadline, get, ville='grasse'), {})
+
+
+@needs_snapshot
+class ExamenParLesIADesVilles(unittest.TestCase):
+    """Examen par deux IA SIMULÉES (aucun appel réel) d'un relevé de ville : mandat v3, ville dans le paquet, tirage sans
+    agence de l'éditeur."""
+
+    def test_paquet_et_mandat_de_la_ville(self):
+        from auditor import aiaudit
+        from auditor.budget import Ledger
+        from auditor.sampling import select
+        from tests.test_ai_audit import MODELS, Recorder, output
+        tmp, d = restored(latest_snapshot())
+        out, broot = Path(tempfile.mkdtemp()), Path(tempfile.mkdtemp())
+        try:
+            cfg = method_for(d)
+            res = recalculate(d, cfg)
+            sources = {r['agence']: r for r in read_csv(d / 'sources-agences.csv')}
+            sample = select([a for a in read_csv(d / 'agences.csv') if a['agence'] not in ('immovendu', 'gestion-cassini')],
+                            {}, {'sampling': {**POLICY['sampling']}}, 'ab' * 32)
+            self.assertNotIn('editeur', sample['agencies'].values())
+            self.assertEqual(len(sample['agencies']), POLICY['sampling']['random_sample_size'])
+            ctx = {'ville': 'cannes', 'site_url': 'https://meilleures-agences-immo-cotedazur.fr/cannes/', 'recalc': res,
+                   'cfg': cfg, 'publisher': [], 'date_releve': '2026-11-23', 'sources': sources, 'criteria': {},
+                   'sampling': sample, 'statuses': {'calculs_reproduction': 'conforme'}, 'findings': [],
+                   'interpretations': [], 'calc_summary': {}, 'text_effects': {}}
+            mandate = (ROOT / 'config' / 'mandate-v3-villes.md').read_text(encoding='utf-8')
+            a, b = Recorder(output([])), Recorder(output([]))
+            reg = lambda url: json.dumps({'results': []})
+            ai = aiaudit.run(ctx, out, MODELS, mandate, Ledger(broot, MODELS, '2026-11'), 'test', {'A': a, 'B': b},
+                             registry_get=reg, site_fetcher=lambda url: {'url': url, 'status': 'lu', 'text': 'x'})
+            self.assertIn('autre que Nice', a.calls[0]['system'])
+            self.assertIn('"ville":"Cannes"', a.calls[0]['user'])
+            self.assertIn('/cannes/', a.calls[0]['user'])
+            self.assertNotIn('comparateur_gestion', a.calls[0]['user'])
+            self.assertIn(ai['ai_status'], ('complet', 'incomplet'))
+        finally:
+            tmp.cleanup()
+            shutil.rmtree(out, ignore_errors=True)
+            shutil.rmtree(broot, ignore_errors=True)

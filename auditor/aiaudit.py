@@ -33,7 +33,10 @@ def build_package(ctx: dict, max_site_text: int = 6000) -> dict:
     pub = ctx['publisher']
     rec = ctx['recalc']['agencies']
     return {
-        'classement': {'site': 'https://meilleure-agence-nice.fr', 'date_releve': ctx['date_releve'],
+        'classement': {'site': ctx.get('site_url') or 'https://meilleures-agences-immo-cotedazur.fr/',
+                       'ville': {None: 'Nice', 'cannes': 'Cannes', 'antibes': 'Antibes', 'cagnes-sur-mer': 'Cagnes-sur-Mer',
+                                 'menton': 'Menton', 'grasse': 'Grasse'}.get(ctx.get('ville'), ctx.get('ville')),
+                       'date_releve': ctx['date_releve'],
                        'methode': {'version': ctx['cfg']['version'], 'poids': ctx['cfg']['weights'],
                                    'nombre_criteres': ctx['cfg']['criteria_count'], 'texte_public': ctx['cfg']['source']},
                        'agences_classees': len(rec), 'editeur': 'SARL GESTION CASSINI', 'agences_editeur': pub},
@@ -66,9 +69,9 @@ def gestion_section(ctx: dict) -> dict:
                                         'avis_comptes_publies', 'semestres_actifs_publies')}
     ev = sorted((a for a in ag if a['groupe_publie'] == 'évaluée'), key=lambda a: int(a['rang_publie']))
     pe = sorted((a for a in ag if a['groupe_publie'] == 'peu évaluée'), key=lambda a: int(a['rang_indicatif_publie']))
-    return {'site': 'https://meilleure-agence-nice.fr/gestion-locative-nice/',
+    return {'site': 'https://meilleures-agences-immo-cotedazur.fr/gestion-locative-nice/',
             'methode': {'version': params.get('version_methode'), 'poids': params.get('poids'),
-                        'texte_public': 'https://meilleure-agence-nice.fr/methode/gestion-locative/',
+                        'texte_public': 'https://meilleures-agences-immo-cotedazur.fr/methode/gestion-locative/',
                         'seuils_groupe_evaluee': {'avis': params.get('evaluee_avis_min'), 'semestres': params.get('evaluee_semestres_min')}},
             'recalcul_deterministe': {k: g.get(k) for k in ('status', 'examined', 'divergent', 'm_ref', 'm_ref_publie', 'groups')},
             'agences_evaluees': [keep(a) for a in ev],

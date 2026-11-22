@@ -58,13 +58,21 @@ jobs:
             [ "$RECALCULER" != "true" ] && grep -ls "\"snapshot\": \"snapshots/${d}\"" reports/*/manifest.json >/dev/null 2>&1 && continue
             python -m auditor run "$s"; echo "code de sortie $?"
           done
-      - name: "Autres villes (Cannes, Antibes, Cagnes-sur-Mer, Menton, Grasse) : archivage et recalcul, sans tirage ni IA"
+      - name: "Autres villes (Cannes, Antibes, Cagnes-sur-Mer, Menton, Grasse) : archivage, tirage et recalcul"
         env:
           RECALCULER: ${{ inputs.recalculer }}
+          GITHUB_TOKEN: ${{ github.token }}
         run: |
           set +e
           for v in cannes antibes cagnes-sur-mer menton grasse; do
             python -m auditor fetch --ville "$v"; echo "$v : code de sortie $?"
+            # tirage drand du même tour que Nice, un seul par date de relevé, engagement prouvé par GitHub
+            for s in snapshots-villes/$v/*/; do
+              [ -d "$s" ] || continue
+              d=$(basename "$s" | cut -c1-10)
+              ls snapshots-villes/$v/${d}*/draw.json >/dev/null 2>&1 && continue
+              python -m auditor draw "$s"; echo "$v : tirage, code de sortie $?"
+            done
             for s in snapshots-villes/$v/*/; do
               [ -d "$s" ] || continue
               d=$(basename "$s")

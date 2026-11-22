@@ -100,7 +100,7 @@ def cmd_fetch(args) -> int:
         run = os.environ.get('GITHUB_RUN_ID')
         manifest = {'date_releve': date, 'ville': ville or 'nice', 'fetch': got, 'inputs': archived, 'archived_utc':
                     dt.datetime.fromtimestamp(archived_at, dt.timezone.utc).isoformat(timespec='seconds'),
-                    'draw_planned': None if ville else {'utc': dt.datetime.fromtimestamp(dts, dt.timezone.utc).isoformat(timespec='seconds'),
+                    'draw_planned': {'utc': dt.datetime.fromtimestamp(dts, dt.timezone.utc).isoformat(timespec='seconds'),
                                      'drand_round': round_at(dts), 'rule': 'premier mardi 06:00 UTC après la date du relevé'},
                     'archive_run': ({'id': run, 'url': f"{os.environ.get('GITHUB_SERVER_URL')}/"
                                      f"{os.environ.get('GITHUB_REPOSITORY')}/actions/runs/{run}"} if run else None),
@@ -140,17 +140,19 @@ def cmd_draw(args) -> int:
     snap = Path(args.snapshot).resolve()
     man = json.loads((snap / 'manifest.json').read_text(encoding='utf-8'))
     date, plan = man['date_releve'], planned_draw(man)
+    ville = ville_of(snap)
+    prefix = f'{ville}/' if ville else ''        # nom des relevés des autres villes dans les lignes ENGAGEMENT
     deadline = dt.datetime.fromisoformat(plan['utc']).timestamp()
     if time.time() < deadline:
         print(f"tirage pas encore possible : échéance {plan['utc']} (tour {plan['drand_round']})")
         return 4
     # 1. Les candidats viennent de GitHub (toutes les exécutions d'archivage réussies avant l'échéance), pas du dépôt
     try:
-        engaged = engagements_from_github(date, deadline)
+        engaged = engagements_from_github(date, deadline, ville=ville)
     except Exception as e:                    # noqa: BLE001 — sans liste GitHub, pas de tirage
         print(f'liste des engagements GitHub indisponible ({type(e).__name__}: {e}) : pas de tirage')
         return 6
-    local = {m['_dir'].name: F.sha256(m['_dir'] / 'manifest.json') for m in all_manifests() if m['date_releve'] == date}
+    local = {prefix + m['_dir'].name: F.sha256(m['_dir'] / 'manifest.json') for m in all_manifests(snap.parent) if m['date_releve'] == date}
     candidates, refusal = evaluate(engaged, local, deadline)
     if refusal:
         dump(snap / 'draw-refus.json', {'planned': plan, 'candidates': candidates, 'refusal': refusal})
@@ -164,11 +166,16 @@ def cmd_draw(args) -> int:
         return 6
     b = fetch_beacon(plan['drand_round'])
     errs = check_beacon(b, plan['drand_round'])
-    dump(ROOT / 'snapshots' / chosen / 'draw.json', {
+    dump(snap.parent / chosen.removeprefix(prefix) / 'draw.json', {
         'planned': plan, 'committed_snapshot': chosen, 'candidates': candidates, 'beacon': b,
         'checks_errors': errs, 'bls_signature_verified': not errs})
     print(f'relevé engagé : {chosen} · ' + ('balise authentifiée' if not errs else 'balise REFUSÉE : ' + '; '.join(errs)))
     return 0 if not errs else 5
+
+
+def ville_of(snap: Path) -> str | None:
+    """Ville d'un relevé : None pour Nice (snapshots/), sinon le nom du dossier dans snapshots-villes/."""
+    return snap.parent.name if snap.parent.parent.resolve() == SNAP_VILLES.resolve() else None
 
 
 def previous_snapshot(snap: Path):
@@ -198,7 +205,7 @@ def cmd_run(args) -> int:
         snap_manifest = F.restore(snap, data)
         cfg = method_for(data)
         # ville du relevé : Nice (snapshots/) ou une autre ville (snapshots-villes/<ville>/)
-        ville = snap.parent.name if snap.parent.parent.resolve() == SNAP_VILLES.resolve() else None
+        ville = ville_of(snap)
         publisher = policy['sampling']['publisher_agencies']
         prev = previous_snapshot(snap)
         prev_dir = None
@@ -227,11 +234,9 @@ def cmd_run(args) -> int:
         plan = planned_draw(snap_manifest)
         sampling = {'status': 'en_attente', 'planned': plan}
         draw_file = snap / 'draw.json'
-        sibling = [m for m in all_manifests() if m['date_releve'] == snap_manifest['date_releve']
+        sibling = [m for m in all_manifests(snap.parent) if m['date_releve'] == snap_manifest['date_releve']
                    and (m['_dir'] / 'draw.json').exists() and m['_dir'].resolve() != snap]
-        if ville:   # pas de tirage au sort pour les autres villes tant que leur examen par les deux IA n'est pas ouvert
-            sampling = {'status': 'non_prevu', 'reason': 'autre ville que Nice : recalcul seul, sans tirage ni examen par les IA'}
-        elif sibling:
+        if sibling:
             sampling.update(status='non_engage', committed_snapshot=sibling[0]['_dir'].name)
         elif draw_file.exists():
             draw = json.loads(draw_file.read_text(encoding='utf-8'))
@@ -279,15 +284,17 @@ def cmd_run(args) -> int:
         out = ROOT / 'reports' / rid if not args.out else Path(args.out)
         out.mkdir(parents=True, exist_ok=True)
         ai = None
-        if getattr(args, 'ia', False) and res is not None and not ville:
+        if getattr(args, 'ia', False) and res is not None:
             from . import aiaudit
             from .budget import Ledger
             models = json.loads((ROOT / 'config' / 'ai-models.json').read_text(encoding='utf-8'))
-            mandate = (ROOT / 'config' / 'mandate-v2.md').read_text(encoding='utf-8')
+            # autres villes : mandat v3 (ville indiquée dans le paquet, sans agence de l'éditeur ni comparateur gestion)
+            mandate = (ROOT / 'config' / ('mandate-v3-villes.md' if ville else 'mandate-v2.md')).read_text(encoding='utf-8')
             crit = {}
             for r in read_csv(data / 'criteres-sites.csv'):
                 crit.setdefault(r['agence'], []).append({**r, 'date_observation': r.get('date_observation', '')})
-            ctx = {'recalc': res, 'cfg': cfg, 'publisher': publisher, 'date_releve': snap_manifest['date_releve'],
+            ctx = {'ville': ville, 'site_url': TARGET + (f'/{ville}/' if ville else '/'),
+                   'recalc': res, 'cfg': cfg, 'publisher': publisher, 'date_releve': snap_manifest['date_releve'],
                    'sources': sources, 'criteria': crit, 'sampling': sampling if sampling.get('status') == 'tire' else None,
                    'statuses': st, 'findings': val['findings'], 'interpretations': interp,
                    'calc_summary': {k: v for k, v in cmp_.items() if k in ('examined', 'notes', 'ranks_divergent', 'm_ref')},

@@ -17,6 +17,11 @@ on:
         description: "Dossier du relevé à auditer (mode audit), par exemple 2026-11-15_121239"
         type: string
         default: '2026-11-15_121239'
+      ville:
+        description: "Ville du relevé (mode audit) : nice = snapshots/, sinon snapshots-villes/<ville>/"
+        type: choice
+        options: [nice, cannes, antibes, cagnes-sur-mer, menton, grasse]
+        default: nice
 
 permissions:
   contents: write
@@ -30,13 +35,14 @@ concurrency:
 jobs:
   audit:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
       - name: Mode et relevé
         env:
           MODE_IN: ${{ inputs.mode }}
           RELEVE_IN: ${{ inputs.releve }}
+          VILLE_IN: ${{ inputs.ville }}
         run: |
           if [ "${{ github.event_name }}" = "schedule" ]; then
             if [ "$(date -u +%-d)" -gt 7 ]; then echo "MODE=aucun" >> "$GITHUB_ENV"; echo "Pas le premier mardi du mois : aucun audit."; exit 0; fi
@@ -45,9 +51,9 @@ jobs:
             D=$(echo "$R" | cut -c1-10)
             LIM=$(date -u -d '3 days ago' +%F)
             if [ -z "$R" ] || [ "$D" \< "$LIM" ]; then echo "::error::aucun relevé tiré au sort cette semaine (dernier : ${R:-aucun}) : audit mensuel impossible"; exit 1; fi
-            echo "MODE=audit" >> "$GITHUB_ENV"; echo "RELEVE=$R" >> "$GITHUB_ENV"; echo "Audit mensuel du relevé $R"
+            echo "MODE=audit" >> "$GITHUB_ENV"; echo "RELEVE=$R" >> "$GITHUB_ENV"; echo "VILLE=nice" >> "$GITHUB_ENV"; echo "Audit mensuel du relevé $R"
           else
-            echo "MODE=$MODE_IN" >> "$GITHUB_ENV"; echo "RELEVE=$RELEVE_IN" >> "$GITHUB_ENV"
+            echo "MODE=$MODE_IN" >> "$GITHUB_ENV"; echo "RELEVE=$RELEVE_IN" >> "$GITHUB_ENV"; echo "VILLE=${VILLE_IN:-nice}" >> "$GITHUB_ENV"
           fi
       - uses: actions/setup-python@v5
         with:
@@ -71,9 +77,24 @@ jobs:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
-          case "$RELEVE" in *[!A-Za-z0-9_-]*) echo "nom de relevé invalide"; exit 1;; esac
+          case "$RELEVE$VILLE" in *[!A-Za-z0-9_-]*) echo "nom de relevé ou de ville invalide"; exit 1;; esac
           set +e
-          python -m auditor run "snapshots/$RELEVE" --ia; echo "code de sortie $?"
+          if [ "$VILLE" = "nice" ]; then S="snapshots/$RELEVE"; else S="snapshots-villes/$VILLE/$RELEVE"; fi
+          python -m auditor run "$S" --ia; echo "code de sortie $?"
+      - name: Audit mensuel des autres villes (Cannes, Antibes, Cagnes-sur-Mer, Menton, Grasse) par les deux IA
+        if: ${{ env.MODE == 'audit' && github.event_name == 'schedule' }}
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          set +e
+          LIM=$(date -u -d '3 days ago' +%F)
+          for v in cannes antibes cagnes-sur-mer menton grasse; do
+            R=$(ls -d snapshots-villes/$v/*/ 2>/dev/null | while read s; do [ -f "$s/draw.json" ] && basename "$s"; done | tail -1)
+            D=$(echo "$R" | cut -c1-10)
+            if [ -z "$R" ] || [ "$D" \< "$LIM" ]; then echo "::error::$v : aucun relevé tiré au sort cette semaine (dernier : ${R:-aucun})"; continue; fi
+            python -m auditor run "snapshots-villes/$v/$R" --ia; echo "$v : code de sortie $?"
+          done
       - name: Vérification des empreintes
         # les rapports canari (test de bout en bout des IA) n'ont pas de manifeste : ils sont signalés, pas vérifiés
         run: |

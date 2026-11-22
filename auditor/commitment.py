@@ -61,7 +61,7 @@ def check_proof(proof: dict, snapshot_name: str, manifest_sha256: str, deadline_
     return errs
 
 
-def engagements_from_github(date_releve: str, deadline_ts: float, get=_get) -> dict:
+def engagements_from_github(date_releve: str, deadline_ts: float, get=_get, ville: str | None = None) -> dict:
     """Liste, depuis GitHub et non depuis le dépôt, tous les relevés de cette date engagés avant l'échéance : chaque
     exécution réussie du workflow d'archivage terminée avant l'échéance, et chaque ligne ENGAGEMENT de son journal.
     Renvoie {nom du relevé: {'sha256': ..., 'proof': ...}}. Un relevé ainsi engagé mais absent du dépôt, ou différent,
@@ -81,7 +81,9 @@ def engagements_from_github(date_releve: str, deadline_ts: float, get=_get) -> d
                     name, sha = parts[2], parts[parts.index('manifeste') + 1]
                 except (IndexError, ValueError):
                     continue
-                if name[:10] == date_releve:
+                # autres villes : relevés nommés « cannes/2026-11-23 » ; Nice : « 2026-11-23 » (sans préfixe)
+                v, _, n = name.rpartition('/')
+                if (v or None) == ville and n[:10] == date_releve:
                     out[name] = {'sha256': sha, 'proof': proof}
         if len(runs) < 100:
             return out
