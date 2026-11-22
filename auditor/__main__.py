@@ -107,7 +107,10 @@ def cmd_fetch(args) -> int:
                     'auditor_code': code_version()}
         dump(snap / 'manifest.json', manifest)
         commit = F.sha256(snap / 'manifest.json')
-        line = f'ENGAGEMENT relevé {snap.name} · SHA-256 du manifeste {commit} · archivé {manifest["archived_utc"]}'
+        # relevé d'une autre ville : nom préfixé (« cannes/2026-11-23 »), pour ne jamais être pris pour le relevé de Nice
+        # de la même date dans la liste des engagements lue sur GitHub (commitment.engagements_from_github)
+        label = f'{ville}/{snap.name}' if ville else snap.name
+        line = f'ENGAGEMENT relevé {label} · SHA-256 du manifeste {commit} · archivé {manifest["archived_utc"]}'
         print(line)                           # journal d'exécution GitHub, horodaté par GitHub
         if os.environ.get('GITHUB_STEP_SUMMARY'):
             with open(os.environ['GITHUB_STEP_SUMMARY'], 'a', encoding='utf-8') as f:

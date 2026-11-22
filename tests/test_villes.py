@@ -76,3 +76,27 @@ class RelevesArchivesDesVilles(unittest.TestCase):
                 cmp_ = compare(d, recalculate(d, method_for(d)), POLICY)
                 self.assertEqual(cmp_['notes']['divergente'], 0)
                 self.assertEqual(cmp_['ranks_divergent'], 0)
+
+
+class EngagementsDesVilles(unittest.TestCase):
+    def test_ligne_d_une_ville_ignoree_pour_le_tirage_de_nice(self):
+        """Une ligne ENGAGEMENT d'une ville, dans la même exécution d'archivage, ne remplace pas le relevé de Nice."""
+        from auditor import commitment as C
+        logs = ('2026-11-23T05:31:00Z ENGAGEMENT relevé 2026-11-23 · SHA-256 du manifeste ' + 'a' * 64 + ' · archivé x\n'
+                '2026-11-23T05:32:00Z ENGAGEMENT relevé cannes/2026-11-23 · SHA-256 du manifeste ' + 'b' * 64 + ' · archivé x\n')
+        run = {'id': 1, 'updated_at': '2026-11-23T05:40:00Z', 'repository': {'full_name': C.REPO},
+               'path': C.WORKFLOW, 'conclusion': 'success', 'created_at': '2026-11-23T05:30:00Z', 'html_url': 'u'}
+
+        def get(url, raw=False):
+            if url.endswith('/logs'):
+                return logs
+            if '/jobs' in url:
+                return {'jobs': [{'id': 9}]}
+            if 'workflows/archive.yml/runs' in url:
+                return {'workflow_runs': [run]}
+            return run
+        import datetime as dt
+        deadline = dt.datetime(2026, 11, 24, 6, tzinfo=dt.timezone.utc).timestamp()
+        eng = C.engagements_from_github('2026-11-23', deadline, get)
+        self.assertEqual(list(eng), ['2026-11-23'])
+        self.assertEqual(eng['2026-11-23']['sha256'], 'a' * 64)
