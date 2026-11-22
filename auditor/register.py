@@ -11,6 +11,8 @@ import hashlib
 import json
 from pathlib import Path
 
+VILLE = {'nice': 'Nice', 'cannes': 'Cannes', 'antibes': 'Antibes', 'cagnes-sur-mer': 'Cagnes-sur-Mer', 'menton': 'Menton',
+         'grasse': 'Grasse'}
 LABEL = {'conforme': 'conforme', 'divergences': 'ÉCARTS', 'echec': 'ÉCHEC', 'non_execute': 'non exécuté',
          'non_verifie': 'non vérifié', 'complet': 'complet', 'incomplet': 'INCOMPLET'}
 
@@ -24,7 +26,7 @@ def entry(d: Path, attested: dict) -> dict:
     if rp.exists():
         r = json.loads(rp.read_text(encoding='utf-8'))
         st = r.get('statuses') or {}
-        e.update(releve=(r.get('snapshot') or '').split('/')[-1], genere_utc=r.get('generated_utc'),
+        e.update(ville=r.get('ville') or 'nice', releve=(r.get('snapshot') or '').split('/')[-1], genere_utc=r.get('generated_utc'),
                  methode=(r.get('method_version') or '').split(' (')[0], calculs=st.get('calculs_reproduction'),
                  dedoublonnage=st.get('dedoublonnage'), audit_ia=st.get('audit_ia'), erreur=bool(r.get('error')))
         if st.get('calculs_gestion'):
@@ -46,11 +48,11 @@ def build(root: Path) -> list[dict]:
          'certification du classement (docs/portee-et-limites.md).', '',
          f'{len(rows)} rapports, dont {sum(r["type"] == "audit des deux IA" for r in rows)} audits des deux IA et '
          f'{sum(bool(r.get("signature")) for r in rows)} avec attestation Sigstore.', '',
-         '| Rapport | Type | Relevé | Méthode | Calculs | Doublons | Gestion locative | Audit IA | Attestation |',
-         '|---|---|---|---|---|---|---|---|---|']
+         '| Rapport | Ville | Type | Relevé | Méthode | Calculs | Doublons | Gestion locative | Audit IA | Attestation |',
+         '|---|---|---|---|---|---|---|---|---|---|']
     f = lambda v: LABEL.get(v, v or '—')
     for r in reversed(rows):
-        L.append(f"| [{r['rapport']}](reports/{r['rapport']}/) | {r['type']} | {r.get('releve') or '—'} | {r.get('methode') or '—'} | "
+        L.append(f"| [{r['rapport']}](reports/{r['rapport']}/) | {VILLE.get(r.get('ville') or 'nice', r.get('ville'))} | {r['type']} | {r.get('releve') or '—'} | {r.get('methode') or '—'} | "
                  f"{f(r.get('calculs'))} | {f(r.get('dedoublonnage'))} | {f(r.get('calculs_gestion'))} | {f(r.get('audit_ia'))} | "
                  f"{'exécution ' + str(r['signature']) if r.get('signature') else '—'} |")
     (root / 'REGISTRE.md').write_text('\n'.join(L) + '\n', encoding='utf-8')

@@ -58,6 +58,20 @@ jobs:
             [ "$RECALCULER" != "true" ] && grep -ls "\"snapshot\": \"snapshots/${d}\"" reports/*/manifest.json >/dev/null 2>&1 && continue
             python -m auditor run "$s"; echo "code de sortie $?"
           done
+      - name: Autres villes (Cannes, Antibes, Cagnes-sur-Mer, Menton, Grasse) : archivage et recalcul, sans tirage ni IA
+        env:
+          RECALCULER: ${{ inputs.recalculer }}
+        run: |
+          set +e
+          for v in cannes antibes cagnes-sur-mer menton grasse; do
+            python -m auditor fetch --ville "$v"; echo "$v : code de sortie $?"
+            for s in snapshots-villes/$v/*/; do
+              [ -d "$s" ] || continue
+              d=$(basename "$s")
+              [ "$RECALCULER" != "true" ] && grep -ls "\"snapshot\": \"snapshots-villes/$v/${d}\"" reports/*/manifest.json >/dev/null 2>&1 && continue
+              python -m auditor run "$s"; echo "code de sortie $?"
+            done
+          done
       - name: Vérification des empreintes
         # les rapports canari (test de bout en bout des IA) n'ont pas de manifeste : ils sont signalés, pas vérifiés
         run: |
@@ -95,7 +109,8 @@ jobs:
           git config user.name "nice-agencies-open-audit[bot]"
           git config user.email "audit-bot@users.noreply.github.com"
           touch attestations.json 2>/dev/null; [ -s attestations.json ] || echo "{}" > attestations.json
-          git add snapshots reports attestations.json REGISTRE.md registre.json
+          mkdir -p snapshots-villes
+          git add snapshots snapshots-villes reports attestations.json REGISTRE.md registre.json
           git diff --cached --quiet && { echo "rien de nouveau"; exit 0; }
           git commit -m "Relevé archivé et rapport (exécution ${GITHUB_RUN_ID})"
           for i in 1 2 3; do git pull --rebase --quiet && git push && break; sleep 5; done

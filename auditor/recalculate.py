@@ -1,6 +1,7 @@
-"""Moteur de recalcul indépendant du classement meilleure-agence-nice.fr (méthodes v5 du 14/11/2026 et v6 du 18/11/2026).
+"""Moteur de recalcul indépendant du classement meilleures-agences-immo-cotedazur.fr (méthodes v5 du 14/11/2026 et v6 du
+18/11/2026 ; Nice, et depuis le 22/11/2026 Cannes, Antibes, Cagnes-sur-Mer, Menton et Grasse).
 
-Écrit à partir du TEXTE PUBLIC de la méthode (https://meilleure-agence-nice.fr/methode/details/) et du dictionnaire des
+Écrit à partir du TEXTE PUBLIC de la méthode (https://meilleures-agences-immo-cotedazur.fr/methode/details/) et du dictionnaire des
 fichiers de reproduction. Il n'importe ni ne copie le code de production. Chaque fois que le texte ne suffisait pas à
 fixer une règle, l'interprétation retenue est décrite dans docs/interpretations.md, avec sa source.
 
@@ -220,7 +221,11 @@ def _recalculate(data_dir: Path, cfg: dict) -> dict:
     ref = dt.date.fromisoformat(params['date_releve'])
     agencies = read_csv(data_dir / 'agences.csv')
     aggs_all = read_csv(data_dir / 'agregats-plateformes.csv')
-    m_ref = nice_average(aggs_all)
+    # Autres villes que Nice : les notes d'avis sont lissées vers la moyenne de Nice (texte de la méthode depuis le
+    # 22/11/2026). Elle est recalculée ici à partir des notes globales des agences de Nice publiées dans le dossier de la
+    # ville (agregats-reference-nice.csv), jamais reprise du paramètre publié.
+    ref_nice = data_dir / 'agregats-reference-nice.csv'
+    m_ref = nice_average(read_csv(ref_nice) if ref_nice.exists() else aggs_all)
     aggs: dict[str, list] = defaultdict(list)
     for a in aggs_all:
         aggs[a['agence']].append(a)

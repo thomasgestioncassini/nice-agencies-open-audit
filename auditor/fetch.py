@@ -14,7 +14,7 @@ import shutil
 import urllib.request
 from pathlib import Path
 
-BASE = 'https://meilleure-agence-nice.fr'
+BASE = 'https://meilleures-agences-immo-cotedazur.fr'    # ancien domaine meilleure-agence-nice.fr jusqu'au 21/11/2026
 FILES = {
     'parametres.json': '/methode/reproduction/parametres.json',
     'agences.csv': '/methode/reproduction/agences.csv',
@@ -36,6 +36,14 @@ FILES = {
 }
 OPTIONAL = {'sources-agences.csv', 'calcul.zip', 'lectures.csv', 'relectures-exceptionnelles.csv',
             'gestion-parametres.json', 'gestion-agences.csv', 'gestion-avis.csv', 'gestion-criteres.csv', 'gestion-methode.html'}          # export ajouté le 15/11/2026 : absent des relevés antérieurs
+# Autres villes (dossiers publiés depuis le 22/11/2026) : classement vente seul, sans comparateur gestion locative ni paquet
+# anonymisé ; la moyenne de Nice, vers laquelle leurs notes d'avis sont lissées, est recalculée avec agregats-reference-nice.csv
+VILLES = ('cannes', 'antibes', 'cagnes-sur-mer', 'menton', 'grasse')
+FILES_VILLE = {n: (p.replace('/methode/reproduction/', '/methode/reproduction/{v}/') if p.startswith('/methode/reproduction/') else p)
+               for n, p in FILES.items() if n in {'parametres.json', 'agences.csv', 'avis-elementaires.csv', 'agregats-plateformes.csv',
+                                                   'criteres-sites.csv', 'sources-agences.csv', 'lectures.csv',
+                                                   'relectures-exceptionnelles.csv', 'methode-details.html'}}
+FILES_VILLE['agregats-reference-nice.csv'] = '/methode/reproduction/{v}/agregats-reference-nice.csv'
 MAX_BYTES = 50 * 1024 * 1024                # limite de taille par fichier
 TIMEOUT = 60
 UA = 'nice-agencies-open-audit (+https://github.com/thomasgestioncassini/nice-agencies-open-audit)'
@@ -68,13 +76,14 @@ def download(url: str, dest: Path) -> dict:
     return {'url': url, 'http_status': status, 'bytes': len(data)}
 
 
-def fetch(out_dir: Path, base: str = BASE) -> dict:
-    """Télécharge les exports dans out_dir/inputs et renvoie le manifeste des entrées."""
+def fetch(out_dir: Path, base: str = BASE, ville: str | None = None) -> dict:
+    """Télécharge les exports dans out_dir/inputs et renvoie le manifeste des entrées (ville : dossier d'une autre ville)."""
     inp = out_dir / 'inputs'
     inp.mkdir(parents=True, exist_ok=True)
     started = dt.datetime.now(dt.timezone.utc)
     files, errors = {}, []
-    for name, path in FILES.items():
+    files_def = {n: p.format(v=ville) for n, p in FILES_VILLE.items()} if ville else FILES
+    for name, path in files_def.items():
         url = f'{base}{path}?audit={int(started.timestamp())}'   # contourne un cache intermédiaire ; URL exacte archivée
         try:
             info = download(url, inp / name)
@@ -83,7 +92,7 @@ def fetch(out_dir: Path, base: str = BASE) -> dict:
             files[name] = info
         except Exception as e:                # noqa: BLE001 — toute erreur est archivée, jamais ignorée
             (errors if name not in OPTIONAL else errors).append({'file': name, 'url': url, 'error': f'{type(e).__name__}: {e}'})
-    return {'started_utc': started.isoformat(timespec='seconds'), 'base': base, 'files': files, 'errors': errors}
+    return {'started_utc': started.isoformat(timespec='seconds'), 'base': base, 'ville': ville, 'files': files, 'errors': errors}
 
 
 def archive(src_dir: Path, snap_dir: Path) -> dict:

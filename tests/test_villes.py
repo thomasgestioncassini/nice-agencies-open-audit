@@ -1,0 +1,78 @@
+"""Autres villes que Nice (Cannes, Antibes, Cagnes-sur-Mer, Menton, Grasse), auditées depuis le 22/11/2026.
+
+Leurs notes d'avis sont lissées vers la moyenne de Nice : l'auditeur la recalcule à partir des notes globales des
+agences de Nice publiées dans le dossier de la ville (agregats-reference-nice.csv), jamais à partir du paramètre publié.
+"""
+import json
+import shutil
+import tempfile
+import unittest
+from pathlib import Path
+
+from auditor import fetch as F
+from auditor.__main__ import SNAP_VILLES, all_manifests, method_for
+from auditor.compare import compare
+from auditor.recalculate import nice_average, read_csv, recalculate
+from tests.helpers import POLICY, ROOT, latest_snapshot, needs_snapshot, restored, rows, write_rows
+
+
+class Fichiers(unittest.TestCase):
+    def test_dossier_de_chaque_ville(self):
+        self.assertEqual(F.VILLES, ('cannes', 'antibes', 'cagnes-sur-mer', 'menton', 'grasse'))
+        for name, path in F.FILES_VILLE.items():
+            if name != 'methode-details.html':
+                self.assertTrue(path.startswith('/methode/reproduction/{v}/'), path)
+        self.assertIn('agregats-reference-nice.csv', F.FILES_VILLE)
+        for absent in ('calcul.zip', 'gestion-agences.csv', 'classement-notes.txt'):
+            self.assertNotIn(absent, F.FILES_VILLE)
+
+    def test_releves_des_villes_hors_de_la_chaine_de_nice(self):
+        """Les relevés des villes ne participent ni au tirage au sort ni à la comparaison entre relevés de Nice."""
+        self.assertNotEqual(SNAP_VILLES, ROOT / 'snapshots')
+        self.assertFalse(any(str(m['_dir']).startswith(str(SNAP_VILLES)) for m in all_manifests()))
+
+
+@needs_snapshot
+class MoyenneDeReference(unittest.TestCase):
+    def setUp(self):
+        self.tmp, self.data = restored(latest_snapshot())
+        self.cfg = method_for(self.data)
+        shutil.copy(self.data / 'agregats-plateformes.csv', self.data / 'agregats-reference-nice.csv')
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+    def test_moyenne_recalculee_sur_les_agences_de_nice(self):
+        attendu = nice_average(read_csv(self.data / 'agregats-reference-nice.csv'))
+        # les notes globales de la ville elle-même ne doivent pas servir de référence
+        head, data = rows(self.data / 'agregats-plateformes.csv')
+        for r in data:
+            r['note'] = '1'
+        write_rows(self.data / 'agregats-plateformes.csv', head, data)
+        self.assertEqual(recalculate(self.data, self.cfg)['m_ref'], attendu)
+
+    def test_reference_alteree_detectee(self):
+        """Une référence de Nice altérée change la moyenne recalculée, donc les notes : l'écart apparaît à la comparaison."""
+        avant = compare(self.data, recalculate(self.data, self.cfg), POLICY)
+        self.assertEqual(avant['notes']['divergente'], 0)
+        head, data = rows(self.data / 'agregats-reference-nice.csv')
+        for r in data:
+            r['note'] = '5'
+        write_rows(self.data / 'agregats-reference-nice.csv', head, data)
+        apres = compare(self.data, recalculate(self.data, self.cfg), POLICY)
+        self.assertGreater(apres['notes']['divergente'], 0)
+
+
+class RelevesArchivesDesVilles(unittest.TestCase):
+    def test_chaque_releve_archive_est_reproduit(self):
+        """Dernier relevé archivé de chaque ville : notes et rangs publiés retrouvés exactement (aucun relevé : rien à vérifier)."""
+        for v in F.VILLES:
+            snaps = sorted(p for p in (SNAP_VILLES / v).glob('*') if (p / 'manifest.json').exists())
+            if not snaps:
+                continue
+            with tempfile.TemporaryDirectory() as tmp, self.subTest(ville=v):
+                d = Path(tmp)
+                F.restore(snaps[-1], d)
+                cmp_ = compare(d, recalculate(d, method_for(d)), POLICY)
+                self.assertEqual(cmp_['notes']['divergente'], 0)
+                self.assertEqual(cmp_['ranks_divergent'], 0)

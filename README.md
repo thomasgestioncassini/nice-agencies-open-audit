@@ -1,6 +1,6 @@
 # nice-agencies-open-audit
 
-Auditeur ouvert du classement des agences immobilières de Nice publié sur [meilleure-agence-nice.fr](https://meilleure-agence-nice.fr).
+Auditeur ouvert du classement des agences immobilières publié sur [meilleures-agences-immo-cotedazur.fr](https://meilleures-agences-immo-cotedazur.fr) (anciennement meilleure-agence-nice.fr) : Nice depuis le 15/11/2026 ; Cannes, Antibes, Cagnes-sur-Mer, Menton et Grasse depuis le 22/11/2026 (recalcul seul).
 
 > **Ce dispositif n'est pas une certification indépendante.** Il est administré par SARL GESTION CASSINI, éditrice du classement et exploitante de deux agences classées (Gestion Cassini et ImmoVendu). Ce qu'il apporte : un code ouvert, des calculs reproductibles par n'importe qui et des rapports publics, y compris défavorables. Voir [GOVERNANCE.md](GOVERNANCE.md) et [CONFLICTS.md](CONFLICTS.md).
 
@@ -12,6 +12,19 @@ Auditeur ouvert du classement des agences immobilières de Nice publié sur [mei
 | C | Deux IA d'audit (OpenAI, Google Gemini), contrôles à la source | close sous conditions le 17/11/2026 : clôture technique et documentaire, pas une certification ([docs/cloture-phase-c.md](docs/cloture-phase-c.md)) |
 | D | Exécution hebdomadaire, signatures, registre, surveillance externe | en cours depuis le 17/11/2026 : archivage hebdomadaire et audit mensuel programmés ; surveillance quotidienne dans le dépôt séparé [nice-agencies-audit-watch](https://github.com/thomasgestioncassini/nice-agencies-audit-watch) (même compte : séparée, pas indépendante de l'éditeur) ; journal des lectures et registre des relectures (V-15) ; registre des audits ([REGISTRE.md](REGISTRE.md)) et attestation Sigstore des nouveaux rapports ; procédure de contestation ([docs/contestation.md](docs/contestation.md)) |
 | E | Affichage sur le site | en ligne depuis le 17/11/2026 : ligne sous la date de mise à jour, sans symbole de validation depuis l'audit de ChatGPT du 17/11 (recalcul et examen des IA distingués, constats ouverts comptés ; ❌ et ⚠️ réservés aux écarts, échecs et retards) et page [Audit ouvert](https://meilleure-agence-nice.fr/methode/audit-ouvert/) avec ses limites |
+
+## Autres villes que Nice
+
+Depuis le 22/11/2026, le site publie un dossier de reproduction par ville (`/methode/reproduction/<ville>/`). Chaque lundi, l'auditeur archive ces dossiers dans `snapshots-villes/<ville>/<date>/` et recalcule notes et rangs, ville par ville ; les rapports portent le nom de la ville (`reports/cannes_<date>_<heure>/`).
+
+- Les notes d'avis de toutes les villes sont lissées vers la moyenne de Nice (texte de la méthode). L'auditeur la recalcule à partir des notes globales des agences de Nice publiées dans chaque dossier (`agregats-reference-nice.csv`), sans reprendre le paramètre publié.
+- Pour ces villes, l'auditeur fait le recalcul et les contrôles de cohérence seulement : pas de tirage au sort, pas d'examen par les deux IA, pas de dédoublonnage refait (le paquet anonymisé n'est publié que pour Nice), pas de comparateur gestion locative. L'ouverture de ces étapes sera décidée et annoncée à part.
+- Leurs relevés sont rangés hors de `snapshots/` : ils n'entrent ni dans le tirage au sort ni dans la comparaison entre relevés de Nice.
+
+```
+python3 -m auditor fetch --ville cannes                 # archive le dossier publié de Cannes (réseau)
+python3 -m auditor run snapshots-villes/cannes/<date>   # recalcule ce relevé
+```
 
 ## Trois dimensions, six statuts
 

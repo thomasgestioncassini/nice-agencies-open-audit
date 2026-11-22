@@ -39,6 +39,9 @@ LABELS = {
 }
 
 
+VILLES = {'cannes': 'Cannes', 'antibes': 'Antibes', 'cagnes-sur-mer': 'Cagnes-sur-Mer', 'menton': 'Menton', 'grasse': 'Grasse'}
+
+
 def statuses(cmp: dict | None, val: dict | None, textc: dict | None = None, primary: str = 'non_verifiees',
              bias: str = 'non_evalue') -> dict:
     if cmp is None or (val and val.get('blocking')):
@@ -55,7 +58,7 @@ def statuses(cmp: dict | None, val: dict | None, textc: dict | None = None, prim
 def markdown(rep: dict) -> str:
     st = rep['statuses']
     L = [f"# Rapport d’audit {rep['report_id']}", '',
-         f"Classement audité : {rep['target']} · relevé du {rep['date_releve']} · méthode {rep['method_version']}",
+         f"Classement audité : {rep['target']}" + (f" ({VILLES.get(rep.get('ville'), rep.get('ville'))})" if rep.get('ville') not in (None, 'nice') else '') + f" · relevé du {rep['date_releve']} · méthode {rep['method_version']}",
          f"Exécuté le {rep['generated_utc']} (UTC) · code de l’auditeur {rep['code_version']}", '',
          '> Ce dispositif est administré par SARL GESTION CASSINI, éditrice du classement et exploitante de deux agences '
          'classées. Il n’est pas une certification indépendante. Voir GOVERNANCE.md.', '',

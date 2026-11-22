@@ -30,6 +30,13 @@ jobs:
         run: |
           set +e
           for s in snapshots/*/; do python -m auditor run "$s"; echo "code de sortie $?"; done
+      - name: Autres villes : archivage et recalcul de chaque relevé archivé
+        run: |
+          set +e
+          for v in cannes antibes cagnes-sur-mer menton grasse; do
+            python -m auditor fetch --ville "$v"; echo "$v : code de sortie $?"
+            for s in snapshots-villes/$v/*/; do [ -d "$s" ] && { python -m auditor run "$s"; echo "code de sortie $?"; }; done
+          done
       - name: Vérification des empreintes
         # les rapports canari (test de bout en bout des IA) n'ont pas de manifeste : ils sont signalés, pas vérifiés
         run: |
@@ -48,5 +55,6 @@ jobs:
           name: preuves-execution-${{ github.run_id }}
           path: |
             snapshots/
+            snapshots-villes/
             reports/
           retention-days: 90

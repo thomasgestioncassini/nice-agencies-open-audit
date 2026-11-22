@@ -1,6 +1,7 @@
 """Point d'entrée de l'auditeur.
 
   python -m auditor fetch                       télécharge et archive le relevé publié (snapshots/<date>/)
+  python -m auditor fetch --ville cannes        idem pour une autre ville (snapshots-villes/<ville>/<date>/)
   python -m auditor run snapshots/<date>        recalcule un relevé archivé et écrit reports/<id>/
   python -m auditor verify reports/<id>         vérifie les empreintes d'un rapport et de son relevé
   python -m auditor draw snapshots/<date>       enregistre la balise drand du tour fixé à l'archivage (réseau)
@@ -31,7 +32,10 @@ from .textcheck import text_conformity
 from .validate import validate
 
 ROOT = Path(__file__).resolve().parent.parent
-TARGET = 'https://meilleure-agence-nice.fr'
+TARGET = 'https://meilleures-agences-immo-cotedazur.fr'    # meilleure-agence-nice.fr jusqu'au 21/11/2026
+# Autres villes que Nice (depuis le 22/11/2026) : relevés et rapports séparés, recalcul du classement vente seul.
+# Leurs relevés sont rangés à part pour ne pas entrer dans le tirage au sort ni dans la chaîne des relevés de Nice.
+SNAP_VILLES = ROOT / 'snapshots-villes'
 LIMITS = [
     'Le recalcul reprend tels quels les résultats d’étapes que les exports ne permettent pas de refaire : profil de '
     'l’auteur et problème signalé (lus par une IA du site), points attribués en lisant les sites des agences, date de '
@@ -72,11 +76,16 @@ def code_version() -> str:
 def cmd_fetch(args) -> int:
     with tempfile.TemporaryDirectory() as tmp:
         tmp = Path(tmp)
-        got = F.fetch(tmp, args.base)
+        ville = getattr(args, 'ville', None)
+        if ville and ville not in F.VILLES:
+            print(f'ville inconnue : {ville} (villes : {", ".join(F.VILLES)})')
+            return 1
+        got = F.fetch(tmp, args.base, ville)
         required_missing = [e for e in got['errors'] if e['file'] not in F.OPTIONAL]
         params = json.loads((tmp / 'inputs' / 'parametres.json').read_text(encoding='utf-8')) if (tmp / 'inputs' / 'parametres.json').exists() else {}
         date = params.get('date_releve', dt.date.today().isoformat())
-        snap = ROOT / 'snapshots' / date
+        base_dir = SNAP_VILLES / ville if ville else ROOT / 'snapshots'
+        snap = base_dir / date
         if snap.exists():
             old = json.loads((snap / 'manifest.json').read_text(encoding='utf-8'))
             same = all(old['inputs'].get(n, {}).get('sha256') == v['sha256'] for n, v in got['files'].items())
@@ -84,14 +93,14 @@ def cmd_fetch(args) -> int:
                 print(f'relevé {date} déjà archivé à l’identique : {snap}')
                 return 0
             # tout changement, y compris du seul texte de la méthode, crée un nouveau relevé archivé
-            snap = ROOT / 'snapshots' / f"{date}_{got['started_utc'][11:19].replace(':', '')}"
+            snap = base_dir / f"{date}_{got['started_utc'][11:19].replace(':', '')}"
         archived = F.archive(tmp / 'inputs', snap)
         archived_at = time.time()
         dts = draw_deadline(date)
         run = os.environ.get('GITHUB_RUN_ID')
-        manifest = {'date_releve': date, 'fetch': got, 'inputs': archived, 'archived_utc':
+        manifest = {'date_releve': date, 'ville': ville or 'nice', 'fetch': got, 'inputs': archived, 'archived_utc':
                     dt.datetime.fromtimestamp(archived_at, dt.timezone.utc).isoformat(timespec='seconds'),
-                    'draw_planned': {'utc': dt.datetime.fromtimestamp(dts, dt.timezone.utc).isoformat(timespec='seconds'),
+                    'draw_planned': None if ville else {'utc': dt.datetime.fromtimestamp(dts, dt.timezone.utc).isoformat(timespec='seconds'),
                                      'drand_round': round_at(dts), 'rule': 'premier mardi 06:00 UTC après la date du relevé'},
                     'archive_run': ({'id': run, 'url': f"{os.environ.get('GITHUB_SERVER_URL')}/"
                                      f"{os.environ.get('GITHUB_REPOSITORY')}/actions/runs/{run}"} if run else None),
@@ -107,9 +116,9 @@ def cmd_fetch(args) -> int:
         return 1 if required_missing else 0
 
 
-def all_manifests() -> list[dict]:
+def all_manifests(base: Path | None = None) -> list[dict]:
     out = []
-    for p in sorted((ROOT / 'snapshots').glob('*/manifest.json')):
+    for p in sorted((base or ROOT / 'snapshots').glob('*/manifest.json')):
         m = json.loads(p.read_text(encoding='utf-8'))
         m['_dir'] = p.parent
         out.append(m)
@@ -185,6 +194,8 @@ def cmd_run(args) -> int:
         data = Path(tmp)
         snap_manifest = F.restore(snap, data)
         cfg = method_for(data)
+        # ville du relevé : Nice (snapshots/) ou une autre ville (snapshots-villes/<ville>/)
+        ville = snap.parent.name if snap.parent.parent.resolve() == SNAP_VILLES.resolve() else None
         publisher = policy['sampling']['publisher_agencies']
         prev = previous_snapshot(snap)
         prev_dir = None
@@ -200,7 +211,7 @@ def cmd_run(args) -> int:
                 cmp_ = compare(data, res, policy)
                 cmp_['m_ref'] = res['m_ref']
                 hist = []
-                for m in all_manifests():
+                for m in all_manifests(snap.parent):
                     if m['archived_utc'] < snap_manifest['archived_utc'] and 'methode-details.html' in m['inputs']:
                         hp = data.parent / f"{data.name}_texte_{m['_dir'].name}.html"
                         import gzip
@@ -215,7 +226,9 @@ def cmd_run(args) -> int:
         draw_file = snap / 'draw.json'
         sibling = [m for m in all_manifests() if m['date_releve'] == snap_manifest['date_releve']
                    and (m['_dir'] / 'draw.json').exists() and m['_dir'].resolve() != snap]
-        if sibling:
+        if ville:   # pas de tirage au sort pour les autres villes tant que leur examen par les deux IA n'est pas ouvert
+            sampling = {'status': 'non_prevu', 'reason': 'autre ville que Nice : recalcul seul, sans tirage ni examen par les IA'}
+        elif sibling:
             sampling.update(status='non_engage', committed_snapshot=sibling[0]['_dir'].name)
         elif draw_file.exists():
             draw = json.loads(draw_file.read_text(encoding='utf-8'))
@@ -259,11 +272,11 @@ def cmd_run(args) -> int:
         gest['method_version'] = gcfg['version']
         if gest['status'] != 'non_execute':
             st['calculs_gestion'] = gest['status']
-        rid = f"{snap_manifest['date_releve']}_{generated.strftime('%Y%m%dT%H%M%SZ')}"
+        rid = (f'{ville}_' if ville else '') + f"{snap_manifest['date_releve']}_{generated.strftime('%Y%m%dT%H%M%SZ')}"
         out = ROOT / 'reports' / rid if not args.out else Path(args.out)
         out.mkdir(parents=True, exist_ok=True)
         ai = None
-        if getattr(args, 'ia', False) and res is not None:
+        if getattr(args, 'ia', False) and res is not None and not ville:
             from . import aiaudit
             from .budget import Ledger
             models = json.loads((ROOT / 'config' / 'ai-models.json').read_text(encoding='utf-8'))
@@ -288,7 +301,7 @@ def cmd_run(args) -> int:
                                     'count': len(reg_none)}] if res else [])
     rep = {
         'report_id': rid, 'phase': 'C — audit contradictoire par deux IA' if ai else 'B — recalcul indépendant (sans IA)',
-        'target': TARGET,
+        'target': TARGET + (f'/{ville}/' if ville else '/'), 'ville': ville or 'nice',
         'date_releve': snap_manifest['date_releve'], 'method_version': cfg['version'], 'policy_version': policy['policy_version'],
         'generated_utc': generated.isoformat(timespec='seconds'), 'code_version': code_version(),
         'python': platform.python_version(), 'command': 'python -m auditor run ' + rel(snap),
@@ -366,7 +379,8 @@ def cmd_canary(args) -> int:
 def main(argv=None) -> int:
     p = argparse.ArgumentParser(prog='python -m auditor')
     sub = p.add_subparsers(dest='cmd', required=True)
-    f = sub.add_parser('fetch'); f.add_argument('--base', default=TARGET); f.set_defaults(fn=cmd_fetch)
+    f = sub.add_parser('fetch'); f.add_argument('--base', default=TARGET); f.add_argument('--ville', choices=F.VILLES)
+    f.set_defaults(fn=cmd_fetch)
     r = sub.add_parser('run'); r.add_argument('snapshot'); r.add_argument('--out')
     r.add_argument('--ia', action='store_true', help='phase C : contrôles à la source et audit par deux IA (réseau, clés)')
     r.set_defaults(fn=cmd_run)
