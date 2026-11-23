@@ -1,0 +1,145 @@
+{
+ "date_releve": "2026-11-23",
+ "ville": "antibes",
+ "fetch": {
+  "started_utc": "2026-11-23T06:40:33+00:00",
+  "base": "https://meilleures-agences-immo-cotedazur.fr",
+  "ville": "antibes",
+  "files": {
+   "parametres.json": {
+    "url": "https://meilleures-agences-immo-cotedazur.fr/methode/reproduction/antibes/parametres.json?audit=1795416033",
+    "http_status": 200,
+    "bytes": 1247,
+    "sha256": "ed9f2733a704532982da0be5d4cb8f48136f92124fe52d445cc183e0c0302b2a",
+    "fetched_utc": "2026-11-23T06:40:34+00:00"
+   },
+   "agences.csv": {
+    "url": "https://meilleures-agences-immo-cotedazur.fr/methode/reproduction/antibes/agences.csv?audit=1795416033",
+    "http_status": 200,
+    "bytes": 12794,
+    "sha256": "3ae2f66da0c0669b7ab8e8d37cac18a3edd531566bd96d92e7bb1182d599b9c0",
+    "fetched_utc": "2026-11-23T06:40:34+00:00"
+   },
+   "avis-elementaires.csv": {
+    "url": "https://meilleures-agences-immo-cotedazur.fr/methode/reproduction/antibes/avis-elementaires.csv?audit=1795416033",
+    "http_status": 200,
+    "bytes": 828064,
+    "sha256": "52d42ebee170be48b62acc794300c30877afef797cded61fec91d10f477a0fa1",
+    "fetched_utc": "2026-11-23T06:40:34+00:00"
+   },
+   "agregats-plateformes.csv": {
+    "url": "https://meilleures-agences-immo-cotedazur.fr/methode/reproduction/antibes/agregats-plateformes.csv?audit=1795416033",
+    "http_status": 200,
+    "bytes": 5066,
+    "sha256": "a06952473e9a3d76f649fb0520625fe43f56e609828d58ff4b39e852ed131613",
+    "fetched_utc": "2026-11-23T06:40:34+00:00"
+   },
+   "criteres-sites.csv": {
+    "url": "https://meilleures-agences-immo-cotedazur.fr/methode/reproduction/antibes/criteres-sites.csv?audit=1795416033",
+    "http_status": 200,
+    "bytes": 314705,
+    "sha256": "1993d1fb39510da52baaa501f12152f9dfb708c297579c3e8a1830028b78b3c3",
+    "fetched_utc": "2026-11-23T06:40:34+00:00"
+   },
+   "sources-agences.csv": {
+    "url": "https://meilleures-agences-immo-cotedazur.fr/methode/reproduction/antibes/sources-agences.csv?audit=1795416033",
+    "http_status": 200,
+    "bytes": 49961,
+    "sha256": "2782b14ccee6d004f2e1aa99d80e858c96404112e41708f156a9e4b5005cce4c",
+    "fetched_utc": "2026-11-23T06:40:35+00:00"
+   },
+   "lectures.csv": {
+    "url": "https://meilleures-agences-immo-cotedazur.fr/methode/reproduction/antibes/lectures.csv?audit=1795416033",
+    "http_status": 200,
+    "bytes": 24807,
+    "sha256": "ff6cde8da6fc4acfd8a672d8cc5fb0b443166c06d85ad3ae189fc10650dd1efc",
+    "fetched_utc": "2026-11-23T06:40:35+00:00"
+   },
+   "relectures-exceptionnelles.csv": {
+    "url": "https://meilleures-agences-immo-cotedazur.fr/methode/reproduction/antibes/relectures-exceptionnelles.csv?audit=1795416033",
+    "http_status": 200,
+    "bytes": 85,
+    "sha256": "82ef97640a08ca1370165415418e5c5072802009d7e823a0842a177d8d093f4a",
+    "fetched_utc": "2026-11-23T06:40:35+00:00"
+   },
+   "methode-details.html": {
+    "url": "https://meilleures-agences-immo-cotedazur.fr/methode/details/?audit=1795416033",
+    "http_status": 200,
+    "bytes": 98635,
+    "sha256": "dab5ac337215c05ac417aab1f7763b1a975d6bb3452c965837805c3ca03cf3bd",
+    "fetched_utc": "2026-11-23T06:40:35+00:00"
+   },
+   "agregats-reference-nice.csv": {
+    "url": "https://meilleures-agences-immo-cotedazur.fr/methode/reproduction/antibes/agregats-reference-nice.csv?audit=1795416033",
+    "http_status": 200,
+    "bytes": 22038,
+    "sha256": "86bf59afc33bfc686ed47148a4436780469e011053e101764bd76df8063d2fc0",
+    "fetched_utc": "2026-11-23T06:40:35+00:00"
+   }
+  },
+  "errors": []
+ },
+ "inputs": {
+  "agences.csv": {
+   "sha256": "3ae2f66da0c0669b7ab8e8d37cac18a3edd531566bd96d92e7bb1182d599b9c0",
+   "archive": "agences.csv.gz",
+   "archive_sha256": "deac3392679a3a26e76a644d3e724f5553bb0fd75a5f9b4bff0fbf16ebc7e744"
+  },
+  "agregats-plateformes.csv": {
+   "sha256": "a06952473e9a3d76f649fb0520625fe43f56e609828d58ff4b39e852ed131613",
+   "archive": "agregats-plateformes.csv.gz",
+   "archive_sha256": "5406a0433de1ae22de9cfa6f71c317d891aa00c8c01f084d13da063640a58d31"
+  },
+  "agregats-reference-nice.csv": {
+   "sha256": "86bf59afc33bfc686ed47148a4436780469e011053e101764bd76df8063d2fc0",
+   "archive": "agregats-reference-nice.csv.gz",
+   "archive_sha256": "14f40b4b1dc60b80ca3b30a47265bdb9e968b843340232c2354c0939df4bb05c"
+  },
+  "avis-elementaires.csv": {
+   "sha256": "52d42ebee170be48b62acc794300c30877afef797cded61fec91d10f477a0fa1",
+   "archive": "avis-elementaires.csv.gz",
+   "archive_sha256": "6d98e0229ffc20b24755c4fee7795ded553c5328ee4f013acc5c29eeb82ad62e"
+  },
+  "criteres-sites.csv": {
+   "sha256": "1993d1fb39510da52baaa501f12152f9dfb708c297579c3e8a1830028b78b3c3",
+   "archive": "criteres-sites.csv.gz",
+   "archive_sha256": "19301729e64b3760bcbc8c734a40c3f51664efc8a19d1df8791e1e57cfc50393"
+  },
+  "lectures.csv": {
+   "sha256": "ff6cde8da6fc4acfd8a672d8cc5fb0b443166c06d85ad3ae189fc10650dd1efc",
+   "archive": "lectures.csv.gz",
+   "archive_sha256": "30fcab7dcc80976d7a1ef72e36abefdb6fa668aabc540f7adbe5caa3e25101be"
+  },
+  "methode-details.html": {
+   "sha256": "dab5ac337215c05ac417aab1f7763b1a975d6bb3452c965837805c3ca03cf3bd",
+   "archive": "methode-details.html.gz",
+   "archive_sha256": "7d30a7425f38e941b492a59d5fc362dabfbf89716e3836625fc8d28075a21b1d"
+  },
+  "parametres.json": {
+   "sha256": "ed9f2733a704532982da0be5d4cb8f48136f92124fe52d445cc183e0c0302b2a",
+   "archive": "parametres.json.gz",
+   "archive_sha256": "97bd573fd4ad8908334a5aac8e4a9807fb5f50cc31751054e520564f40ea7cb8"
+  },
+  "relectures-exceptionnelles.csv": {
+   "sha256": "82ef97640a08ca1370165415418e5c5072802009d7e823a0842a177d8d093f4a",
+   "archive": "relectures-exceptionnelles.csv.gz",
+   "archive_sha256": "f18fae2a7dd1f1c63b63c430fc9013068670cf08eafb9db9db5dac98fcb8ebac"
+  },
+  "sources-agences.csv": {
+   "sha256": "2782b14ccee6d004f2e1aa99d80e858c96404112e41708f156a9e4b5005cce4c",
+   "archive": "sources-agences.csv.gz",
+   "archive_sha256": "0df825346df75f1fbe70869b209f08030a8c363d6f139d3f95e06ad21ef24a23"
+  }
+ },
+ "archived_utc": "2026-11-23T06:40:35+00:00",
+ "draw_planned": {
+  "utc": "2026-11-24T06:00:00+00:00",
+  "drand_round": 34232212,
+  "rule": "premier mardi 06:00 UTC après la date du relevé"
+ },
+ "archive_run": {
+  "id": "45125648084",
+  "url": "https://github.com/thomasgestioncassini/nice-agencies-open-audit/actions/runs/45125648084"
+ },
+ "auditor_code": "b2ea70f9244af6ff83e03e7418ff7ad26be0f72b"
+}

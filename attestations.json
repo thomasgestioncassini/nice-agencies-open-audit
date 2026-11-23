@@ -1,11 +1,23 @@
 {
+ "00530544c8baabb66cb1983288e56306ffb32fecf24448d926030814a1d6ff1f": {
+  "execution": "45125648084",
+  "manifeste": "reports/antibes_2026-11-23_20261123T064035Z/manifest.json"
+ },
  "00cbd6fb9a02b69c5ea245d180217b5fcdc7ea2bf20fb33710b5c3aee4ff5561": {
   "execution": "44184269530",
   "manifeste": "reports/2026-11-17_20261117T215302Z/manifest.json"
  },
+ "0bea6c68bd2af9034085609b78bec1918e9f4be6ce96fc4343b7eeb3da75bb1e": {
+  "execution": "45125648084",
+  "manifeste": "reports/cagnes-sur-mer_2026-11-23_20261123T064037Z/manifest.json"
+ },
  "0c99c721354ad79d821e52bf48a55a1d76292a7594f8cedc39053107feb296bb": {
   "execution": "44184269530",
   "manifeste": "reports/2026-11-15_20261117T215235Z/manifest.json"
+ },
+ "0cbbaf25e3b18f30ad37ca8bc114bb2f7b4ba08b53961bdd434699fe250caf26": {
+  "execution": "45125648084",
+  "manifeste": "reports/cannes_2026-11-23_20261123T064033Z/manifest.json"
  },
  "2ad08665163cad350f484ac8af086c1bd249cf770a7842214eda10f169228fa0": {
   "execution": "44184269530",
@@ -39,6 +51,14 @@
   "execution": "44322652922",
   "manifeste": "reports/2026-11-17_20261118T141759Z/manifest.json"
  },
+ "c09397710c460f2cad60a68115272b979cb5c858603140ee12ed9464e18c9d4c": {
+  "execution": "45125648084",
+  "manifeste": "reports/grasse_2026-11-23_20261123T064041Z/manifest.json"
+ },
+ "c2a0bac2d33d79a0e5c23f78b9a05a8a78fab18318e18f983a2d2d1da1fb71c5": {
+  "execution": "45125648084",
+  "manifeste": "reports/2026-11-23_20261123T064026Z/manifest.json"
+ },
  "c4e8ea14b95ff63b5006da4cf4c99fbd6e0b8da9e8955acb19a5d55f7215314f": {
   "execution": "44184269530",
   "manifeste": "reports/2026-11-17_20261117T215239Z/manifest.json"
@@ -54,5 +74,9 @@
  "e783d0cf4d2298e2ab184b8e64dcb5db4bd995606a3b6f1378930355bbb038f0": {
   "execution": "44184269530",
   "manifeste": "reports/2026-11-17_20261117T215257Z/manifest.json"
+ },
+ "f0a420b7b06cae2f135877c4896874c3304fc4abc640632d14c4e6cabd28cccc": {
+  "execution": "45125648084",
+  "manifeste": "reports/menton_2026-11-23_20261123T064039Z/manifest.json"
  }
 }
