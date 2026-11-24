@@ -1,0 +1,215 @@
+{
+ "planned": {
+  "utc": "2026-11-24T06:00:00+00:00",
+  "drand_round": 34232212,
+  "rule": "premier mardi 06:00 UTC après la date du relevé"
+ },
+ "committed_snapshot": "2026-11-17_141746",
+ "candidates": {
+  "2026-11-17_141746": {
+   "errors": [],
+   "proof": {
+    "run_id": "44322652922",
+    "repository": "thomasgestioncassini/nice-agencies-open-audit",
+    "path": ".github/workflows/archive.yml",
+    "conclusion": "success",
+    "updated_at": "2026-11-18T14:18:56Z",
+    "created_at": "2026-11-18T14:17:34Z",
+    "html_url": "https://github.com/thomasgestioncassini/nice-agencies-open-audit/actions/runs/44322652922",
+    "engagement_lines": [
+     "ENGAGEMENT relevé 2026-11-17_141746 · SHA-256 du manifeste e97a9a56c1412eaf21e61a0cd3ed24f5a18c4ac73d3e3a1aae975cbfb6d7c91c · archivé 2026-11-18T14:17:50+00:00"
+    ]
+   }
+  },
+  "2026-11-17_215220": {
+   "errors": [],
+   "proof": {
+    "run_id": "44184269530",
+    "repository": "thomasgestioncassini/nice-agencies-open-audit",
+    "path": ".github/workflows/archive.yml",
+    "conclusion": "success",
+    "updated_at": "2026-11-17T21:53:59Z",
+    "created_at": "2026-11-17T21:52:09Z",
+    "html_url": "https://github.com/thomasgestioncassini/nice-agencies-open-audit/actions/runs/44184269530",
+    "engagement_lines": [
+     "ENGAGEMENT relevé 2026-11-17_215220 · SHA-256 du manifeste 820dd0c5d5f2241abff7969927b6d33a863d96d933caeaec2718f5843196780b · archivé 2026-11-17T21:52:23+00:00"
+    ]
+   }
+  },
+  "2026-11-17_214412": {
+   "errors": [],
+   "proof": {
+    "run_id": "44182842897",
+    "repository": "thomasgestioncassini/nice-agencies-open-audit",
+    "path": ".github/workflows/archive.yml",
+    "conclusion": "success",
+    "updated_at": "2026-11-17T21:45:35Z",
+    "created_at": "2026-11-17T21:43:52Z",
+    "html_url": "https://github.com/thomasgestioncassini/nice-agencies-open-audit/actions/runs/44182842897",
+    "engagement_lines": [
+     "ENGAGEMENT relevé 2026-11-17_214412 · SHA-256 du manifeste ddd7ae8d1b15381a520730288366fab03d1d613ef62255efef6b787a01bbdd0f · archivé 2026-11-17T21:44:20+00:00"
+    ]
+   }
+  },
+  "2026-11-17_210119": {
+   "errors": [],
+   "proof": {
+    "run_id": "44175354170",
+    "repository": "thomasgestioncassini/nice-agencies-open-audit",
+    "path": ".github/workflows/archive.yml",
+    "conclusion": "success",
+    "updated_at": "2026-11-17T21:02:56Z",
+    "created_at": "2026-11-17T21:01:07Z",
+    "html_url": "https://github.com/thomasgestioncassini/nice-agencies-open-audit/actions/runs/44175354170",
+    "engagement_lines": [
+     "ENGAGEMENT relevé 2026-11-17_210119 · SHA-256 du manifeste 7967e0032f2dc2d6081fcad83c74faa8ce2a4b3d34a85148e4b6f967c97df36b · archivé 2026-11-17T21:01:32+00:00"
+    ]
+   }
+  },
+  "2026-11-17_203154": {
+   "errors": [],
+   "proof": {
+    "run_id": "44170235702",
+    "repository": "thomasgestioncassini/nice-agencies-open-audit",
+    "path": ".github/workflows/archive.yml",
+    "conclusion": "success",
+    "updated_at": "2026-11-17T20:33:20Z",
+    "created_at": "2026-11-17T20:31:42Z",
+    "html_url": "https://github.com/thomasgestioncassini/nice-agencies-open-audit/actions/runs/44170235702",
+    "engagement_lines": [
+     "ENGAGEMENT relevé 2026-11-17_203154 · SHA-256 du manifeste 5dd92fb995c5cf0e0bb9d716c33d25cdffbde934f4e70cae6f6983e1dd53d7fd · archivé 2026-11-17T20:32:00+00:00"
+    ]
+   }
+  },
+  "2026-11-17_181606": {
+   "errors": [],
+   "proof": {
+    "run_id": "44145951278",
+    "repository": "thomasgestioncassini/nice-agencies-open-audit",
+    "path": ".github/workflows/archive.yml",
+    "conclusion": "success",
+    "updated_at": "2026-11-17T18:17:47Z",
+    "created_at": "2026-11-17T18:15:55Z",
+    "html_url": "https://github.com/thomasgestioncassini/nice-agencies-open-audit/actions/runs/44145951278",
+    "engagement_lines": [
+     "ENGAGEMENT relevé 2026-11-17_181606 · SHA-256 du manifeste 11b8918f0a8b56f6e226b4b81da8a0626e82dc8f42e237a1428b2fa020e75085 · archivé 2026-11-17T18:16:17+00:00"
+    ]
+   }
+  },
+  "2026-11-17_160707": {
+   "errors": [],
+   "proof": {
+    "run_id": "44122030013",
+    "repository": "thomasgestioncassini/nice-agencies-open-audit",
+    "path": ".github/workflows/archive.yml",
+    "conclusion": "success",
+    "updated_at": "2026-11-17T16:08:37Z",
+    "created_at": "2026-11-17T16:06:55Z",
+    "html_url": "https://github.com/thomasgestioncassini/nice-agencies-open-audit/actions/runs/44122030013",
+    "engagement_lines": [
+     "ENGAGEMENT relevé 2026-11-17_160707 · SHA-256 du manifeste ff631c3811478f25f27691753219285f9aab6ae472720b86b0ae5c2431d77cc1 · archivé 2026-11-17T16:07:11+00:00"
+    ]
+   }
+  },
+  "2026-11-17_145425": {
+   "errors": [],
+   "proof": {
+    "run_id": "44108227505",
+    "repository": "thomasgestioncassini/nice-agencies-open-audit",
+    "path": ".github/workflows/archive.yml",
+    "conclusion": "success",
+    "updated_at": "2026-11-17T14:55:21Z",
+    "created_at": "2026-11-17T14:54:16Z",
+    "html_url": "https://github.com/thomasgestioncassini/nice-agencies-open-audit/actions/runs/44108227505",
+    "engagement_lines": [
+     "ENGAGEMENT relevé 2026-11-17_145425 · SHA-256 du manifeste a77fcd6debca8607170636677dd4ce22408d69e11e810068bc108c01be3b2aab · archivé 2026-11-17T14:54:28+00:00"
+    ]
+   }
+  },
+  "2026-11-17_141845": {
+   "errors": [],
+   "proof": {
+    "run_id": "44101691088",
+    "repository": "thomasgestioncassini/nice-agencies-open-audit",
+    "path": ".github/workflows/archive.yml",
+    "conclusion": "success",
+    "updated_at": "2026-11-17T14:19:45Z",
+    "created_at": "2026-11-17T14:18:37Z",
+    "html_url": "https://github.com/thomasgestioncassini/nice-agencies-open-audit/actions/runs/44101691088",
+    "engagement_lines": [
+     "ENGAGEMENT relevé 2026-11-17_141845 · SHA-256 du manifeste 0d294123d59aee5a7bcc5ea91c1c33ca3411d1559310227577e34302b5a353da · archivé 2026-11-17T14:18:49+00:00"
+    ]
+   }
+  },
+  "2026-11-17_132447": {
+   "errors": [],
+   "proof": {
+    "run_id": "44092441286",
+    "repository": "thomasgestioncassini/nice-agencies-open-audit",
+    "path": ".github/workflows/archive.yml",
+    "conclusion": "success",
+    "updated_at": "2026-11-17T13:25:31Z",
+    "created_at": "2026-11-17T13:24:38Z",
+    "html_url": "https://github.com/thomasgestioncassini/nice-agencies-open-audit/actions/runs/44092441286",
+    "engagement_lines": [
+     "ENGAGEMENT relevé 2026-11-17_132447 · SHA-256 du manifeste 3b951d25baefad5d9328f3ec0fe434f81dc0545f2c7bf35918f6632a62c2bb19 · archivé 2026-11-17T13:24:48+00:00"
+    ]
+   }
+  },
+  "2026-11-17_131856": {
+   "errors": [],
+   "proof": {
+    "run_id": "44091466627",
+    "repository": "thomasgestioncassini/nice-agencies-open-audit",
+    "path": ".github/workflows/archive.yml",
+    "conclusion": "success",
+    "updated_at": "2026-11-17T13:19:48Z",
+    "created_at": "2026-11-17T13:18:47Z",
+    "html_url": "https://github.com/thomasgestioncassini/nice-agencies-open-audit/actions/runs/44091466627",
+    "engagement_lines": [
+     "ENGAGEMENT relevé 2026-11-17_131856 · SHA-256 du manifeste 9b7d309cc4bcb86d1629d31dbc263008759ee53f5542563f81e5276b47d3de35 · archivé 2026-11-17T13:18:58+00:00"
+    ]
+   }
+  },
+  "2026-11-17_123601": {
+   "errors": [],
+   "proof": {
+    "run_id": "44084631304",
+    "repository": "thomasgestioncassini/nice-agencies-open-audit",
+    "path": ".github/workflows/archive.yml",
+    "conclusion": "success",
+    "updated_at": "2026-11-17T12:36:44Z",
+    "created_at": "2026-11-17T12:35:51Z",
+    "html_url": "https://github.com/thomasgestioncassini/nice-agencies-open-audit/actions/runs/44084631304",
+    "engagement_lines": [
+     "ENGAGEMENT relevé 2026-11-17_123601 · SHA-256 du manifeste 9f10a1ce8f12f9c5d377555330dcb651ed249456179a8abe8891c674cfdcd478 · archivé 2026-11-17T12:36:03+00:00"
+    ]
+   }
+  },
+  "2026-11-17": {
+   "errors": [],
+   "proof": {
+    "run_id": "44081234613",
+    "repository": "thomasgestioncassini/nice-agencies-open-audit",
+    "path": ".github/workflows/archive.yml",
+    "conclusion": "success",
+    "updated_at": "2026-11-17T12:15:09Z",
+    "created_at": "2026-11-17T12:14:12Z",
+    "html_url": "https://github.com/thomasgestioncassini/nice-agencies-open-audit/actions/runs/44081234613",
+    "engagement_lines": [
+     "ENGAGEMENT relevé 2026-11-17 · SHA-256 du manifeste 1119af34c74a52ac5ec1057ecb1c7465441c16316e68e2434c32e616bd9a0979 · archivé 2026-11-17T12:14:23+00:00"
+    ]
+   }
+  }
+ },
+ "beacon": {
+  "chain": "52db9ba70e0cc0f6eaf7803dd07447a1f5477735fd3f661792ba94600c84e971",
+  "round": 34232212,
+  "randomness": "2512cc36acd8ecd011e2acd7df02c5fc692777331084ab79ce9f5da11fc579b7",
+  "signature": "8a0d16fbbff1399387e84592cbbccf9a138596e96352222387117d41f40b60ed1c4620f87f3d4ba072ecc62669b41411",
+  "url": "https://api.drand.sh/52db9ba70e0cc0f6eaf7803dd07447a1f5477735fd3f661792ba94600c84e971/public/34232212",
+  "fetched_utc": "2026-11-24T07:56:23+00:00"
+ },
+ "checks_errors": [],
+ "bls_signature_verified": true
+}
