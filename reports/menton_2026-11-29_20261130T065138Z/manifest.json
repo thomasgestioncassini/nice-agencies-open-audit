@@ -1,0 +1,26 @@
+{
+ "report_id": "menton_2026-11-29_20261130T065138Z",
+ "outputs_sha256": {
+  "anomalies.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+  "calculations.csv": "bfca2cc38097ea66cb451f880837f0c57e84f2fb83be38d19e94481fddf3f949",
+  "report.json": "b7afaaa31d517b28ffaa631b861a025178efe72d7380319ed5a12f571757a530",
+  "report.md": "070e9893b46ffc8ea4e353696a1f97bbdefa38f1910ed405577eedfd6275fe5d"
+ },
+ "snapshot": "snapshots-villes/menton/2026-11-29",
+ "snapshot_manifest_sha256": "0e69fe19a8417fc02cb333b40fa9ca261e422a85e8a1931171bcedd1aa9280de",
+ "inputs_sha256": {
+  "agences.csv": "acf6351b834e252424e77f5cc1ee783686812ce5eedb018ba753cee9b5df9b0e",
+  "agregats-plateformes.csv": "6e2cb3cb894a376e2e7246e9d113e1006795fc3ed29c9d1c8551161087dc5ac8",
+  "agregats-reference-nice.csv": "fc2e833aa41321990e1e36973a84c37fabd984c3ce35a55aa377b69858b293af",
+  "avis-elementaires.csv": "9b03c222edf4448929ba469c72e0b93b4a7f35c8e227f81d5682b585cd0e7d16",
+  "criteres-sites.csv": "57b7cc348c1de3b8c39dba194ec611b5c1ea4349700bbbc165f251fd0316987c",
+  "lectures.csv": "12b82a8a838006434025ae87523fbb4306733fcfac4764abbb6e274e5d3c2c99",
+  "methode-details.html": "caf3dee58378cf274782c9390eda3a098cc3b3739d998868ef36cbbf25f5adf8",
+  "parametres.json": "dea7055c51f4b4176d91687a9ef7fd8f984131e9d2a23755d552df5ba88f982e",
+  "relectures-exceptionnelles.csv": "82ef97640a08ca1370165415418e5c5072802009d7e823a0842a177d8d093f4a",
+  "sources-agences.csv": "59d0d00541437a9a25d21a728ad4431391aa2c900688b6a0f75c6d195c8a174b"
+ },
+ "code_version": "984da2574588fddd565e93aa7704773e529ea3b3",
+ "python": "3.12.16",
+ "command": "python -m auditor run snapshots-villes/menton/2026-11-29"
+}
