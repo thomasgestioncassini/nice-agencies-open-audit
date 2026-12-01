@@ -1,0 +1,137 @@
+{
+ "slot": "B",
+ "provider": "google",
+ "model_requested": "gemini-4-hydrogen",
+ "purpose": "confrontation",
+ "mandate_sha256": "a5d4b7aa13fc5b6f60752f1d938ba2b756a150d6e3b3f3dc72e1baf2622b4d12",
+ "input_sha256": "83d1b3d93be4717a72300437ee147121f5a59c0b3dc1003714bfcbbb99c58f62",
+ "input_chars": 119821,
+ "estimate_usd": 0.5116,
+ "model": "gemini-4-hydrogen",
+ "tokens_in": 40500,
+ "tokens_out": 10836,
+ "finish_reason": "STOP · identifiant de réponse 9KAOa-jENeu9kPIPnMzluA8",
+ "usd": 0.142,
+ "status": "ok",
+ "errors": [],
+ "output": {
+  "positions": [
+   {
+    "id": "A-1",
+    "position": "confirme",
+    "justification": "Les chiffres correspondent exactement a tests_biais.avis_non_precises : 3 930 avis non precises tous comptes sur 6 018 avis comptes (soit 65,3 %), et scenario_sans_non_precises modifie 120 rangs sur 124 (deplacement median 9,5, max 72, 9 membres du top 10 inchanges). La prudence sur l'interpretation du profil non precise est justifiee faute de textes individuels."
+   },
+   {
+    "id": "A-2",
+    "position": "confirme",
+    "justification": "resultats_deterministes.statuts indique bien donnees_primaires = non_verifiees et dedoublonnage = non_verifie. V-6 confirme l'absence des textes dans les exports, V-7 releve 14 occurrences sur les 6 agences citees sans permettre d'identifier des erreurs certaines, et I-13 decrit les seuils de rapprochement (70 % / 90 % ou metadonnees) et la priorite Opinion System > Immodvisor > Google."
+   },
+   {
+    "id": "A-3",
+    "position": "confirme",
+    "justification": "classement.editeur vaut SARL GESTION CASSINI et classement.agences_editeur liste gestion-cassini et immovendu, tandis que agences_editeur est vide et tests_biais.groups.editeur.n vaut 0 pour Antibes. Le constat distingue justement le conflit d'interets structurel de l'absence d'avantage direct mesurable a Antibes."
+   },
+   {
+    "id": "A-4",
+    "position": "confirme",
+    "justification": "Dans classement.methode, hono (17,9), conf (10,1) et info (4,7) totalisent 32,7 %, et methode.version precise que le niveau des honoraires, la confidentialite, le HTTPS et l'estimation en ligne ne sont pas notes. Les criteres de baremes_relus portent exclusivement sur la publication et la formalisation du bareme."
+   },
+   {
+    "id": "A-5",
+    "position": "confirme",
+    "justification": "agence-central-office et center-bay-immobilier recoivent bien 20/100 (valeur fixe) pour bareme illisible, et les textes relus ne contiennent aucun montant (Center Bay renvoyant a un document telechargeable). Sur un pilier de poids 17,9 %, l'ecart entre 20/100 (3,58) et 100/100 (17,9) atteint bien 14,32 points."
+   },
+   {
+    "id": "A-6",
+    "position": "confirme",
+    "justification": "Les moyennes de tests_biais.groups confirment un ecart de 22,44 points entre grand_volume_avis (n=42, 75,09) et petit_volume_avis (n=41, 52,65) et de 11,43 points entre reseau (n=20, 72,79) et independante (n=104, 61,36). Sur le pilier hono (poids 17,9 %), l'ecart de 85,7 contre 53,9 represente bien environ 5,69 points, et I-14 attribue 7,6 points au volume. Les limites methodologiques de ces groupes sont correctement rappelees."
+   },
+   {
+    "id": "A-7",
+    "position": "confirme",
+    "justification": "Les valeurs citees correspondent aux sorties de tests_biais.scenarios : avis_plus20 (84 rangs, max 10, top 10 = 9), avis_moins20 (85 rangs, max 14, top 10 = 10), hono_plus20 (82 rangs, max 12, top 10 = 10) et sans_anciennete (111 rangs, max 8, top 10 = 9), tous les scenarios maintenant 9 ou 10 agences du top 10."
+   },
+   {
+    "id": "A-8",
+    "position": "confirme",
+    "justification": "V-10d recense 22 agences sur 124 (17,7 %) avec valeur neutre 50, incluant les 6 agences citees. Selon I-10 (0 a 20 ans proportionnel) et le poids anc = 3,8, la note 50 equivaut a 10 ans d'anciennete (1,9 point final), soit un ecart theorique de -1,9 a +1,9 point selon l'age reel inconnu."
+   },
+   {
+    "id": "A-9",
+    "position": "confirme",
+    "justification": "V-10 regroupe 7 SIREN (15 agences), V-10b indique 0 date d'enseigne relevee sur 124, et V-10c, V-10e et V-10f sont a 0. Dans tests_biais.groups, societe_moins_10_ans (66,27) devance societe_10_ans_et_plus (65,63) de 0,64 point, contredisant l'idee d'un desavantage net automatique des societes recentes."
+   },
+   {
+    "id": "A-10",
+    "position": "confirme",
+    "justification": "recalcul.m_ref vaut 4,47 alors que I-2 mentionne 4,453 au 15/11/2026 pour la moyenne simple de Nice (agregats-plateformes.csv), sans inclure dans le paquet les donnees niçoises permettant de verifier ce calcul ni de tester une reference propre a Antibes."
+   },
+   {
+    "id": "A-11",
+    "position": "confirme",
+    "justification": "resultats_deterministes.statuts affiche complete et aucune_contradiction_repertoriee, alors que regles_appliquees_absentes_ou_contraires_au_texte contient I-4 (contradiction sur les doublons de regularite) et I-6 (ambiguite sur la redistribution d'un sous-critere), ainsi que des entrees non_documente munies d'un champ documented_by. Les scenarios I-4 et I-6 ont bien un effet nul a Antibes."
+   },
+   {
+    "id": "A-12",
+    "position": "confirme",
+    "justification": "I-7 confirme les arrondis intermediaires au dixieme et le tri sur la note au centieme face a l'extrait sur la note exacte (effet de 100 notes et 6 rangs d'une place, top 10 inchange). I-11 confirme le departage sur le total des avis tous profils confondus puis l'ordre interne, avec 0 changement de rang a Antibes."
+   },
+   {
+    "id": "A-13",
+    "position": "confirme",
+    "justification": "Chez access-properties, les tranches passees de 80 001 a 135 000 EUR puis superieur a 135 001 EUR excluent litteralement 135 001 EUR ; chez portier-immobilier-antibes, jusqu'a 100.000 EUR puis superieur a 100.001 EUR (et 30.000 / 30.001 EUR pour les garages) excluent litteralement 100 001 EUR et 30 001 EUR. Les autres criteres (67, 30, 48) sont bien verifies dans les deux textes."
+   },
+   {
+    "id": "A-14",
+    "position": "confirme",
+    "justification": "Dans texte_page de beemmo-agence-immobiliere-cote-d-azur, le forfait de 6 900 EUR quelle que soit la valeur du bien confirme 67/67 et 34/34, l'absence de mention TTC confirme 0/30, et la phrase sur le reglement par le notaire ne nomme pas explicitement le vendeur ou l'acquereur comme redevable malgre le contexte offre vendeur."
+   },
+   {
+    "id": "A-15",
+    "position": "confirme",
+    "justification": "Le texte de huinspect met principalement en avant le classement des meubles de tourisme et l'expertise, et celui de milan-cip l'immobilier neuf et la gestion de patrimoine (108 programmes), tous deux avec quatre zeros en honoraires. L'hypothese d'un controle de comparabilite est fondee sans conclure a tort a une erreur d'inclusion."
+   },
+   {
+    "id": "A-16",
+    "position": "confirme",
+    "justification": "resultats_deterministes.recalcul indique bien 124 agences examinees, 124 notes conformes, 0 divergente, 0 rang divergent et 0 frontiere d'arrondi ; les poids (43,6+19,9+17,9+10,1+4,7+3,8) totalisent 100 et les criteres (3+2+4+6+3+1) totalisent 19. La limite sur l'absence de code et de lignes individuelles est exacte."
+   },
+   {
+    "id": "A-17",
+    "position": "confirme",
+    "justification": "registre_entreprises.counts totalise 20 conformes, 11 registre_injoignable et 4 siren_non_publie sur 35 lignes, sans aucune discordance de date parmi les 20 paires comparables (exemples Remparts 1989-01-13, Orpi 2002-09-10 et Thomas Brunet 2005-07-01 verifies). La distinction entre erreur HTTP, experience declaree et age juridique est pertinente."
+   },
+   {
+    "id": "A-18",
+    "position": "confirme",
+    "justification": "Les textes extraits confirment les notes publiees pour Tanit (67/30/48/34), Nestenn (67/30/48/34), NC Immobilier (67/30/48/34 avec renvoi des modalites au mandat), Tamara (67/30/0/34) et BG Transactions (67/30/0/34, avec la coquille d'extraction 650 0,01 EUR signalee)."
+   },
+   {
+    "id": "A-19",
+    "position": "confirme",
+    "justification": "Pour activ-immo et avenir-immobilier-international, les mentions TTC et de payeur figurent uniquement dans la rubrique location, tandis que le tableau vente n'indique ni TTC ni payeur (confirmant 67/67, 0/30 et 0/48). La reserve sur 34/34 liee a l'absence de borne inferieure ou de signe explicite sur la premiere ligne (50 000 EUR ou 100 000 EUR) en extraction lineaire est exacte."
+   },
+   {
+    "id": "A-20",
+    "position": "confirme",
+    "justification": "Les pages relues de CAIS, Huinspect et Milan CIP ne comportent pas de bareme de vente, et celle de LMI (/location) ne porte que sur la location et la gestion avec tarifs TTC et payeurs. Aucun zero n'est contredit sur ces pages isolees, mais l'absence de bareme de vente sur le reste des sites ne peut etre etablie."
+   },
+   {
+    "id": "A-21",
+    "position": "confirme",
+    "justification": "Les relectures de garoupe et brun retournent status = contenu_insuffisant sans texte exploitable (notes publiees 67/30/0/34), et celles d'argent-group-immo et avis-immobilier-juan-les-pins retournent HTTPError (notes 0/0/0/0). Ces quatre cas sont bien indécidables a partir des donnees fournies."
+   },
+   {
+    "id": "A-22",
+    "position": "confirme",
+    "justification": "Les controles V-12a, V-12 (120 plateformes), V-15a a V-15e et V-13a/b/d/e rapportent tous 0 anomalie dans resultats_deterministes.controles. Le constat qualifie correctement ces elements de favorables tout en rappelant qu'ils reposent sur les exports du site."
+   },
+   {
+    "id": "A-23",
+    "position": "confirme",
+    "justification": "echantillon documente le snapshot antibes/2026-11-29, la regle 1.0, la graine, le round drand 34433812, 20 tirages aleatoires et 15 ajouts anciennete_comparable, avec bls_reverified et bls_signature_verified_at_draw a true. L'ecart temporel entre les observations d'honoraires (21-22 novembre) et les relectures (1er decembre) est exact et correctement interprete."
+   }
+  ],
+  "commentaire": "L'ensemble des 23 constats de l'autre auditeur est rigoureusement etaye par les donnees fournies pour Antibes, avec des natures epistemiques adaptees et des reserves explicites sur les limites du paquet (absence des textes d'avis, des notes individuelles, du corpus nicois servant au lissage m_ref et decalage de 9 a 10 jours entre l'observation initiale des baremes et leur relecture)."
+ }
+}

@@ -1,0 +1,1546 @@
+{
+ "counts": {
+  "lu": 35,
+  "aucune_url_publiee": 3,
+  "echec": 2,
+  "contenu_insuffisant (page dynamique ?)": 2
+ },
+ "rows": [
+  {
+   "agence": "aagestion",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "0",
+     "max": "67",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "0",
+     "max": "30",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "0",
+     "max": "34",
+     "date_observation": "2026-11-12"
+    }
+   ],
+   "url": "https://www.aagestion.net/docs/honoraire.pdf",
+   "utc": "2026-12-01T10:12:11+00:00",
+   "http": 200,
+   "sha256": "aa6d56a4bfbfeb03d580fc1aa7bb4068169dbca18d80895431260767a3442438",
+   "bytes": 235248,
+   "format": "pdf",
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "…00,00 Euros délivrée par Compagnie Européenne de Garanties et Cautions : CEGC R.C.S NICE : B 399 763 002 – N° SIRET : 399 763 002 000 17 APE : 703 A BARÊME DES HONORAIRES DE GESTION LOCATIVE Tarifs TTC applicables au 01/01/2026 – taux de TVA en vigueur 20% Honoraires de gestion (locations vides) en % des sommes encaissées De 1 à…",
+    "… LOCATIVE Tarifs TTC applicables au 01/01/2026 – taux de TVA en vigueur 20% Honoraires de gestion (locations vides) en % des sommes encaissées De 1 à 2 lots 9% TTC De 3 à 4 lots 8% TTC 5 lots et plus 7% TTC Honoraires de gestion (locations meublées à l’année) en % des sommes encaissées De 1 à 2 lots 10% TTC De 3 à 4 lots …",
+    "… 3 à 4 lots 8% TTC 5 lots et plus 7% TTC Honoraires de gestion (locations meublées à l’année) en % des sommes encaissées De 1 à 2 lots 10% TTC De 3 à 4 lots 9% TTC 5 lots et plus 8% TTC Honoraires de location Honoraires de réalisation des visites, de constitution du dossier locataire et de rédact ion du bail Conformément …"
+   ]
+  },
+  {
+   "agence": "abyla-bosse",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème trouvé mais illisible par notre outil : 20 sur 100 (valeur fixe)",
+     "points": "20",
+     "max": "100",
+     "date_observation": "2026-11-17"
+    }
+   ],
+   "url": "https://immobiliere-abc.com/en/legals/fees",
+   "utc": "2026-12-01T10:12:12+00:00",
+   "http": 200,
+   "sha256": "4a501210dbbe4daeca84fb1b379c5905588752704a79de5480155c1fb41afe8f",
+   "bytes": 17859,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": []
+  },
+  {
+   "agence": "agence-auguste-immobilier",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "0",
+     "max": "30",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-12"
+    }
+   ],
+   "url": "https://www.agence-auguste.fr/honoraires",
+   "utc": "2026-12-01T10:12:13+00:00",
+   "http": 200,
+   "sha256": "bbac303e5415ad0895fe4b5e8e6980ee486f75a2ef1941f61c743b6858684e1c",
+   "bytes": 97875,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "Honoraires | Auguste Immobilier Se connecter 0 fr en it Menu Fermer Accueil Ventes Estimation NOS BIENS VENDUS Locations Notre agence Agence immobilière à Nice Honoraires…",
+    "… Locations Notre agence Agence immobilière à Nice Honoraires Vente Type de mandat: Tous types de mandat Par exemple pour la vente : En cas d'inter-cabinet, nos honoraires ne dépasseront pas les valeurs exprimées au présent barème ainsi que la valeur indiquée sur la mandat de vente et/ou de recherche consenti par le mandant. Prix…",
+    "…- 150 000 € 8 % 151 000 € - 300 000 € 6 % > 300 000 € 5 % Terrains Type de mandat: Tous types de mandat Par exemple pour la vente : En cas d'inter-cabinet, nos honoraires ne dépasseront pas les valeurs exprimées au présent barème ainsi que la valeur indiquée sur la mandat de vente et/ou de recherche consenti par le mandant. Prix…"
+   ]
+  },
+  {
+   "agence": "agence-clemenceau",
+   "page": "site",
+   "points_publies": [],
+   "url": "",
+   "status": "aucune_url_publiee"
+  },
+  {
+   "agence": "agence-immobiliere-bogalet-immobilier-nice",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-17"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-12"
+    }
+   ],
+   "url": "https://www.bogalet-immobilier.com/baremes-et-honoraires/",
+   "utc": "2026-12-01T10:12:14+00:00",
+   "http": 200,
+   "sha256": "0466fa6b5127ced76cc1c4e302666b636cf9f50f76051fd1c4ed5ce845f67501",
+   "bytes": 140473,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "Barèmes et honoraires - Bogalet immobilier Aller au contenu Nous contacter Fr | En Fr | En Nous contacter Fr | En Barèmes et honoraires Montant de la Vente Honoraires TTC De 0 € à 2…",
+    "…e 100 001 € à 500 000 € 6% avec un minimum de 7 500 € De 500 001 € à 2 000 000 € 5% De 2 000 001 € à Au delà 4 % En cas de délégation de mandat, le montant des honoraires applicables reste celui du mandat principal. Accueil Rechercher un bien À propos de nous Nos recommandations Contactez-nous Accueil Rechercher un bien À propos…",
+    "…Stephane: +(33) 07 62 12 80 21 contact@bogalet-immobilier.com Facebook Instagram © 2023 – Bogalet Immobilier – Made by Anthony Profit, kulturecom.fr Barèmes et honoraires – Mentions légales – Conditions générales d’utilisation Manage Cookie Consent Nous utilisons des cookies pour optimiser notre site web et notre service. Foncti…"
+   ]
+  },
+  {
+   "agence": "agency-capitol",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "48",
+     "max": "48",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-12"
+    }
+   ],
+   "url": "https://medias.twimmopro.com/agencetwimmonet/969/969/66019b0f531c11f9b20f07f3-bareme.pdf",
+   "utc": "2026-12-01T10:12:17+00:00",
+   "http": 200,
+   "sha256": "93c290d94eda26cf5242404d69007e80f1cfebebc8007d75af06fb561d0eb7a0",
+   "bytes": 292958,
+   "format": "pdf",
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "HONORAIRES AGENCE CAPITOLE Dans le cadre d’une transaction immobilière, une agence percevra une rémunération (aussi appelée commission) basée sur un pourcentage du montan…",
+    "…sée sur un pourcentage du montant de cette transaction. En cas de signature par le vendeur d’un mandat de vente, la commission de l’Agence Capitole sera de 5 % TTC Honoraires forfaitaires concernant : - Les biens en dessous de 150 000 € ….. 7 500 € - Garages ou parkings ….. 3 000 € Cette commission est prévue à la charge …",
+    "…ssous de 150 000 € ….. 7 500 € - Garages ou parkings ….. 3 000 € Cette commission est prévue à la charge du vendeur (sauf accord entre les parties). BAREME DES HONORAIRES VALABLE POUR TOUS LES MANDATS DE VENTE SIGNÉS APRES LE 01/03/24"
+   ]
+  },
+  {
+   "agence": "aifel-immobilier",
+   "page": "site",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "0",
+     "max": "67",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "0",
+     "max": "30",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "0",
+     "max": "34",
+     "date_observation": "2026-11-12"
+    }
+   ],
+   "url": "http://www.aifelimmo.com/",
+   "utc": "2026-12-01T10:12:18+00:00",
+   "http": 200,
+   "sha256": "aa8ba3df51b0f89e15daf4d941447a9c8010f1cca99d3296cf38dbf106adced3",
+   "bytes": 14512,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": []
+  },
+  {
+   "agence": "antares-conseil-nathalie-mille",
+   "page": "site",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "0",
+     "max": "67",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "0",
+     "max": "30",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "0",
+     "max": "34",
+     "date_observation": "2026-11-12"
+    }
+   ],
+   "url": "http://www.antares-conseil.eu/",
+   "utc": "2026-12-01T10:12:20+00:00",
+   "http": 200,
+   "sha256": "ef246ac64fc195615cca1e588f1d24cb4fdd3c73c10e8915027d89f2dbeb23be",
+   "bytes": 94424,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": []
+  },
+  {
+   "agence": "aparte-immobilier",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème trouvé mais illisible par notre outil : 20 sur 100 (valeur fixe)",
+     "points": "20",
+     "max": "100",
+     "date_observation": "2026-11-17"
+    }
+   ],
+   "url": "https://aparte-immobilier.com/en/legals/fees",
+   "utc": "2026-12-01T10:12:22+00:00",
+   "http": 200,
+   "sha256": "381e17a826388c98f12e3943376c20fe567eeba4a4d098f87e8a47586ec64caa",
+   "bytes": 33895,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": []
+  },
+  {
+   "agence": "belgravia",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "48",
+     "max": "48",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-12"
+    }
+   ],
+   "url": "https://www.belgravia.fr/honoraires",
+   "utc": "2026-12-01T10:12:23+00:00",
+   "http": 200,
+   "sha256": "343374a685cbd6191738a1e77934ec111b8adf5330cc45f55a5480acb0275bba",
+   "bytes": 120258,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "Honoraires | Belgravia Se connecter 0 fr en es ru Menu Fermer VENTES LOCATIONS GESTION LOCATIVE L'AGENCE Agences immobilières à Nice et Villefranche-sur-Mer Honoraires HO…",
+    "…ATIONS GESTION LOCATIVE L'AGENCE Agences immobilières à Nice et Villefranche-sur-Mer Honoraires HONORAIRES VENTES 2025 Type de mandat: Tous types de mandat Nos honoraires sont à la charge du vendeur, sauf stipulation contraire prévue au mandat Barème des honoraires pour prestation unique : SUR IMMEUBLE D’HABITATION Jusqu’à 50 00…",
+    "…ndat Barème des honoraires pour prestation unique : SUR IMMEUBLE D’HABITATION Jusqu’à 50 000 € Forfait 5 000 € De 50.001 € à 300 000 € Au-delà de 300 001 € 6 % TTC du prix de vente 5% TTC du prix de vente AVIS DE VALEUR A partir de 250 € TTC Si le mandat est un professionnel de l'immobilier (promoteur, marchand de biens) …"
+   ]
+  },
+  {
+   "agence": "bellevue-gestion",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème trouvé mais illisible par notre outil : 20 sur 100 (valeur fixe)",
+     "points": "20",
+     "max": "100",
+     "date_observation": "2026-11-17"
+    }
+   ],
+   "url": "https://bellevuegestion.com/fr/fees",
+   "utc": "2026-12-01T10:12:24+00:00",
+   "http": 200,
+   "sha256": "b748bfbf3ea1fee7b2fdff3e28654670e72f46d3b731c76b5da651be8787523e",
+   "bytes": 10292,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "Agence immobilière BELLEVUE GESTION Accueil Accueil QUI SOMMES NOUS Gérance COPROPRIÉTÉ Ventes Locations EXTRANET Contact Nos honoraires Adhérent du BELLEVUE GESTION 34 Boulevard Pierre Sola 06300 Nice France contact@bellevuegestion.com ©2026 BELLEVUE GESTION Mentions légales Honoraires d'agence…"
+   ]
+  },
+  {
+   "agence": "cabinet-amandola",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-17"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-12"
+    }
+   ],
+   "url": "https://www.cabinetamandola.fr/docs/honoraires.pdf",
+   "utc": "2026-12-01T10:12:25+00:00",
+   "http": 200,
+   "sha256": "a2e6f2b60c0cd20df4ac3fd3e8c63cb951a4461d2662bf258159d85fcf96291a",
+   "bytes": 99632,
+   "format": "pdf",
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "…NTE-LOCATION : 04-93-80-44-70 Réception syndic sur rendez-vous uniquement. Mail : contact@cabinetamandola.fr TARIFICATION ANNEE 2021 PRESTATIONS TARIFICATIONS TTC (TVA 20 %) SYNDIC HONORAIRES FORFAITAIRES GESTION COURANTE JUSQU’A 10 LOTS DE 11 LOTS A 30 LOTS DE 31 LOTS A 50 LOTS AU DELA DE 50 LOTS PRESTATIONS ANNEXES ET …",
+    "…ES FORFAIT MINIMUM : 2650,00 € 250 €/LOT PRINCIPAL 240 €/LOT PRINCIPAL 220 €/LOT PRINCIPAL SUR DEMANDE ET DEVIS 1- LOCATIONS HABITATION PRISE EN CHARGE DOSSIER HONORAIRES LOCATION HABITATION honoraires afférents à la visite du preneur, à la constitution de son dossier et à la rédaction du bail : commission d’intermédiaire ETAT D…",
+    "…ABITATION honoraires afférents à la visite du preneur, à la constitution de son dossier et à la rédaction du bail : commission d’intermédiaire ETAT DES LIEUX : HONORAIRES DE GESTION (MISSIONS DEFINIES DANS LE MANDAT DE GERANCE) ASSURANCE GARANTIE LOYER PRESTATIONS PARTICULIERES : TARIF VACATION (HEURES OUVRABLES) PROCEDURE CONTE…"
+   ]
+  },
+  {
+   "agence": "cabinet-deger",
+   "page": "site",
+   "points_publies": [],
+   "url": "",
+   "status": "aucune_url_publiee"
+  },
+  {
+   "agence": "cabinet-reynier",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-26"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-26"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "48",
+     "max": "48",
+     "date_observation": "2026-11-26"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-26"
+    }
+   ],
+   "url": "https://www.cabinet-reynier.com/fr/mentions-legales/honoraires",
+   "utc": "2026-12-01T10:12:26+00:00",
+   "http": 200,
+   "sha256": "8262bb5c3fd615ba90e793262aef056745c91769de82dfd96b1cd7a5c40d096b",
+   "bytes": 12616,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "…ion Expertise Estimation Notre agence Contactez-nous Accueil Acheter Louer Gestion Notre agence Contactez-nous ©2026 Cabinet Reynier Mentions légales Médiation Honoraires d'agence Changer ses préférences cookies Design by Apimo™ Ce site est protégé par reCAPTCHA et les règles de confidentialité et les conditions d'utilisation de…"
+   ]
+  },
+  {
+   "agence": "century-21-lafage-horeca-commerces",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "48",
+     "max": "48",
+     "date_observation": "2026-11-17"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-12"
+    }
+   ],
+   "url": "https://www.lafage-horeca-commerces.com/fr/honoraires.cfm",
+   "utc": "2026-12-01T10:12:26+00:00",
+   "http": 200,
+   "sha256": "94c962e4e49946fe2c24213916ea7e6c9bc8ce655feb80243e42743609e9cb18",
+   "bytes": 21710,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "LAFAGE HORECA COMMERCES NICE, Spécialiste de la vente et location de commerces, locaux et bureaux Honoraires Nous contacter : 04 92 04 06 00 | Email : lafage@casaland.com Ma selection Toggle navigation Nos offres Vendre son commerce A la une Agence Transactions réalis…",
+    "…: 04 92 04 06 00 | Email : lafage@casaland.com Ma selection Toggle navigation Nos offres Vendre son commerce A la une Agence Transactions réalisées Partenaires Honoraires Contactez nous HABITATION Honoraires Honoraires transactions NOS HONORAIRES TRANSACTIONS SUR CESSION MURS COMMERCIAUX, DROIT AU BAIL ET FONDS DE COMMERCE La ré…",
+    "…S COMMERCIAUX, DROIT AU BAIL ET FONDS DE COMMERCE La rémunération du mandataire sera conforme aux barèmes officiels de l’agence, exprimés ci-après en référence TTC du prix de cession. Cette rémunération sera calculée par Tranches Cumulables du barème fixé, payable comptant par le mandant en cas d’acquisition. Inférieur à …"
+   ]
+  },
+  {
+   "agence": "century-21-lafage-promenade",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-12"
+    }
+   ],
+   "url": "https://www.french-riviera-property.com/en/honoraires.cfm",
+   "utc": "2026-12-01T10:12:27+00:00",
+   "status": "echec",
+   "error": "HTTPError"
+  },
+  {
+   "agence": "cimiez-immobilier",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "48",
+     "max": "48",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-12"
+    }
+   ],
+   "url": "https://cimiez-immobilier.fr/55-nos-honoraires.htm",
+   "utc": "2026-12-01T10:12:27+00:00",
+   "http": 200,
+   "sha256": "3bae3bd637e9510eba4adbee64432beef9040890da508f51be8f945d76c69923",
+   "bytes": 14367,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "…mmobilier Vente Studio • Nice Cimiez Vente 2 Pièces • Nice Cimiez Vente 3 Pièces • Nice Cimiez Vente 4 Pièces et + • Nice Cimiez Vente Maison • Nice Cimiez NOS HONORAIRES Mentions Légales Protection des Données Copyright Gullyweb 2026"
+   ]
+  },
+  {
+   "agence": "cot-ouest-immobilier-napoleon-iii",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "48",
+     "max": "48",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-12"
+    }
+   ],
+   "url": "https://medias.twimmopro.com/agencetwimmonet/308/308/6adf0ebe48154e6bff007825-bareme.pdf",
+   "utc": "2026-12-01T10:12:28+00:00",
+   "http": 200,
+   "sha256": "a83f1b082d24f9db0a00f80c75f9c88d013f7a25af6f51a26eb5fa6ad227f8de",
+   "bytes": 414490,
+   "format": "pdf",
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "Le 23 octobre 2026 HONORAIRES DE TRANSACTION Les honoraires sont la charge du vendeur, sauf stipulation contraire prévue au mandat, et sont calculés sur le prix de mise en vente du bien. Va…",
+    "…ation contraire prévue au mandat, et sont calculés sur le prix de mise en vente du bien. Valeur d’immeuble à usage d’habitation, Commercial et/ou professionnel Honoraires T.T.C Appartements, Maisons : De 0 à 79.999 € Forfait 6.000 € De 80.000€ à 199.999 € 7 % A partir de 200.000 € 6 % Locaux commerciaux et/ou professionnels Murs…",
+    "… Bâtis 10 % Parkings, Box, Garages Forfait 4.000 € Avis de valeur hors mise en vente (forfait) Rappel : un avis de valeur ne constitue pas une expertise. 360 € T.T.C HONORAIRES DE LOCATION (Les honoraires facturés au locataire respectent les plafonds prévus par la loi ALUR et le décret n°2014-890 du 1er août 2014) Prestatio…"
+   ]
+  },
+  {
+   "agence": "cote-sea-immobilier",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème trouvé mais illisible par notre outil : 20 sur 100 (valeur fixe)",
+     "points": "20",
+     "max": "100",
+     "date_observation": "2026-11-17"
+    }
+   ],
+   "url": "https://cotesea.com/fr/mentions-legales/honoraires",
+   "utc": "2026-12-01T10:12:29+00:00",
+   "http": 200,
+   "sha256": "6d066ff4f36dfae01c5dfa4840a7bd65ec37acf91e8f872b7efd73dcb9624a89",
+   "bytes": 6512,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "Agence immobilière Cote Sea Immobilier Nos honoraires ©2026 Cote Sea Immobilier Mentions légales Honoraires d'agence Changer ses préférences cookies Design by Apimo™ Ce site est protégé par reCAPTCHA et les règles…"
+   ]
+  },
+  {
+   "agence": "de-portu-immobilier",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-17"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-12"
+    }
+   ],
+   "url": "https://www.af-de-portu.com/bareme.pdf",
+   "utc": "2026-12-01T10:12:30+00:00",
+   "http": 200,
+   "sha256": "7043ba7233495a02f00fc05d6812622ca7f57af47e87213afa5320c999ae55cd",
+   "bytes": 92035,
+   "format": "pdf",
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "TARIF DES HONORAIRES PRINCIPAUX SYNDIC - ADMINISTRATION DE BIENS - TRANSACTION I - GERANCE DE TOUS LOCAUX Appartements – locaux commerciaux ou professionnels – viagers etc… 6 % H.T…",
+    "… I - GERANCE DE TOUS LOCAUX Appartements – locaux commerciaux ou professionnels – viagers etc… 6 % H.T. II - SYNDIC DE COPROPRIETE Pour la gestion courante les honoraires annuels sont fixés à : 200 € H.T. PAR LOT PRINCIPAL Merci de nous consulter pour une proposition personnalisée, ce tarif peut être ajusté en fonction de la cop…",
+    "…partements – villas – propriétés – cession de parts dans les sociétés immobilières – viagers (sur valeur vénale et globale de l’immeuble) Jusqu’à 50 000 - 10 % T.T.C. De 50 001 à 200 000 € - 7 % T.T.C. Au delà de 200 000 € - 6 % T.T.C. IV - VENTE D’IMMEUBLE A USAGE COMMERCIAL OU INDUSTRIEL TERRAINS FONDS DE COMMERCE Cession…"
+   ]
+  },
+  {
+   "agence": "engel-volkers-nice",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "48",
+     "max": "48",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-12"
+    }
+   ],
+   "url": "https://a.storyblok.com/f/209096/x/5e17e1bd4f/bareme-honoraires-cote-d-azur.pdf",
+   "utc": "2026-12-01T10:12:31+00:00",
+   "http": 200,
+   "sha256": "1e03981760125a291db0fe4153f29684fcc3a2c14dbe3944b34ebde20d6ce933",
+   "bytes": 98538,
+   "format": "pdf",
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "HONORAIRES - BARÈME Côte d’Azur - IMMOBILIER RÉSIDENTIEL - VENTE - Plus de 200 001€ 6% TTC du prix de vente Jusqu’à 200 000€ 10% TTC du prix de vente (minimum forfait 10 …",
+    "…RÈME Côte d’Azur - IMMOBILIER RÉSIDENTIEL - VENTE - Plus de 200 001€ 6% TTC du prix de vente Jusqu’à 200 000€ 10% TTC du prix de vente (minimum forfait 10 000€ TTC) Garage et terrain 10% TTC du prix de vente (minimum forfait 5 000€ TTC) Cave Forfait 3 000€ TTC Les honoraires représentent les pourcentages et prix applicabl…",
+    "…C du prix de vente (minimum forfait 5 000€ TTC) Cave Forfait 3 000€ TTC Les honoraires représentent les pourcentages et prix applicables à nos prestations. Les honoraires sont à la charge du vendeur, sauf dispositions contraires au mandat confié à l'agence, incluant la TVA à 20%. - LOCATION - Montant HT Montant TTC A la charge P…"
+   ]
+  },
+  {
+   "agence": "etude-lotte-gallo",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-17"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-12"
+    }
+   ],
+   "url": "https://etudelotte.com/en/legals/fees",
+   "utc": "2026-12-01T10:12:32+00:00",
+   "http": 200,
+   "sha256": "6d50e49329c33ca6972f420257e96e63a0b1d51c8469bdce2908d6d9f8ef4d37",
+   "bytes": 26821,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "…TE Selection Mrs. Ms. Mr. Sale Rental Apartment House Business Garage/Parking Send e-mail alert Home Sales Rentals Sell Our agencies Contact us Télécharger nos honoraires Home Sales Rentals Sell Our agencies Contact us Facebook Instagram Youtube Linkedin TikTok ©2026 ETUDE LOTTE Legal notice Agency fees Change cookies settings D…"
+   ]
+  },
+  {
+   "agence": "gairaut-immobilier-nice-nord",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "48",
+     "max": "48",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-12"
+    }
+   ],
+   "url": "https://www.gairautimmobilier.com/nos-tarifs.html",
+   "utc": "2026-12-01T10:12:32+00:00",
+   "http": 200,
+   "sha256": "ed7f3c18d1b5cb6f12c3d70a9260cd366ac8a0e1cac6a378b8148d44dacdfbb7",
+   "bytes": 26628,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "… des tarifs Arrêté du 29 juin 1990 / Loi ALUR / Arrêté du 26 janvier 2022 Tarifs maximums applicables aux mandats de vente à partir du 01.02.2025 (rémunération à la charge du vendeur) ou aux mandats de recherche (rémunération à la charge de l'acquéreur). Formule « Simplicité » Formule « Confiance » Formule « Sérénité » MANDAT SIM…",
+    "…unération à la charge de l'acquéreur). Formule « Simplicité » Formule « Confiance » Formule « Sérénité » MANDAT SIMPLE MANDAT SEMI-EXCLUSIF MANDAT EXCLUSIF 6 % TTC maximum sur le prix public O sans exclusivité, il vous permet de confier l'affaire à plusieurs professionnels, tout en gardant la possibilité d'effectuer vous-…",
+    "…nt la possibilité d'effectuer vous-même la recherche d'un acheteur. La rémunération ne sera due qu'à l'agent immobilier ayant réussi à réaliser la vente. 5,5 % TTC maximum sur le prix public O vous donnez un mandat à un professionnel de l'immobilier tout en vous gardant la possibilité de vendre votre bien par vous-même. V…"
+   ]
+  },
+  {
+   "agence": "gestion-cassini",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur) (gel de l'éditeur : phrase ajoutée après la lecture du 12/11/2026, comptée à la lecture de janvier 2027)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-18"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-12"
+    }
+   ],
+   "url": "https://www.gestioncassini.com/fr/mentions-legales/honoraires",
+   "utc": "2026-12-01T10:12:33+00:00",
+   "http": 200,
+   "sha256": "12877225a5f859e46eec5eebd73bcd29b935dc161a203d8b605ff182965a53b4",
+   "bytes": 168374,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "Honoraires immobiliers à Nice | Gestion Cassini Biens à louer Bien à vendre Qui est Gestion Cassini ? Nos solutions Faire gérer Louer Vendre Acheter Estimer mon bien Assu…",
+    "… Contactez-nous Blog Estimation gratuite 12 rue François Guisol — Port Nicéa, 06300 Nice 04 93 26 17 18 contact@gestioncassini.com Accueil / Mentions légales / Honoraires ★★★★★ 4,7/5 · 273 avis vérifiés · Opinion System Honoraires TVA incluse au taux de 20 % Transaction Mandat de vente Locaux à usage d’habitation ou professionne…",
+    "… · Opinion System Honoraires TVA incluse au taux de 20 % Transaction Mandat de vente Locaux à usage d’habitation ou professionnel sur le prix net vendeur 1 6 % TTC Garages et parkings sur le prix net vendeur 2 10 % TTC Terrains à bâtir sur le prix net vendeur 1 10 % TTC Locaux commerciaux sur le prix net vendeur 1 (murs) …"
+   ]
+  },
+  {
+   "agence": "giletta-immobilier",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "48",
+     "max": "48",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-12"
+    }
+   ],
+   "url": "https://www.giletta-properties.com/honoraires",
+   "utc": "2026-12-01T10:12:35+00:00",
+   "http": 200,
+   "sha256": "01a1d89a8d75d16e39fe500f24c8f8b3a7169b7a5b67be4776e4968351675d1f",
+   "bytes": 129798,
+   "status": "lu",
+   "text_truncated": true,
+   "citations": [
+    "Honoraires | Giletta Immobilier Espace propriétaire fr 0 Fermer Location meublé etudiant Location meublé Location vide Location parking/garage Vente Gestion locative Se c…",
+    "… Location meublé Location vide Location parking/garage Vente Gestion locative Se connecter Espace propriétaire Extranet propriétaire / locataire Rechercher Nos honoraires Agence immobilière Nice Honoraires Honoraires à charge VENDEUR sauf stipulation contraire au mandat Type de mandat: Tous types de mandat Honoraires au 06/05/20…",
+    "…DEX 9 TVA INTRACOMMUNAUTAIRE FR91432482933 MEDIATION ANM association Nationale des médiateurs ANM Conso 62 rue Tiquetonne 75002 PARIS contact@anm-conso.com NOS HONORAIRES : VENTE ET LOCATION BAREME HONORAIRES VENTE HONORAIRES à charge VENDEUR sauf stipulation contraire au Mandat PRESTATIONS PRESTATIONS Appartements HONORAIRES TT…"
+   ]
+  },
+  {
+   "agence": "groupe-nice-transactions",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "48",
+     "max": "48",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-12"
+    }
+   ],
+   "url": "https://arthurimmo-files-production.s3.fr-par.scw.cloud/public/yFGtFdwRshSfSewhCWv1YMNuBPaGVrabozShH6Bo.pdf",
+   "utc": "2026-12-01T10:12:36+00:00",
+   "http": 200,
+   "sha256": "c78e41ca421a4ea96c29e2fa19e53c9f0c0a8d42b15a22b3ec36aee63658a9a6",
+   "bytes": 282536,
+   "format": "pdf",
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "TTC 40 000 € 9% TTC 40 001 € et 70 000 € 8% TTC 70 001 € et 100 000 € 3 € TTC / m² A la charge du locataire et A la charge du bailleur 7% TTC 100 001 € et 149 000 …",
+    "… € 9% TTC 40 001 € et 70 000 € 8% TTC 70 001 € et 100 000 € 3 € TTC / m² A la charge du locataire et A la charge du bailleur 7% TTC 100 001 € et 149 000 € 10 € TTC / m² A la charge du locataire et A la charge du bailleur 6% TTC 149 001 € 200 € TTC A la charge du bailleur Avec assurance Sans assurance 10,5% TTC mensuel** 9…",
+    "… m² A la charge du locataire et A la charge du bailleur 6% TTC 149 001 € 200 € TTC A la charge du bailleur Avec assurance Sans assurance 10,5% TTC mensuel** 9% TTC mensuel nice-nord@groupenicetransactions.fr 06300 Nice Tél: 04.83.66.16.40 nice-est@groupenicetransactions.fr Honoraires transactions à la charge du vendeur* 3…"
+   ]
+  },
+  {
+   "agence": "home-gestion-service",
+   "page": "site",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "0",
+     "max": "67",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "0",
+     "max": "30",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "0",
+     "max": "34",
+     "date_observation": "2026-11-12"
+    }
+   ],
+   "url": "https://homegestionservice.fr/",
+   "utc": "2026-12-01T10:12:38+00:00",
+   "http": 200,
+   "sha256": "0985a28dd8582561fb0acad894c372e3515b1454f30dfa6a046abc23e442ae9f",
+   "bytes": 373375,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "…hésitez plus. Contactez-nous Prénom & Nom Email Message 3 + 7 = Envoyer  04 93 62 84 34  info@homegestionservice.fr  27, Ave Maréchal FOCH 06000 NICE Copyright Tineesi | Mentions Légales | Politique de confidentialité Translate » Nous utilisons des cookies pour vous garantir la meilleure expérience sur notre site web.…"
+   ]
+  },
+  {
+   "agence": "home-on-riviera",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "0",
+     "max": "30",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-17"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-12"
+    }
+   ],
+   "url": "https://homeonriviera.com/en/legals/fees",
+   "utc": "2026-12-01T10:12:39+00:00",
+   "http": 200,
+   "sha256": "1259de1207511ddbcb39428aee7be50796e2e283c1b44a601e3d9557c584c9fb",
+   "bytes": 16155,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": []
+  },
+  {
+   "agence": "immobiliere-prestige",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-17"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "0",
+     "max": "30",
+     "date_observation": "2026-11-17"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "48",
+     "max": "48",
+     "date_observation": "2026-11-17"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-17"
+    }
+   ],
+   "url": "https://www.immobiliereprestige.com/fr/mentions-legales/honoraires",
+   "utc": "2026-12-01T10:12:40+00:00",
+   "http": 200,
+   "sha256": "85c8acf76869801beea8d8addc082702feb0561c75df1b6e25a321929c599a55",
+   "bytes": 10321,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "Agence immobilière IMMOBILIERE PRESTIGE fr français English Accueil Vente Location Biens vendus récemment Gestion Contactez-nous Honoraires Accueil Vente Location À propos Gestion ©2026 IMMOBILIERE PRESTIGE Mentions légales Honoraires d'agence Changer ses préférences cookies Design by Apimo™ Ce sit…"
+   ]
+  },
+  {
+   "agence": "immobiliere-roseland-nice-ouest",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "0",
+     "max": "67",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "0",
+     "max": "30",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "0",
+     "max": "34",
+     "date_observation": "2026-11-12"
+    }
+   ],
+   "url": "https://www.immobiliereroseland.fr/i/redac/honoraires",
+   "utc": "2026-12-01T10:12:40+00:00",
+   "http": 200,
+   "sha256": "f2fa5820f4c32fdcb9866d549a4dfe8776c02231c0d1fff9e7fc566a1e964d67",
+   "bytes": 57469,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "Agence Nice Ouest fr 0 Accueil Ventes Locations Gestion Notre agence Estimation Assurance Accueil Nos Honoraires Nos honoraires Locaux commerciaux et fonds Type de mandat: Tous types de mandat Minimum de perception : 3000 € TTC Prix de vente Valeur 152 000 € 10 % > 152 00…",
+    "…nimum de perception : 3000 € TTC Prix de vente Valeur 152 000 € 10 % > 152 000 € 6 % Terrains Type de mandat: Tous types de mandat Minimum de perception 3000 € TTC Prix de vente Valeur > 10 % Locaux commerciaux et fonds Type de mandat: Tous types de mandat Minimum de perception 3000 € TTC Taux : 8 % TTC Prix de vente Vale…",
+    "…0 % Locaux commerciaux et fonds Type de mandat: Tous types de mandat Minimum de perception 3000 € TTC Taux : 8 % TTC Prix de vente Valeur > 8 % Vide et meublée Honoraires de location bailleur : 13€ ttc du m² Honoraires à la charge du locataire : honoraires de visite, constitution du dossier et rédaction du bail : 10 € TTC / m2 H…"
+   ]
+  },
+  {
+   "agence": "immovendu",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur) (gel de l'éditeur : phrase ajoutée après la lecture du 12/11/2026, comptée à la lecture de janvier 2027)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-18"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-12"
+    }
+   ],
+   "url": "https://www.immo-vendu.fr/honoraires/",
+   "utc": "2026-12-01T10:12:41+00:00",
+   "http": 200,
+   "sha256": "aa68a7a7cbb05cdb05d0f88f764a8defd91d37da34072138feb46bd706a1dfd4",
+   "bytes": 122151,
+   "status": "lu",
+   "text_truncated": true,
+   "citations": [
+    "ImmoVendu | Les honoraires de l'agence immobilière à Nice Aller au contenu Vendre mon bien Acheter un bien Vendre mon bien Acheter un bien Acheter Vendre Acheter Vendre Enregistrer ma re…",
+    "…sommes nous ? Nos biens vendus Nos témoignages Notre blog Nous contacter Notre équipe vous attend pour faire de votre projet immobilier une réussite. ImmoVendu Honoraires Nos honoraires TVA incluse au taux de 20% ! Transactions Locaux à usage d'habitation ou professionnel sur le prix NET VENDEUR* 6% TTC Garages et parkings sur l…",
+    "…use au taux de 20% ! Transactions Locaux à usage d'habitation ou professionnel sur le prix NET VENDEUR* 6% TTC Garages et parkings sur le prix NET VENDEUR** 6% TTC Terrains à bâtir sur le prix NET VENDEUR* 10% TTC Locaux commerciaux sur le prix NET VENDEUR* (Mur) 10% TTC Avis de valeur VENALE 150 € TTC Rapports d'EXPERTIS…"
+   ]
+  },
+  {
+   "agence": "l-agence-rivoli",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-17"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-12"
+    }
+   ],
+   "url": "https://www.lagencerivoli.fr/media/images/upload/Honoraires-2023.pdf",
+   "utc": "2026-12-01T10:12:44+00:00",
+   "status": "echec",
+   "error": "URLError"
+  },
+  {
+   "agence": "m-a-v-developpement-immobilier",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "48",
+     "max": "48",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-12"
+    }
+   ],
+   "url": "https://mav-developpement-immobilier.fr/fr/honoraires-agence-immobiliere",
+   "utc": "2026-12-01T10:12:47+00:00",
+   "http": 200,
+   "sha256": "c5ab86ea4d820b3d433ec4db82d785e3b1132df707655f0da2242bf39dae0afe",
+   "bytes": 32174,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "Honoraires de votre agence immobilière - M.A.V Développement Immobilier Sélection Madame Mademoiselle Monsieur Vente Appartement Maison Envoyer Alerte e-mail Facebook Ins…",
+    "…il Ventes 30EME AVENUE Biens vendus Notre agence Nos services Estimation Valorisation VISIBILITE OPTIMALE Rénovation Avis Clients Actualités Contactez-nous Nos honoraires : transparence et clarté pour vos projets immobiliers Navigation Accueil Notre agence Contactez-nous Contactez-nous M.A.V. Développement Immobilier 3 rue Eugèn…",
+    "…e +33 6 12 77 13 45 contact@mav-immobilier.fr Langues Suivez-nous Facebook Instagram Youtube My Business ©2026 M.A.V. Développement Immobilier Mentions légales Honoraires d'agence Changer ses préférences cookies Design by Apimo™ Ce site est protégé par reCAPTCHA et les règles de confidentialité et les conditions d'utilisation de…"
+   ]
+  },
+  {
+   "agence": "midem-nice-ouest-immobilier",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "0",
+     "max": "30",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "48",
+     "max": "48",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-12"
+    }
+   ],
+   "url": "https://www.midem-immobilier.fr/honoraires",
+   "utc": "2026-12-01T10:12:47+00:00",
+   "http": 200,
+   "sha256": "64bba04f1e6bafeaf2bf4cdde8bc1780bde43b8a8d5c8fbf21d7e1d9abfb4411",
+   "bytes": 186744,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "Honoraires | Midem Immobilier Se connecter Espace Bailleur / Locataire Espace Propriétaire 0 fr Menu Accueil Vente Location Gestion Estimation Alerte e-mail Notre agence …",
+    "…NUMBERANNONCES% annonces\"> Voir les 42 annonces Réinitialiser Faites estimer votre bien par un professionnel Estimer votre bien Agence Immobilière à Nice Ouest Honoraires HONORAIRES sur VENTES Type de mandat: Tous types de mandat Nos honoraires inclus dans les annonces à la charge du VENDEUR (sauf indication contraire) ne dépass…",
+    "…valeurs exprimées au présent barème ainsi que la valeur indiquée sur le mandat de vente et/ou de recherche consenti par le mandant. En cas d'inter-agences, nos honoraires seront partagés et le cas échéant basés sur les honoraires consentis par le mandant sur délégation de mandat signée par le confrère. Prix de vente Valeur 50 00…"
+   ]
+  },
+  {
+   "agence": "miramar-immobilier",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "48",
+     "max": "48",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-12"
+    }
+   ],
+   "url": "https://miramarimmo.com/honoraires-dagence/",
+   "utc": "2026-12-01T10:12:48+00:00",
+   "http": 200,
+   "sha256": "f3c143cb9add0f93d83d68838f76c397b0962465acd4b0579f7859f1919b700f",
+   "bytes": 69565,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "Honoraires d'agence - MIRAMAR REAL ESTATE Aller au contenu Acheter Vendre Estimation ESTIMER MON BIEN Accueil Acheter Locations Vendre Estimation Propriétés vendues Notre…",
+    "…timation Propriétés vendues Notre agence Nos secteurs Contact Private office Instagram Miramar real estate 7/13 Bd Franck Pilatte, 06300 Nice +33 4 93 56 66 05 HONORAIRES D’AGENCE Conformément à l’arrêté du 10 janvier 2017 relatif à l’information des consommateurs par les professionnels intervenant dans une transaction immobiliè…",
+    "…r 2017 relatif à l’information des consommateurs par les professionnels intervenant dans une transaction immobilière, nous vous informons que l’ensemble de nos honoraires sont à la charge du vendeur , sauf mention contraire précisée dans l’annonce. Ils sont calculés en pourcentage du prix de vente et comprennent l’ensemble des p…"
+   ]
+  },
+  {
+   "agence": "mon-reseau-immo",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "48",
+     "max": "48",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-12"
+    }
+   ],
+   "url": "https://assets.adaptimmo.com/bareme/06007/bareme.pdf",
+   "utc": "2026-12-01T10:12:51+00:00",
+   "http": 200,
+   "sha256": "84ac399cc4eb0d6ebc66796e9a413e9f67a9240f889ff98f410606eb7d732b7e",
+   "bytes": 121063,
+   "format": "pdf",
+   "status": "contenu_insuffisant (page dynamique ?)"
+  },
+  {
+   "agence": "nice-carre-d-or-immobilier",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-17"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-17"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "48",
+     "max": "48",
+     "date_observation": "2026-11-17"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-17"
+    }
+   ],
+   "url": "https://api.apimo.pro/document_agency/13004?secret=f0fe601105",
+   "utc": "2026-12-01T10:12:52+00:00",
+   "http": 200,
+   "sha256": "48439ded90d842eb6434d6157ab8a121d35e233f6b1fdb183478a13beff684fe",
+   "bytes": 189948,
+   "format": "pdf",
+   "status": "contenu_insuffisant (page dynamique ?)"
+  },
+  {
+   "agence": "resid-immo",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "0",
+     "max": "30",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-17"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-12"
+    }
+   ],
+   "url": "https://www.residimmo.fr/honoraires",
+   "utc": "2026-12-01T10:12:54+00:00",
+   "http": 200,
+   "sha256": "7dc8f1ff49743937b68f9223923041cda99cf4a060e0c5ed61781358e5e08d25",
+   "bytes": 196433,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "Honoraires | Resid' Immo Espace propriétaire 0 fr Menu Accueil ACHETER Retour Residentiel Professionnel NOS TERRAINS LOUER Retour Residentiel Professionnel VENDRE GESTION…",
+    "…iltrer %NUMBERANNONCES% annonces\"> Voir les 25 annonces Réinitialiser Faites estimer votre bien par un professionnel Estimer votre bien Agence immobilière Nice Honoraires Villas - Appartements - Maison de village Type de mandat: Tous types de mandat Par exemple pour la vente : En cas d'inter-cabinet, nos honoraires ne dépasseron…",
+    "…eurs exprimées au présent barème ainsi que la valeur indiquée sur la mandat de vente et/ou de recherche consenti par le mandant. Par exemple pour la location : Honoraires à la charge du locataire : Honoraires de visite du preneur, constitution de son dossier et rédaction du bail : 8 €TTC du m2 en hors zone tendu et 10 € TTC du m…"
+   ]
+  },
+  {
+   "agence": "sas-reutter-invest",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-17"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-12"
+    }
+   ],
+   "url": "https://api.apimo.pro/document_agency/23520?secret=5ebee85e4f",
+   "utc": "2026-12-01T10:12:55+00:00",
+   "http": 200,
+   "sha256": "dffa543ffd6aa2370868d2f631d51881c113156084c042443484e1f481b84ee2",
+   "bytes": 92526,
+   "format": "pdf",
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "HONORAIRES DE GESTION Pour la gestion courante de votre bien (meublé / nu / stationnement / locaux commerciaux et bureaux professionnels), le montant des honoraires s’élè…",
+    "…onnels), le montant des honoraires s’élève à 7 % H.T sur l’ensemble des encaissements. • Assurance Garantie des Loyers Impayés o Taux cotisation assurance : 3% TTC o Natures garanties : Loyer impayés / Dégradation immobilière / Départ prématuré • Représentation aux assemblées générales o Heures ouvrables : 50 € H.T o Hors…",
+    "…impayés / Dégradation immobilière / Départ prématuré • Représentation aux assemblées générales o Heures ouvrables : 50 € H.T o Hors heures ouvrables : 70 € H.T HONORAIRES DE LOCATION Pour tout local à usage d’habitation (vides ou meublés) : • Locataire : o Honoraires de visite, constitution du dossier, et rédaction du bail : 10 …"
+   ]
+  },
+  {
+   "agence": "tetra-finance",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "48",
+     "max": "48",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-12"
+    }
+   ],
+   "url": "https://www.tetrafinance.com/mentions-legales/#nos-tarifs",
+   "utc": "2026-12-01T10:12:57+00:00",
+   "http": 200,
+   "sha256": "7412eb78f419c6ef63178e7231180595fb25eff0b6f12f6178a0adb3a670d62e",
+   "bytes": 183046,
+   "status": "lu",
+   "text_truncated": true,
+   "citations": [
+    "…traite Individuel (PERIN) Plan d’Epargne Retraite d’Entreprise Collectif (PERECO) Immobilier PÔLE IMMOBILIER Nos biens à la vente Faîtes estimer votre bien Nos honoraires immobiliers ACTUALITÉS CONTACT +33 (0) 4 93 81 24 15 Contactez-nous Cabinet de conseil en gestion de patrimoine ACCUEIL QUI SOMMES-NOUS ? Qui sommes-nous ? Nos…",
+    "…traite Individuel (PERIN) Plan d’Epargne Retraite d’Entreprise Collectif (PERECO) Immobilier PÔLE IMMOBILIER Nos biens à la vente Faîtes estimer votre bien Nos honoraires immobiliers ACTUALITÉS CONTACT Mentions légales TETRA FINANCE SARL au capital de 40 000 € 492 556 436 RCS Nice Siège social : 10 rue Delille 06000 Nice Tél : +…",
+    "…rmatique et Libertés ne sont pas respectés, vous pouvez adresser une réclamation en ligne à la CNIL ou par courrier postal. Nos tarifs Type de transaction Prix Honoraires TTC Vente > 0 € 6,00 % À la charge du vendeur sauf convention contraire précisée dans le mandat. Ces taux s’entendent TVA comprise. Ils comprennent les prestat…"
+   ]
+  },
+  {
+   "agence": "viager-europe-cabinet-daubry",
+   "page": "site",
+   "points_publies": [],
+   "url": "",
+   "status": "aucune_url_publiee"
+  },
+  {
+   "agence": "vincent-bosse-immobilier",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-17"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-12"
+    }
+   ],
+   "url": "https://vbimmo.fr/uploads/websites/1967/GRILLE%20TARIFAIRE%20AGENCE.pdf",
+   "utc": "2026-12-01T10:12:59+00:00",
+   "http": 200,
+   "sha256": "8dc92facf0afdd0c1828e2ea39eb0e639d10dd8421eb3988e3ab4a6309fd5c23",
+   "bytes": 174805,
+   "format": "pdf",
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "GRILLE TARIFAIRE AGENCE TRANSACTIONS IMMOBILIERES : Pourcentages et honoraires TTC De 1 à 35.000€ 3000€ De 35001 à 150.000€ 6% Au-dessus de 150.000€ 5% EXPERTISES IMMOBILIERES : APPARTEMENT TYPE 1 et 2 PIECES 300€ 3 ET 4 PIECES 400€ 5 PIE…",
+    "…IONS VIDES ET MEUBLEES Incluant la recherche du locataire, constitution du dossier, vérification solvabilité, rédaction du bail et de l’état des lieux d’entrée A la charge du locataire 10€ par m² + 3€ par m² pour l’état des lieux A la charge du propriétaire 13€ par m² + 70€ d’honoraires commercialisation FRAIS DE GESTION PROPRIAT…",
+    "…r l’état des lieux A la charge du propriétaire 13€ par m² + 70€ d’honoraires commercialisation FRAIS DE GESTION PROPRIATAIRES ET GARANTIE DES LOYERS IMPAYES 8% TTC DU MONTANT DES SOMMES ENCAISSEES POUR LE MANDANT GLI 2,7% TTC DU MONTANT DU LOYER CHARGES COMPRISES (Contrat MMA – Loyers impayés, Frais de contentieux et proc…"
+   ]
+  }
+ ]
+}

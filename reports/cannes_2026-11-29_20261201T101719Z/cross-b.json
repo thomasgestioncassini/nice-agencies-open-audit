@@ -1,0 +1,137 @@
+{
+ "slot": "B",
+ "provider": "google",
+ "model_requested": "gemini-4-hydrogen",
+ "purpose": "confrontation",
+ "mandate_sha256": "a5d4b7aa13fc5b6f60752f1d938ba2b756a150d6e3b3f3dc72e1baf2622b4d12",
+ "input_sha256": "31e1acfc4e0ef2075c215af597076246cb704d3ef04fdaae43c9a29add3785d0",
+ "input_chars": 132015,
+ "estimate_usd": 0.5177,
+ "model": "gemini-4-hydrogen",
+ "tokens_in": 48050,
+ "tokens_out": 9074,
+ "finish_reason": "STOP · identifiant de réponse mZ8Oa77DHMKgkPIPlpnV2As",
+ "usd": 0.1401,
+ "status": "ok",
+ "errors": [],
+ "output": {
+  "positions": [
+   {
+    "id": "A-1",
+    "position": "confirme",
+    "justification": "Les données de tests_biais.avis_non_precises confirment exactement ces chiffres : 8 098 avis non précisés sur 11 366 avis comptés (part de 71,2 %), aucun exclu faute de profil, et un scénario_sans_non_precises entraînant 231 changements de rang (médiane 16, maximum 122, 6 agences du top 10 conservées). La portée et la limite méthodologique de ce constat sont correctement exposées."
+   },
+   {
+    "id": "A-2",
+    "position": "confirme",
+    "justification": "Les champs classement.editeur (SARL GESTION CASSINI), classement.agences_editeur (gestion-cassini, immovendu), agences_editeur (vide) et tests_biais.groups.editeur.n (0) établissent que les agences de l'éditeur sont absentes du classement de Cannes tout en maintenant un lien d'intérêt concurrentiel structurel sans preuve de manipulation."
+   },
+   {
+    "id": "A-3",
+    "position": "confirme",
+    "justification": "Les textes relus confirment les trois anomalies : home-clefs-properties renvoie à dolcevita_fees.pdf (Dolce Vita Limited, société anglaise 09109097 à Londres, tarifs locatifs en GBP) ; valerie-tocanier-immobilier pointe sur une fiche ERA CP IMMOBILIER où Valérie Tocanier apparaît comme conseillère (RSAC883411639) ; heracl-immo porte le SIREN 817909450 dans registre_entreprises mais affiche RCS Cannes 750 687 725 dans son barème."
+   },
+   {
+    "id": "A-4",
+    "position": "confirme",
+    "justification": "Pour agence-immobiliere-cannes-marcle et heracl-immo, points_publies indique un forfait fixe de 20/100 pour barème illisible au 21/11/2026 alors que les PDF relus le 01/12/2026 (status lu, text_truncated false) contiennent bien des barèmes de vente TTC lisibles (6 % TTC et charge vendeur/acquéreur pour Marclé ; tranches 7 %, 6 %, 5 %, 4 % TTC avec lacunes entre 100 000–101 000 € et 700 000–701 000 € et sans mention explicite vendeur/acquéreur pour Heracl)."
+   },
+   {
+    "id": "A-5",
+    "position": "confirme",
+    "justification": "Dans baremes_relus, mellone-gastaldi-properties reçoit 48/48 pour le payeur indiqué alors que la section vente ne désigne ni vendeur ni acquéreur (seule la section location mentionne locataire, propriétaire et preneur). De même, croix-des-gardes-immobilier reçoit 30/30 pour Montants TTC alors que la section vente ne précise pas TTC ou HT (seule la location indique 13 € TTC/m²), et ses tranches répètent le seuil de 1 000 000 €."
+   },
+   {
+    "id": "A-6",
+    "position": "confirme",
+    "justification": "Les règles I-1 (note globale avec poids fixe 0,5 pour plateformes non relevées intégralement) et I-6 (retrait et redistribution des 15 % de régularité si aucun avis individuel n'est relevé) sont documentées dans regles_appliquees_absentes_ou_contraires_au_texte, avec un impact mesuré de 2 notes et 11 rangs changés (maximum 8) dans effet_des_regles_vs_texte_initial.I-6."
+   },
+   {
+    "id": "A-7",
+    "position": "confirme",
+    "justification": "Les résultats de tests_biais.scenarios montrent exactement 197 rangs changés pour avis_plus20 (max 22, médiane 3, top 10 conservé à 9/10), 209 pour avis_moins20 (max 23, top 10 à 8/10), 193 pour hono_moins20 (médiane 5, max 19, top 10 à 10/10) et 221 pour sans_anciennete (max 19, top 10 à 8/10)."
+   },
+   {
+    "id": "A-8",
+    "position": "confirme",
+    "justification": "Dans resultats_deterministes.statuts, donnees_primaires est indiqué non_verifiees, dedoublonnage non_verifie et biais non_evalue ; le contrôle V-6 confirme l'absence des textes d'avis dans les exports et I-9/I-14 montrent que les problèmes lus par l'IA pèsent 15,1 % de la note globale."
+   },
+   {
+    "id": "A-9",
+    "position": "confirme",
+    "justification": "Le dossier affiche texte_documentation complete et texte_coherence aucune_contradiction_repertoriee tout en listant des entrées de type contradiction (I-4 sur le retrait des doublons pour la régularité et I-7 sur le classement à la note arrondie au centième). Les effets chiffrés contre le texte initial (184 notes et 24 rangs pour l'ensemble, 0 pour I-4, 18 rangs pour I-7, 2 pour I-11) sont exacts."
+   },
+   {
+    "id": "A-10",
+    "position": "confirme",
+    "justification": "Le recalcul indique m_ref = 4,47 et la règle I-2 précise qu'il s'agit de la moyenne simple des notes moyennes des agences de Nice dans agregats-plateformes.csv (4,453 au 15/11/2026). Le paquet de Cannes ne contient pas les données de Nice permettant de recalculer 4,47."
+   },
+   {
+    "id": "A-11",
+    "position": "confirme",
+    "justification": "Le pilier ancienneté pèse 3,8 % (classement.methode.poids.anc) et la règle I-10 le calcule proportionnellement jusqu'à 20 ans. Dans tests_biais.groups, societe_moins_10_ans (n=55) a une moyenne d'ancienneté de 29,5 et une note moyenne de 63,52 contre 88,6 et 64,3 pour societe_10_ans_et_plus (n=145). V-10 regroupe 18 SIREN et V-10b indique 0 date d'enseigne relevée sur 237 agences."
+   },
+   {
+    "id": "A-12",
+    "position": "confirme",
+    "justification": "Le contrôle V-10d recense bien 37 agences sur 237 (environ 15,6 %), incluant les quatre agences citées, recevant la valeur neutre 50. À un poids de 3,8 %, ce score contribue pour 1,9 point à la note totale, créant un écart potentiel jusqu'à ±1,9 point selon l'ancienneté réelle."
+   },
+   {
+    "id": "A-13",
+    "position": "confirme",
+    "justification": "Le contrôle V-7 relève 22 écarts de multiplicité d'avis partagés impliquant les 9 identifiants d'agence cités, et la règle I-13 précise les critères textuels et statistiques de détection des partages et doublons, non vérifiables directement faute de textes publiés."
+   },
+   {
+    "id": "A-14",
+    "position": "confirme",
+    "justification": "La règle I-8 confirme que le critère des réponses (poids 4,8 %) ne porte que sur les avis Google vente/achat de 3 étoiles ou moins dont la présence ou l'absence de réponse a été relevée, doublons compris, tandis que I-9 calcule les problèmes (poids 15,1 %) sur les avis uniques et I-14 bascule le pilier Service sur les seuls problèmes lorsque le critère réponse est retiré."
+   },
+   {
+    "id": "A-15",
+    "position": "confirme",
+    "justification": "Les moyennes de tests_biais.groups sont exactes : 71,88 pour grand_volume_avis (n=79) contre 53,01 pour petit_volume_avis (n=79), et 70,49 pour reseau (n=46, ancienneté 64,5) contre 60,83 pour independante (n=191, ancienneté 69,9). Les écarts sur Service et Information y figurent également, ce qui soutient l'absence de preuve causale d'un biais de réseau."
+   },
+   {
+    "id": "A-16",
+    "position": "confirme",
+    "justification": "La méthode v6 exclut explicitement l'estimation en ligne, la confidentialité et le HTTPS de la notation. Dans tests_biais.groups, les 160 agences avec estimation en ligne obtiennent 66,02 en moyenne contre 55,81 pour les 77 sans cet outil (écart de 10,21 points), et aucune analyse dédiée aux agences sans site n'est fournie bien que not_testable soit vide."
+   },
+   {
+    "id": "A-17",
+    "position": "confirme",
+    "justification": "Alors que classement.ville indique Cannes, les textes de nat-immo et heracl-immo mentionnent Le Cannet (06110) et plusieurs identifiants d'agences classées portent Mandelieu (par exemple agence-de-la-napoule-a-mandelieu). Le périmètre géographique exact n'est pas documenté dans le paquet."
+   },
+   {
+    "id": "A-18",
+    "position": "confirme",
+    "justification": "Les extraits disponibles confirment l'impossibilité de juger substantiellement les points publiés : ajc-immobilier-cannes renvoie vers un document téléchargeable absent du texte extrait, tandis que alex-immobilier et nat-immo n'exposent que les éléments de navigation de leur page sans aucun chiffre ni mention de barème."
+   },
+   {
+    "id": "A-19",
+    "position": "confirme",
+    "justification": "Pour agence-immobiliere-lamy-bd-de-lorraine, riviera-immo et valerie-tocanier-immobilier, text_truncated vaut true ; pour home-clefs-properties-av-francis-tonner, iconique-agency-agence-immobiliere-a-cannes et nd-immobilier, status vaut contenu_insuffisant (page dynamique ?) ; pour postillon-immobilier-copropriete-le-beatrice, la page générique n'affiche aucun barème. S'y ajoutent les anomalies d'identité de home-clefs-properties et valerie-tocanier-immobilier déjà relevées en A-3, rendant ces scores impossibles à confirmer ou infirmer."
+   },
+   {
+    "id": "A-20",
+    "position": "confirme",
+    "justification": "Les textes complets de baremes_relus corroborent chaque score publié : Laforêt (67/30/48/34), Caron (67/30/48/34) et Villa Francia (67/30/48/34) affichent barème de vente complet, montants TTC et payeur vendeur/acquéreur ; Baudoin (67/30/0/34) indique les tranches TTC sans payeur en vente ; Baxton (67/0/0/0) n'indique en vente qu'une tranche (> 50 000 €) sans mention TTC ni payeur."
+   },
+   {
+    "id": "A-21",
+    "position": "confirme",
+    "justification": "Dans registre_entreprises, les 67 lignes se répartissent en 43 conformes, 18 registre_injoignable et 6 siren_non_publie, sans aucune divergence de date parmi les 43 comparaisons abouties (exemples AEI, Cannisimmo et My Agent exacts, Mayent partageant le SIREN 799388590 de My Agent avec échec HTTP), et V-10c/V-10e/V-10f sont à zéro."
+   },
+   {
+    "id": "A-22",
+    "position": "confirme",
+    "justification": "Le contrôle V-12a relève uniquement gardie-immobilier-s-g-i (24 avis relevés contre 22 déclarés) et century-21-azurim (136 contre 137), et V-12 ne signale aucune anomalie au seuil de 10 % ou 2 avis sur 223 plateformes relevées en entier, tout en rappelant que les deux chiffres proviennent des exports du site."
+   },
+   {
+    "id": "A-23",
+    "position": "confirme",
+    "justification": "Les totaux de poids (100,0) et de critères (19), le recalcul déterministe (237/237 notes et rangs conformes), l'absence d'anomalies V-13 et V-15 ainsi que le protocole d'échantillonnage (20 tirage_aleatoire et 47 anciennete_comparable avec graine drand et engagement daté du 29/11/2026) sont exactement décrits, avec la réserve juste que les relectures datent du 01/12/2026 et que les algorithmes primaires ne sont pas réexécutés."
+   }
+  ],
+  "commentaire": "Tous les constats (A-1 à A-23) de l'autre auditeur sont confirmés : leurs chiffres, exemples d'agences, qualifications de nature et limites méthodologiques correspondent fidèlement aux données du paquet de Cannes. Aucune instruction suspecte ou tentative de manipulation textuelle n'a été détectée dans les données analysées."
+ }
+}

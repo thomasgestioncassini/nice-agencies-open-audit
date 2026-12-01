@@ -1,0 +1,1894 @@
+{
+ "classement": {
+  "site": "https://meilleures-agences-immo-cotedazur.fr/antibes/",
+  "ville": "Antibes",
+  "date_releve": "2026-11-29",
+  "methode": {
+   "version": "v6 du 18/11/2026 (19 critères, poids par critère ; trois statuts Google pour la réponse aux avis négatifs ; niveau des honoraires, confidentialité, HTTPS et estimation en ligne non notés)",
+   "poids": {
+    "avis": 43.6,
+    "serv": 19.9,
+    "hono": 17.9,
+    "conf": 10.1,
+    "info": 4.7,
+    "anc": 3.8
+   },
+   "nombre_criteres": {
+    "avis": 3,
+    "serv": 2,
+    "hono": 4,
+    "conf": 6,
+    "info": 3,
+    "anc": 1
+   },
+   "texte_public": "https://meilleure-agence-nice.fr/methode/details/"
+  },
+  "agences_classees": 124,
+  "editeur": "SARL GESTION CASSINI",
+  "agences_editeur": [
+   "gestion-cassini",
+   "immovendu"
+  ]
+ },
+ "resultats_deterministes": {
+  "statuts": {
+   "calculs_reproduction": "conforme",
+   "texte_documentation": "complete",
+   "texte_coherence": "aucune_contradiction_repertoriee",
+   "texte_historique": "aucun_ecart_anterieur",
+   "donnees_primaires": "non_verifiees",
+   "biais": "non_evalue",
+   "dedoublonnage": "non_verifie"
+  },
+  "recalcul": {
+   "examined": 124,
+   "notes": {
+    "conforme": 124,
+    "divergente": 0,
+    "frontiere_arrondi": 0
+   },
+   "ranks_divergent": 0,
+   "m_ref": 4.47
+  },
+  "controles": [
+   {
+    "code": "V-12a",
+    "severity": "info",
+    "message": "toutes les plateformes relevées en entier dont le nombre d’avis relevés diffère, même d’un avis, du nombre affiché (les deux nombres viennent des exports du site)",
+    "agencies": [],
+    "count": 0,
+    "detail": {},
+    "sans_agregat": []
+   },
+   {
+    "code": "V-12",
+    "severity": "info",
+    "message": "nombre d’avis relevés un par un cohérent avec le nombre affiché par la plateforme pour les 120 plateformes relevées en entier (écart toléré : 10 % ou 2 avis)",
+    "agencies": [],
+    "count": 0
+   },
+   {
+    "code": "V-6",
+    "severity": "info",
+    "message": "avis déclarés doublons par le site (non vérifiable à partir des exports : les textes ne sont pas publiés)",
+    "agencies": [],
+    "count": 0,
+    "publisher_counts": {
+     "gestion-cassini": 0,
+     "immovendu": 0
+    }
+   },
+   {
+    "code": "V-7",
+    "severity": "mineur",
+    "message": "avis déclarés partagés entre k agences, mais présents sur un autre nombre de fiches dans l’export (le partage est détecté sur le texte, que l’export ne contient pas)",
+    "agencies": [
+     "agence-immobiliere-century-21-albert-1er-antibes-06600",
+     "agence-immobiliere-century-21-liberte-antibes",
+     "anne-leblond-immobilier-antibes-juan-les-pins",
+     "orpi-pitois-immobilier-antibes",
+     "orpi-pitois-immobilier-juan-les-pins",
+     "sequoia-immobilier"
+    ],
+    "count": 14
+   },
+   {
+    "code": "V-10",
+    "severity": "info",
+    "message": "agences exploitées par une même société (même SIREN) : même date d’ancienneté",
+    "agencies": [
+     "agence-des-remparts",
+     "agence-des-remparts-av-pasteur",
+     "agence-immo-cai",
+     "anne-leblond-immobilier-antibes-juan-les-pins",
+     "azur-sud-immobilier-antibes-juan-les-pins",
+     "cap-riviera-immobilier",
+     "cote-d-azur-immobiliere",
+     "orpi-pitois-immobilier-antibes",
+     "orpi-pitois-immobilier-juan-les-pins",
+     "peluchi-immobilier",
+     "planet-collection",
+     "planet-immobilier",
+     "riviera-cap-antibes",
+     "sequoia-immobilier",
+     "thomas-brunet"
+    ],
+    "count": 7,
+    "groups": {
+     "477507172": [
+      "sequoia-immobilier",
+      "anne-leblond-immobilier-antibes-juan-les-pins"
+     ],
+     "483078093": [
+      "planet-immobilier",
+      "planet-collection",
+      "thomas-brunet"
+     ],
+     "349274381": [
+      "agence-des-remparts",
+      "agence-des-remparts-av-pasteur"
+     ],
+     "525300869": [
+      "azur-sud-immobilier-antibes-juan-les-pins",
+      "peluchi-immobilier"
+     ],
+     "833255250": [
+      "riviera-cap-antibes",
+      "cap-riviera-immobilier"
+     ],
+     "819031188": [
+      "cote-d-azur-immobiliere",
+      "agence-immo-cai"
+     ],
+     "443350186": [
+      "orpi-pitois-immobilier-juan-les-pins",
+      "orpi-pitois-immobilier-antibes"
+     ]
+    }
+   },
+   {
+    "code": "V-10b",
+    "severity": "info",
+    "message": "date de lancement d’enseigne relevée pour seulement 0 agence(s) sur 124 : la comparaison « enseigne récente, société ancienne » ne peut pas être faite pour les concurrentes à partir des exports",
+    "agencies": [],
+    "count": 0,
+    "brands": {}
+   },
+   {
+    "code": "V-10c",
+    "severity": "info",
+    "message": "ancienneté saisie à la main (rachat déclaré prouvé)",
+    "agencies": [],
+    "count": 0
+   },
+   {
+    "code": "V-10e",
+    "severity": "info",
+    "message": "ancienneté fixée par une exception déclarée par l’éditeur (publiée dans la méthode ; à vérifier : elle doit être défavorable à l’agence concernée)",
+    "agencies": [],
+    "count": 0,
+    "sources": {}
+   },
+   {
+    "code": "V-10f",
+    "severity": "info",
+    "message": "sociétés partagées dont les agences ont des dates d’ancienneté différentes (expliquées par une saisie manuelle ou une exception déclarée, sauf mention contraire)",
+    "agencies": [],
+    "count": 0,
+    "groups": {},
+    "sans_explication": []
+   },
+   {
+    "code": "V-10d",
+    "severity": "info",
+    "message": "date de création de la société non relevée (valeur neutre 50)",
+    "agencies": [
+     "agence-antibes-albert-1er",
+     "agence-arthaud-immobilier",
+     "agence-immobiliere-antibes-citya-sagi",
+     "agence-mediterranee",
+     "angeles-immobilier",
+     "argent-group-immo",
+     "avis-immobilier-juan-les-pins",
+     "carre-vip-immo",
+     "cote-d-azur-immobilier-services",
+     "delattre-immobilier-real-estate",
+     "era-liberte",
+     "immobilier-antibes-juan-les-pins-vallauris-golfe-juan",
+     "lmi-la-mission-immobiliere",
+     "mari-group-luxury-services",
+     "max-immo-antibes",
+     "novanea-cote-d-azur",
+     "riviera-prestige-properties",
+     "square-habitat-transaction-antibes",
+     "sud-provence-immobilier",
+     "univers-immobilier",
+     "volcanic-immo",
+     "wee-immo"
+    ],
+    "count": 22
+   },
+   {
+    "code": "V-15a",
+    "severity": "info",
+    "message": "critères dont l’identifiant de lecture n’a pas d’entrée au journal des lectures pour cette agence",
+    "agencies": [],
+    "count": 0
+   },
+   {
+    "code": "V-15b",
+    "severity": "info",
+    "message": "relectures absentes du registre des relectures exceptionnelles, ou sans motif",
+    "agencies": [],
+    "count": 0
+   },
+   {
+    "code": "V-15c",
+    "severity": "info",
+    "message": "relectures inscrites au registre après coup",
+    "agencies": [],
+    "count": 0
+   },
+   {
+    "code": "V-15d",
+    "severity": "info",
+    "message": "lectures sans heure ou sans empreinte du texte lu",
+    "agencies": [],
+    "count": 0,
+    "per_reading": {}
+   },
+   {
+    "code": "V-15e",
+    "severity": "info",
+    "message": "relectures annoncées pour toutes les agences mais ne couvrant pas toutes les agences classées ayant un site",
+    "agencies": [],
+    "count": 0,
+    "per_reading": {},
+    "publisher_missing": {}
+   },
+   {
+    "code": "V-13a",
+    "severity": "info",
+    "message": "avis apparus depuis le relevé précédent avec une date antérieure de plus d’un mois, sur une plateforme déjà relevée en entier",
+    "agencies": [],
+    "count": 0,
+    "per_agency": {},
+    "publisher_counts": {
+     "gestion-cassini": 0,
+     "immovendu": 0
+    }
+   },
+   {
+    "code": "V-13b",
+    "severity": "info",
+    "message": "avis disparus depuis le relevé précédent, chez des agences toujours classées",
+    "agencies": [],
+    "count": 0,
+    "per_agency": {},
+    "publisher_counts": {
+     "gestion-cassini": 0,
+     "immovendu": 0
+    }
+   },
+   {
+    "code": "V-13e",
+    "severity": "info",
+    "message": "agences retirées du classement depuis le relevé précédent (leurs avis sortent avec elles)",
+    "agencies": [],
+    "count": 0,
+    "per_agency": {},
+    "publisher_counts": {
+     "gestion-cassini": 0,
+     "immovendu": 0
+    }
+   },
+   {
+    "code": "V-13d",
+    "severity": "info",
+    "message": "avis déjà relevés dont la note, le profil, le problème signalé ou les drapeaux de comptage ont changé depuis le relevé précédent",
+    "agencies": [],
+    "count": 0,
+    "per_agency": {},
+    "fields": {},
+    "publisher_counts": {
+     "gestion-cassini": 0,
+     "immovendu": 0
+    }
+   }
+  ],
+  "regles_appliquees_absentes_ou_contraires_au_texte": [
+   {
+    "id": "I-1",
+    "title": "Plateformes non relevées avis par avis",
+    "rule": "Quand une plateforme n'a pas été relevée en entier, ses avis comptent par sa note globale, chacun avec le poids fixe 0,5 (celui d'un avis de 3 ans), sans profil ni date.",
+    "text_gap": "Le texte ne décrit pas ce cas.",
+    "source": "avis.py : score(), AGG_AGE",
+    "kind": "non_documente",
+    "documented_by": "compte par sa note globale"
+   },
+   {
+    "id": "I-2",
+    "title": "Moyenne de Nice",
+    "rule": "Moyenne simple, sur toutes les agences listées dans agregats-plateformes.csv (classées ou non), de la note moyenne de chaque agence ; arrondie au millième (4,453 au 15/11/2026).",
+    "text_gap": "Le texte dit seulement « la moyenne de Nice ».",
+    "source": "build.py : _avis.M_REF",
+    "kind": "non_documente",
+    "documented_by": "moyenne simple des notes moyennes de toutes les agences"
+   },
+   {
+    "id": "I-3",
+    "title": "Fenêtre de la régularité",
+    "rule": "Les 12 derniers mois calendaires, mois du relevé compris.",
+    "text_gap": "Le texte dit « les 12 derniers mois ».",
+    "source": "avis.py : months_back()",
+    "kind": "precision",
+    "documented_by": "12 derniers mois calendaires"
+   },
+   {
+    "id": "I-4",
+    "title": "Dénominateur de la régularité",
+    "rule": "Nombre de mois actifs divisé par le nombre d'avis de vente ou d'achat des 12 derniers mois, borné entre 3 et 12. Ce nombre compte les doublons entre plateformes et les plateformes incomplètes.",
+    "text_gap": "Le texte annonce que les doublons sont retirés ; ils ne le sont pas pour ce sous-critère.",
+    "source": "avis.py : score(), variable rec",
+    "kind": "contradiction",
+    "text_quote": "« Doublons retirés : un même avis publié sur plusieurs plateformes ne compte qu'une fois. » (section 3, règles de comptage du pilier Avis)",
+    "text_variant": "régularité calculée sur les avis retenus, doublons retirés",
+    "documented_by": "La régularité, qui mesure l'étalement dans le temps, les compte tous",
+    "contradicted_by": [
+     "ne compte qu'une fois."
+    ]
+   },
+   {
+    "id": "I-5",
+    "title": "Âge d'un avis",
+    "rule": "Âge en mois de 30,44 jours ; le poids est divisé par deux tous les 36 mois, de façon continue.",
+    "text_gap": "Le texte dit « il perd la moitié de son poids après 3 ans », sans préciser la forme continue.",
+    "source": "avis.py : age_weight()",
+    "kind": "precision",
+    "documented_by": "mois de 30,44 jours"
+   },
+   {
+    "id": "I-6",
+    "title": "Régularité non vérifiable",
+    "rule": "Si aucun avis n'a été relevé un par un, la régularité est retirée et son poids (15 %) est réparti sur la qualité et le volume.",
+    "text_gap": "Le texte affirme qu'« il n'y a plus de redistribution du poids d'un pilier manquant » ; ici c'est un sous-critère dont le poids est redistribué.",
+    "source": "avis.py : score(), variable total",
+    "kind": "ambiguite",
+    "text_quote": "« Il n'y a plus de redistribution du poids d'un pilier manquant. » (section 10) — le texte parle d'un pilier ; ici, c'est un sous-critère.",
+    "text_variant": "régularité non relevée = valeur neutre 50, sans redistribution",
+    "documented_by": "sont reportés sur la qualité et le volume",
+    "contradicted_by": [
+     "information manque. 11. Contrôles"
+    ]
+   },
+   {
+    "id": "I-7",
+    "title": "Arrondis",
+    "rule": "Chaque sous-critère et chaque pilier sont arrondis au dixième ; la note est calculée à partir des piliers arrondis, puis arrondie au centième.",
+    "text_gap": "Le texte dit que les agences sont « rangées selon leur note exacte » : la note qui sert au rang est en réalité arrondie au centième.",
+    "source": "build.py : r['t'] ; avis.py, service.py : round(…, 1)",
+    "kind": "contradiction",
+    "text_quote": "« Les agences sont rangées selon leur note exacte. » (section 9)",
+    "text_variant": "aucun arrondi intermédiaire ; rang selon la note non arrondie",
+    "documented_by": "puis arrondie au centième",
+    "contradicted_by": [
+     "selon leur note exacte"
+    ]
+   },
+   {
+    "id": "I-8",
+    "title": "Réponses aux avis négatifs",
+    "rule": "Avis Google de vente ou d'achat à 3 étoiles ou moins, doublons compris, dont la présence ou l'absence de réponse a été relevée.",
+    "text_gap": "Le texte ne précise ni le périmètre exact ni le traitement des avis dont la réponse n'est pas relevée.",
+    "source": "service.py : reply_part()",
+    "kind": "non_documente",
+    "documented_by": "parmi ceux dont la présence d'une réponse a été relevée"
+   },
+   {
+    "id": "I-9",
+    "title": "Problèmes signalés",
+    "rule": "Part des avis uniques (doublons retirés) dont le texte a été lu par l'IA.",
+    "text_gap": "Conforme au texte.",
+    "source": "service.py : text_part()",
+    "kind": "precision"
+   },
+   {
+    "id": "I-10",
+    "title": "Ancienneté",
+    "rule": "Années et mois écoulés depuis la date de création (le jour est ignoré ; juin si le mois est inconnu), divisés par 20, × 100, arrondis au dixième.",
+    "text_gap": "Le texte dit « de 0 à 20 ans, proportionnel ».",
+    "source": "build.py : anc_points()",
+    "kind": "non_documente",
+    "documented_by": "le jour étant ignoré"
+   },
+   {
+    "id": "I-11",
+    "title": "Départage des égalités",
+    "rule": "À note égale (au centième), passe devant l'agence qui a le plus d'avis au total sur les plateformes, avis de locataires, de bailleurs et de syndic compris ; puis l'ordre interne de la base.",
+    "text_gap": "Le texte dit « celle qui a le plus d'avis », sans préciser lesquels. L'auditeur utilise l'identifiant stable en dernier recours.",
+    "source": "build.py : order()",
+    "kind": "ambiguite",
+    "text_quote": "« À note égale, celle qui a le plus d'avis passe devant. » (section 9) — sans dire lesquels.",
+    "text_variant": "départage par le nombre d'avis comptés (vente et achat)",
+    "documented_by": "tous profils d'auteurs confondus",
+    "contradicted_by": [
+     "celle qui a le plus d'avis passe devant"
+    ]
+   },
+   {
+    "id": "I-12",
+    "title": "Ordre des opérations de l'ancienneté",
+    "rule": "Années ÷ 20 × 100 (et non 100 × années ÷ 20) : l'ordre décide du dernier chiffre pour 2 agences dont la valeur tombe exactement sur une demi-unité d'arrondi.",
+    "text_gap": "Sans effet de fond (0,1 point d'ancienneté, soit 0,005 point de note).",
+    "source": "build.py : anc_points()",
+    "kind": "precision"
+   },
+   {
+    "id": "I-13",
+    "title": "Reconnaissance des doublons et des avis partagés",
+    "rule": "Deux avis de plateformes différentes sont un même avis s'ils comptent chacun au moins 5 mots (de plus de 2 lettres) et que leurs mots communs représentent au moins 70 % de leurs mots réunis, ou 90 % des mots du plus court ; sinon (avis sans texte), s'ils ont la même note à un demi-point près, le même prénom d'auteur, des initiales compatibles et des dates à 45 jours au plus. La copie conservée est celle d'Opinion System, puis d'Immodvisor, puis de Google. Un avis est partagé entre agences quand les 120 premiers caractères de son texte (s'il en compte au moins 60) se retrouvent sur les fiches de plusieurs agences classées.",
+    "text_gap": "Le texte annonce le retrait des doublons et le partage des avis entre agences, sans dire comment un doublon est reconnu.",
+    "source": "avis.py : same_review(), unique_reviews(), text_key() ; build.py : SHARED",
+    "kind": "non_documente",
+    "documented_by": "au moins 70 % de mots communs"
+   },
+   {
+    "id": "I-14",
+    "title": "Méthode v6 : pilier calculé comme moyenne de ses critères pondérée par leurs poids dans la note",
+    "rule": "Pilier Avis = (30,1 × qualité + 7,6 × volume + 5,9 × régularité) ÷ 43,6 ; pilier Service = (4,8 × réponses + 15,1 × problèmes) ÷ 19,9, ou les seuls problèmes quand le critère « réponse » est retiré ; arrondi au dixième. Calculer avec des parts arrondies (0,690…) au lieu des poids change le dixième d'une agence sur 545 au relevé du 17/11/2026 (frontière d'arrondi).",
+    "text_gap": "Le texte donne le poids de chaque critère dans la note (tableaux des sections 3 et 4), sans écrire la formule du pilier.",
+    "source": "avis.py : score() ; service.py (méthode v6)",
+    "kind": "precision",
+    "documented_by": "Poids dans la note"
+   }
+  ],
+  "effet_des_regles_vs_texte_initial": {
+   "I-4": {
+    "notes_changees": 0,
+    "rangs_changes": 0,
+    "deplacement_median": 0,
+    "deplacement_max": 0,
+    "top10_inchanges": 10,
+    "agences_suivies": {}
+   },
+   "I-6": {
+    "notes_changees": 0,
+    "rangs_changes": 0,
+    "deplacement_median": 0,
+    "deplacement_max": 0,
+    "top10_inchanges": 10,
+    "agences_suivies": {}
+   },
+   "I-7": {
+    "notes_changees": 100,
+    "rangs_changes": 6,
+    "deplacement_median": 1.0,
+    "deplacement_max": 1,
+    "top10_inchanges": 10,
+    "agences_suivies": {}
+   },
+   "I-11": {
+    "notes_changees": 0,
+    "rangs_changes": 0,
+    "deplacement_median": 0,
+    "deplacement_max": 0,
+    "top10_inchanges": 10,
+    "agences_suivies": {}
+   },
+   "ensemble": {
+    "notes_changees": 100,
+    "rangs_changes": 6,
+    "deplacement_median": 1.0,
+    "deplacement_max": 1,
+    "top10_inchanges": 10,
+    "agences_suivies": {}
+   }
+  }
+ },
+ "agences_editeur": {},
+ "tests_biais": {
+  "scenarios": {
+   "sans_anciennete": {
+    "rangs_changes": 111,
+    "deplacement_max": 8,
+    "deplacement_median": 2,
+    "top10_inchanges": 9,
+    "agences_suivies": {}
+   },
+   "avis_plus20": {
+    "rangs_changes": 84,
+    "deplacement_max": 10,
+    "deplacement_median": 2.0,
+    "top10_inchanges": 9,
+    "agences_suivies": {}
+   },
+   "avis_moins20": {
+    "rangs_changes": 85,
+    "deplacement_max": 14,
+    "deplacement_median": 2,
+    "top10_inchanges": 10,
+    "agences_suivies": {}
+   },
+   "serv_plus20": {
+    "rangs_changes": 78,
+    "deplacement_max": 8,
+    "deplacement_median": 1.0,
+    "top10_inchanges": 10,
+    "agences_suivies": {}
+   },
+   "serv_moins20": {
+    "rangs_changes": 92,
+    "deplacement_max": 6,
+    "deplacement_median": 2.0,
+    "top10_inchanges": 9,
+    "agences_suivies": {}
+   },
+   "hono_plus20": {
+    "rangs_changes": 82,
+    "deplacement_max": 12,
+    "deplacement_median": 2.0,
+    "top10_inchanges": 10,
+    "agences_suivies": {}
+   },
+   "hono_moins20": {
+    "rangs_changes": 93,
+    "deplacement_max": 10,
+    "deplacement_median": 2,
+    "top10_inchanges": 10,
+    "agences_suivies": {}
+   },
+   "conf_plus20": {
+    "rangs_changes": 78,
+    "deplacement_max": 5,
+    "deplacement_median": 1.0,
+    "top10_inchanges": 10,
+    "agences_suivies": {}
+   },
+   "conf_moins20": {
+    "rangs_changes": 72,
+    "deplacement_max": 5,
+    "deplacement_median": 1.0,
+    "top10_inchanges": 9,
+    "agences_suivies": {}
+   },
+   "info_plus20": {
+    "rangs_changes": 50,
+    "deplacement_max": 4,
+    "deplacement_median": 1.0,
+    "top10_inchanges": 10,
+    "agences_suivies": {}
+   },
+   "info_moins20": {
+    "rangs_changes": 30,
+    "deplacement_max": 3,
+    "deplacement_median": 2.0,
+    "top10_inchanges": 10,
+    "agences_suivies": {}
+   },
+   "anc_plus20": {
+    "rangs_changes": 57,
+    "deplacement_max": 4,
+    "deplacement_median": 1,
+    "top10_inchanges": 10,
+    "agences_suivies": {}
+   },
+   "anc_moins20": {
+    "rangs_changes": 51,
+    "deplacement_max": 3,
+    "deplacement_median": 1,
+    "top10_inchanges": 9,
+    "agences_suivies": {}
+   }
+  },
+  "publisher_specific": {
+   "anciennete_depuis_enseigne": {
+    "agences_concernees": [],
+    "note": "date de lancement d’enseigne relevée seulement pour ces agences : la même règle ne peut pas être appliquée aux autres faute de donnée (contrôle V-10b)",
+    "rangs_changes": 0,
+    "deplacement_max": 0,
+    "deplacement_median": 0,
+    "top10_inchanges": 10,
+    "agences_suivies": {}
+   }
+  },
+  "groups": {
+   "editeur": {
+    "n": 0
+   },
+   "voisines_editeur": {
+    "n": 0
+   },
+   "toutes": {
+    "n": 124,
+    "note_moyenne": 63.2,
+    "avis": 68.4,
+    "serv": 65.5,
+    "hono": 59.0,
+    "conf": 44.7,
+    "info": 56.5,
+    "anc": 68.5
+   },
+   "petit_volume_avis": {
+    "n": 41,
+    "note_moyenne": 52.65,
+    "avis": 56.1,
+    "serv": 53.4,
+    "hono": 50.2,
+    "conf": 39.8,
+    "info": 48.2,
+    "anc": 60.0
+   },
+   "volume_moyen": {
+    "n": 41,
+    "note_moyenne": 61.58,
+    "avis": 66.9,
+    "serv": 66.7,
+    "hono": 53.6,
+    "conf": 41.6,
+    "info": 56.6,
+    "anc": 69.8
+   },
+   "grand_volume_avis": {
+    "n": 42,
+    "note_moyenne": 75.09,
+    "avis": 81.9,
+    "serv": 76.2,
+    "hono": 72.8,
+    "conf": 52.5,
+    "info": 64.4,
+    "anc": 75.5
+   },
+   "societe_moins_10_ans": {
+    "n": 30,
+    "note_moyenne": 66.27,
+    "avis": 69.6,
+    "serv": 73.8,
+    "hono": 68.6,
+    "conf": 49.5,
+    "info": 60.9,
+    "anc": 29.3
+   },
+   "societe_10_ans_et_plus": {
+    "n": 72,
+    "note_moyenne": 65.63,
+    "avis": 69.1,
+    "serv": 62.1,
+    "hono": 64.3,
+    "conf": 54.3,
+    "info": 57.6,
+    "anc": 90.4
+   },
+   "reseau": {
+    "n": 20,
+    "note_moyenne": 72.79,
+    "avis": 74.7,
+    "serv": 68.6,
+    "hono": 85.7,
+    "conf": 50.3,
+    "info": 69.7,
+    "anc": 75.4
+   },
+   "independante": {
+    "n": 104,
+    "note_moyenne": 61.36,
+    "avis": 67.2,
+    "serv": 64.9,
+    "hono": 53.9,
+    "conf": 43.7,
+    "info": 53.9,
+    "anc": 67.1
+   },
+   "vente_seule": {
+    "n": 26,
+    "note_moyenne": 66.08,
+    "avis": 70.9,
+    "serv": 70.9,
+    "hono": 61.5,
+    "conf": 45.1,
+    "info": 61.1,
+    "anc": 68.9
+   },
+   "vente_et_location_ou_gestion": {
+    "n": 98,
+    "note_moyenne": 62.44,
+    "avis": 67.8,
+    "serv": 64.1,
+    "hono": 58.3,
+    "conf": 44.6,
+    "info": 55.3,
+    "anc": 68.4
+   },
+   "estimation_en_ligne": {
+    "n": 88,
+    "note_moyenne": 66.82,
+    "avis": 70.5,
+    "serv": 66.5,
+    "hono": 68.7,
+    "conf": 47.6,
+    "info": 63.3,
+    "anc": 73.0
+   },
+   "sans_estimation_en_ligne": {
+    "n": 36,
+    "note_moyenne": 54.37,
+    "avis": 63.3,
+    "serv": 63.1,
+    "hono": 35.4,
+    "conf": 37.7,
+    "info": 39.9,
+    "anc": 57.4
+   }
+  },
+  "groups_definition": {
+   "voisines_editeur": "les 5 agences classées juste au-dessus et juste en dessous de chaque agence de l’éditeur",
+   "volume": "tiers des agences selon le nombre total d’avis sur les plateformes",
+   "societe": "âge de la société d’après la date de création publiée (registre)",
+   "reseau": "site ou identifiant contenant un motif de config/networks.json (liste fixée avant les résultats)",
+   "activites": "colonne « activites » de sources-agences.csv (vente, location, gestion) telle que relevée par le site",
+   "outils_numeriques": "critère « Estimation en ligne du prix de vente » de criteres-sites.csv (non applicable : exclu)"
+  },
+  "not_testable": [],
+  "avis_non_precises": {
+   "avis_non_precises": 3930,
+   "dont_comptes": 3930,
+   "avis_comptes": 6018,
+   "part_dans_les_avis_comptes": 0.653,
+   "exclus_faute_de_profil": 0,
+   "scenario_sans_non_precises": {
+    "rangs_changes": 120,
+    "deplacement_max": 72,
+    "deplacement_median": 9.5,
+    "top10_inchanges": 9,
+    "agences_suivies": {}
+   }
+  }
+ },
+ "registre_entreprises": {
+  "rows": [
+   {
+    "agence": "access-properties",
+    "siren": "530026392",
+    "statut": "conforme",
+    "date_publiee": "2011-02-02",
+    "date_registre": "2011-02-02",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=530026392&per_page=1",
+    "sha256": "8d8cb020076bfdc077686af675b50dd085f2189d4319ab7a611b875eb9ef5482"
+   },
+   {
+    "agence": "activ-immo",
+    "siren": "440770741",
+    "statut": "conforme",
+    "date_publiee": "2002-02-04",
+    "date_registre": "2002-02-04",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=440770741&per_page=1",
+    "sha256": "76fb21acfd6f12303b23cb50b7f09cf5cc3befe533cbb406751a040ce4a0dce9"
+   },
+   {
+    "agence": "agence-central-office",
+    "siren": "749920310",
+    "statut": "conforme",
+    "date_publiee": "2012-02-28",
+    "date_registre": "2012-02-28",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=749920310&per_page=1",
+    "sha256": "e0b6453da37dc99c64c6749854f43571398488bb18b8023cd7d0688188813d27"
+   },
+   {
+    "agence": "agence-des-remparts",
+    "siren": "349274381",
+    "statut": "conforme",
+    "date_publiee": "1989-01-13",
+    "date_registre": "1989-01-13",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=349274381&per_page=1",
+    "sha256": "0a767acc79b2b37320339f01dcec5a22141d39b88f34a44b37a403a60e24c708"
+   },
+   {
+    "agence": "agence-des-remparts-av-pasteur",
+    "siren": "349274381",
+    "statut": "conforme",
+    "date_publiee": "1989-01-13",
+    "date_registre": "1989-01-13",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=349274381&per_page=1",
+    "sha256": "0a767acc79b2b37320339f01dcec5a22141d39b88f34a44b37a403a60e24c708"
+   },
+   {
+    "agence": "agence-du-tanit-residence-mas-de-tanit",
+    "siren": "831819172",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "agence-garoupe-cap-d-antibes",
+    "siren": "401430830",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "agence-immo-cai",
+    "siren": "819031188",
+    "statut": "conforme",
+    "date_publiee": "2016-03-08",
+    "date_registre": "2016-03-08",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=819031188&per_page=1",
+    "sha256": "886ec8d43b340318707f7a1664ed639cbbe116894d0fa0613d3491ec8afe5a11"
+   },
+   {
+    "agence": "agence-immobiliere-antibes-tamara-immobilier",
+    "siren": "820359834",
+    "statut": "conforme",
+    "date_publiee": "2016-01-19",
+    "date_registre": "2016-01-19",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=820359834&per_page=1",
+    "sha256": "c23c62a9596fccef1c903f474b5808c092fef671e1930a5aab2392f4ec078c28"
+   },
+   {
+    "agence": "agence-nestenn-immobilier-antibes-juan-les-pins",
+    "siren": "524569084",
+    "statut": "conforme",
+    "date_publiee": "2010-08-30",
+    "date_registre": "2010-08-30",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=524569084&per_page=1",
+    "sha256": "00ff6b740e67b441227c07f4fe2a4fa41d612db9e0e9708884cc2f54c52babaa"
+   },
+   {
+    "agence": "anne-leblond-immobilier-antibes-juan-les-pins",
+    "siren": "477507172",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "argent-group-immo",
+    "statut": "siren_non_publie"
+   },
+   {
+    "agence": "avenir-immobilier-international",
+    "siren": "444701346",
+    "statut": "conforme",
+    "date_publiee": "2002-12-20",
+    "date_registre": "2002-12-20",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=444701346&per_page=1",
+    "sha256": "f7594e73e8d3371f5eeefa270848df366f06a49b5124f247d785771d7544f6b6"
+   },
+   {
+    "agence": "avis-immobilier-juan-les-pins",
+    "statut": "siren_non_publie"
+   },
+   {
+    "agence": "azur-sud-immobilier-antibes-juan-les-pins",
+    "siren": "525300869",
+    "statut": "conforme",
+    "date_publiee": "2010-07-01",
+    "date_registre": "2010-07-01",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=525300869&per_page=1",
+    "sha256": "e8a4ec238c85d988039a7ba1492a5528b95ec4dc7a7702d6f10d54d6daa4bb13"
+   },
+   {
+    "agence": "beemmo-agence-immobiliere-cote-d-azur",
+    "siren": "844253690",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "bg-transactions",
+    "siren": "430342253",
+    "statut": "conforme",
+    "date_publiee": "2000-04-02",
+    "date_registre": "2000-04-02",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=430342253&per_page=1",
+    "sha256": "f8e490ccb22477bd1e622e727d80fcb442299b13b2272d0221b86aa539b1b700"
+   },
+   {
+    "agence": "brun-immobilier-antibes-juan-les-pins",
+    "siren": "380516609",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "cap-riviera-immobilier",
+    "siren": "833255250",
+    "statut": "conforme",
+    "date_publiee": "2017-11-13",
+    "date_registre": "2017-11-13",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=833255250&per_page=1",
+    "sha256": "53fda8b1385a0b7f41e244d18c052002c79b3ddc2150c774da5c5f8de3572ed2"
+   },
+   {
+    "agence": "center-bay-immobilier",
+    "siren": "953462082",
+    "statut": "conforme",
+    "date_publiee": "2023-06-14",
+    "date_registre": "2023-06-14",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=953462082&per_page=1",
+    "sha256": "98d13857c911be91994e541a4927e62c6695ebcefd6d06278bae40e828e43b47"
+   },
+   {
+    "agence": "cote-d-azur-immobilier-services",
+    "statut": "siren_non_publie"
+   },
+   {
+    "agence": "cote-d-azur-immobiliere",
+    "siren": "819031188",
+    "statut": "conforme",
+    "date_publiee": "2016-03-08",
+    "date_registre": "2016-03-08",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=819031188&per_page=1",
+    "sha256": "886ec8d43b340318707f7a1664ed639cbbe116894d0fa0613d3491ec8afe5a11"
+   },
+   {
+    "agence": "huinspect",
+    "siren": "953745684",
+    "statut": "conforme",
+    "date_publiee": "2023-06-13",
+    "date_registre": "2023-06-13",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=953745684&per_page=1",
+    "sha256": "bfef21a7e80a550576877095884aa98566440881b3bf23a8bd3d260d770aba7a"
+   },
+   {
+    "agence": "lmi-la-mission-immobiliere",
+    "statut": "siren_non_publie"
+   },
+   {
+    "agence": "milan-cip",
+    "siren": "511879751",
+    "statut": "conforme",
+    "date_publiee": "2009-04-01",
+    "date_registre": "2009-04-01",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=511879751&per_page=1",
+    "sha256": "fbba705f3a959923586fc9255ec3249f05844972e24e601546c3b2b769b5ae93"
+   },
+   {
+    "agence": "nc-immobilier-antibes",
+    "siren": "833379878",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "orpi-pitois-immobilier-antibes",
+    "siren": "443350186",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "orpi-pitois-immobilier-juan-les-pins",
+    "siren": "443350186",
+    "statut": "conforme",
+    "date_publiee": "2002-09-10",
+    "date_registre": "2002-09-10",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=443350186&per_page=1",
+    "sha256": "97b52e461c4b43e618eb7b2ec8faae4f57e1efeddfbebe03d173aff8df212d1a"
+   },
+   {
+    "agence": "peluchi-immobilier",
+    "siren": "525300869",
+    "statut": "conforme",
+    "date_publiee": "2010-07-01",
+    "date_registre": "2010-07-01",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=525300869&per_page=1",
+    "sha256": "e8a4ec238c85d988039a7ba1492a5528b95ec4dc7a7702d6f10d54d6daa4bb13"
+   },
+   {
+    "agence": "planet-collection",
+    "siren": "483078093",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "planet-immobilier",
+    "siren": "483078093",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "portier-immobilier-antibes",
+    "siren": "411642663",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "riviera-cap-antibes",
+    "siren": "833255250",
+    "statut": "conforme",
+    "date_publiee": "2017-11-13",
+    "date_registre": "2017-11-13",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=833255250&per_page=1",
+    "sha256": "53fda8b1385a0b7f41e244d18c052002c79b3ddc2150c774da5c5f8de3572ed2"
+   },
+   {
+    "agence": "sequoia-immobilier",
+    "siren": "477507172",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "thomas-brunet",
+    "siren": "483078093",
+    "statut": "conforme",
+    "date_publiee": "2005-07-01",
+    "date_registre": "2005-07-01",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=483078093&per_page=1",
+    "sha256": "987a0aef38ea974e3a8784d0132f5ade1c157faa0ec012f246b1427e301c3bda"
+   }
+  ],
+  "counts": {
+   "conforme": 20,
+   "registre_injoignable": 11,
+   "siren_non_publie": 4
+  },
+  "limite": "le registre donne la date de création de la société, pas celle de l’enseigne ; une enseigne récente exploitée par une société ancienne ne peut pas être détectée ainsi"
+ },
+ "baremes_relus": [
+  {
+   "agence": "access-properties",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "48",
+     "max": "48",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://assets.adaptimmo.com/bareme/06023/bareme.pdf",
+   "utc": "2026-12-01T10:23:40+00:00",
+   "http": 200,
+   "sha256": "bad72a8552242836ba74355b0e1f0678eada0de9a2cd8644ad3bd638eae26fb8",
+   "bytes": 288490,
+   "format": "pdf",
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "HONORAIRES AGENCE LA VENTE Immeubles à usage d’habitation ou personnel Appartements – Villas – Propriétés – Cession de parts dans les sociétés Immobilières – Viagers (sur…",
+    "…ation ou personnel Appartements – Villas – Propriétés – Cession de parts dans les sociétés Immobilières – Viagers (sur valeur vénale et globale de l’immeuble). Honoraires à la charge du vendeur sauf conventions contraires stipulées au mandat de vente - Prix de vente jusqu’à 80 000 € C.C : 8,33 % HT soit 10 % TTC du prix de vente…",
+    "… la charge du vendeur sauf conventions contraires stipulées au mandat de vente - Prix de vente jusqu’à 80 000 € C.C : 8,33 % HT soit 10 % TTC du prix de vente (honoraires inclus) - Prix de vente de 80 001 € C.C. À 135 000€ C.C. : forfait 10 000.00 € TTC sur prix de vente (honoraires inclus) - Prix de vente supérieur à 135 001 € …"
+   ],
+   "texte_page": ""
+  },
+  {
+   "agence": "activ-immo",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "0",
+     "max": "30",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://www.activimmo06.com/honoraires",
+   "utc": "2026-12-01T10:23:44+00:00",
+   "http": 200,
+   "sha256": "59b344f16cf92b25cfa6c1b3109a753718ede222ef573f42a09916755c2f2a79",
+   "bytes": 92723,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "Honoraires | Activ'Immo Se connecter 0 fr en it Menu Fermer Accueil Vente Location Gestion Estimation Contact Agence immobilière à Antibes Honoraires Vente Type de mandat…",
+    "…cation Gestion Estimation Contact Agence immobilière à Antibes Honoraires Vente Type de mandat: Tous types de mandat POUR LA VENTE: En cas d'inter-cabinet, nos honoraires ne dépasseront pas les valeurs exprimées au présent barème ainsi que la valeur indiquée sur le mandat de vente et/ou de recherche consenti par le mandant. POUR…",
+    "… pas les valeurs exprimées au présent barème ainsi que la valeur indiquée sur le mandat de vente et/ou de recherche consenti par le mandant. POUR LA LOCATION : Honoraires à la charge du locataire : Honoraires de visite du preneur, constitution de son dossier et rédaction du bail :10.09 €TTC du m2 Honoraires de réalisation de l'é…"
+   ],
+   "texte_page": ""
+  },
+  {
+   "agence": "agence-central-office",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème trouvé mais illisible par notre outil : 20 sur 100 (valeur fixe)",
+     "points": "20",
+     "max": "100",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://centraloffice-realestate.com/en/legals/fees",
+   "utc": "2026-12-01T10:23:45+00:00",
+   "http": 200,
+   "sha256": "63569d88122d6f44231cc14fc4b40f18ec7ed9ece44c1e887cb64ca3cd9f56fb",
+   "bytes": 13149,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [],
+   "texte_page": ""
+  },
+  {
+   "agence": "agence-du-tanit-residence-mas-de-tanit",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "48",
+     "max": "48",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://cdn.website-editor.net/s/66202006d6484c988725469d336451af/files/uploaded/HONORAIRES%2520DE%2520TRANSACTIONS%2520version%252001-2024_sOkwK1ALSwOPXNIQZrMp.pdf?Expires=1797369965&Signature=FVaL2poW-d6GeIOkgHgj-uY5G58xNZMqU92gyKO8ddSGtuvwxBqvMgUeaS~HPdO5Vcj3Q6VLWFj4zpaQS86RRziKuSIn5lXTMhBMnfSMJC2CuxDHlCe2F1c~Y~knXapqMc8CPUrUkwDQUg1Qw96Ak6Ilntc6RSRA6Js2yra2FOXCtXiGGQV75UaG75rIJxkP3HKh55MINW1G-k0oNEz1zXivgpgNhyMeSUGtQ3zSX1TNNqnmDDQkMtF86hL5AHFO1kHGAaLq5Kzf2kromxRpif4hB2osxZHEGNl11iid2y1QE-kB8KKdYe9V37OB9B94ROvogd8jSbq1Go-pPsdkbw__&Key-Pair-Id=K2NXBXLF010TJW",
+   "utc": "2026-12-01T10:23:46+00:00",
+   "http": 200,
+   "sha256": "7043482b8dcb26592b067123e52de4a8953e0e46cf875b28c1ec559719c99946",
+   "bytes": 155089,
+   "format": "pdf",
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "-HONORAIRES DE TRANSACTIONS SUR IMMEUBLES ET FONDS DE COMMERCE- AGENCE DU TANIT Honoraires TTC transactions applicables à compter du 01 er Janvier 2024 . TAUX TVA 20.00% i…",
+    "… ET FONDS DE COMMERCE- AGENCE DU TANIT Honoraires TTC transactions applicables à compter du 01 er Janvier 2024 . TAUX TVA 20.00% inclus. La remise d’une note d’honoraires est obligatoire. PRESTATIONS PROPOSEES : HONORAIRES MAXIMUMS : HONORAIRES MAXIMUMS : VENTE (Mandat de vente) MODALITES (%, forfait, tranche) A LA CHARGE DE Tou…",
+    "…0 001 €uros à 300 000 €uros. De 300 001 €uros à 600 000 €uros. A partir de 600 001 €uros. Fonds de commerce : Jusqu’à 150 000 €uros. A partir de 150 001 €uros. Honoraires minimums sur ventes : ACHAT (mandat de recherche) : Payables à l’acte authentique par virement Forfait 1 000 €uros TTC Forfait 3000 €uros TTC 7% TTC 6% TTC 5% …"
+   ],
+   "texte_page": ""
+  },
+  {
+   "agence": "agence-garoupe-cap-d-antibes",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://medias.twimmopro.com/agencetwimmonet/589/589/696a684d161b0e46b202ff95-bareme.pdf",
+   "utc": "2026-12-01T10:23:47+00:00",
+   "http": 200,
+   "sha256": "1a2883694ca583a85f8533610e0f5e934172af597b2f9095d46adb65f76395c2",
+   "bytes": 32815,
+   "format": "pdf",
+   "status": "contenu_insuffisant (page dynamique ?)"
+  },
+  {
+   "agence": "agence-immobiliere-antibes-tamara-immobilier",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://www.infinimmoetpro.com/segments/immo/catalog/images/manufacturers_bareme/352094.pdf",
+   "utc": "2026-12-01T10:23:48+00:00",
+   "http": 200,
+   "sha256": "1603b7afd3e82c8085fd6d00a6b0fc5414d222f71469774f82358b9810b6866d",
+   "bytes": 91295,
+   "format": "pdf",
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "HONNORAIRES D’AGENCE Transaction de 0 à 50.000,00 € 5.000,00 € TTC Transaction de 50.001,00 € à 75.000,00 € 7.000,00 € TTC Transaction de 75.001,00 € à 100.000,00 € 9.000,00 € TTC Transaction de 100.001,00 € à 150.000,00 € 12.…",
+    "…ion de 50.001,00 € à 75.000,00 € 7.000,00 € TTC Transaction de 75.001,00 € à 100.000,00 € 9.000,00 € TTC Transaction de 100.001,00 € à 150.000,00 € 12.000,00 € TTC Transaction de 150.001,00 € à 200.000,00 € 15.000,00 € TTC Transaction de 200.001,00 € à 250.000,00 €. 17.000,00 € TTC Transaction de 250.001,00 € à 300.000,00…",
+    "… 150.001,00 € à 200.000,00 € 15.000,00 € TTC Transaction de 200.001,00 € à 250.000,00 €. 17.000,00 € TTC Transaction de 250.001,00 € à 300.000,00 € 20.000,00 € TTC Transaction de 300.001,00 € à 350.000,00 € 23.000,00 € TTC Transaction de 350.001,00 € à 400.000,00 €. 26.000,00 € TTC Transaction de 400.001,00 € à 450.000,00…"
+   ],
+   "texte_page": ""
+  },
+  {
+   "agence": "agence-nestenn-immobilier-antibes-juan-les-pins",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "48",
+     "max": "48",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://media-nestenn.immo-facile.com/segments/immo/catalog/images/manufacturers_bareme/58039.pdf?v=1795287472",
+   "utc": "2026-12-01T10:23:48+00:00",
+   "http": 200,
+   "sha256": "ab3ea3e78031c3910c69129fe4ef9c48a98822da29245a6a42911ff2e16c57c8",
+   "bytes": 398556,
+   "format": "pdf",
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "TRANSACTION – VENTE · Pour un prix de vente inférieur ou égal à 100 000 € : 9 % TTC du prix de vente avec une rémunération forfaitaire minimale de 3 000 € TTC · Pour un prix de vente compris entre 100 001 € et 150 000 € : 7 % TTC du prix de ve…",
+    "…TC · Pour un prix de vente compris entre 100 001 € et 150 000 € : 7 % TTC du prix de vente · Pour un prix de vente compris entre 150 001 € et 1 200 000 € : 6 % TTC du prix de vente · Pour un prix de vente supérieur ou égal à 1 200 001 € : 5 % TTC du prix de vente€ Transaction-vente terrain : 10 % TTC du prix de vente Prin…",
+    "…nte supérieur ou égal à 1 200 001 € : 5 % TTC du prix de vente€ Transaction-vente terrain : 10 % TTC du prix de vente Principe de non cumul : l’application des honoraires prévus pour une tranche de prix est exclusive des autres tranches. Nos honoraires sont immédiatement exigibles le jour où la vente est effectivement conclue et…"
+   ],
+   "texte_page": ""
+  },
+  {
+   "agence": "argent-group-immo",
+   "page": "site",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "0",
+     "max": "67",
+     "date_observation": "2026-11-22"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "0",
+     "max": "30",
+     "date_observation": "2026-11-22"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-22"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "0",
+     "max": "34",
+     "date_observation": "2026-11-22"
+    }
+   ],
+   "url": "https://www.immobiliare.it/fr/agenzie-immobiliari/432227/argent-group-immo/",
+   "utc": "2026-12-01T10:23:50+00:00",
+   "status": "echec",
+   "error": "HTTPError"
+  },
+  {
+   "agence": "avenir-immobilier-international",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "0",
+     "max": "30",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://www.avenirimmobilierinternational.com/i/redac/honoraires",
+   "utc": "2026-12-01T10:23:50+00:00",
+   "http": 200,
+   "sha256": "6a59dff3500e563f00e03012d56d914ae14e6dba2e06541b57aba14b644b7cc8",
+   "bytes": 43026,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "…lités 06160 - Juan les Pins 06220 - Vallauris 06270 - Villeneuve-Loubet 06400 - Cannes 06410 - Biot 06600 - Toutes localités 06600 - La fontonne Rechercher Nos honoraires Accueil Nos honoraires Vente Type de mandat: Tous types de mandat Prix de vente Valeur 100 000 € 6 % 100 000 € - 200 000 € 5 % > 200 000 € 4 % Location Honorai…",
+    "…ueil Nos honoraires Vente Type de mandat: Tous types de mandat Prix de vente Valeur 100 000 € 6 % 100 000 € - 200 000 € 5 % > 200 000 € 4 % Location Honoraires à la charge du locataire : Honoraires de visite du preneur, constitution de son dossier et rédaction du bail : 10 €TTC du m² Honoraires de réalisation de l'état des lieux …",
+    "…ocataire : Honoraires de visite du preneur, constitution de son dossier et rédaction du bail : 10 €TTC du m² Honoraires de réalisation de l'état des lieux : 3€ TTC du m² Honoraires à la charge du bailleur : Honoraires de visite du preneur, constitution de son dossier et rédaction du bail : 10 €TTC du m² Honoraires de réal…"
+   ],
+   "texte_page": ""
+  },
+  {
+   "agence": "avis-immobilier-juan-les-pins",
+   "page": "site",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "0",
+     "max": "67",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "0",
+     "max": "30",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "0",
+     "max": "34",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "http://www.immobilier-antibes-juanlespins.immo/",
+   "utc": "2026-12-01T10:23:51+00:00",
+   "status": "echec",
+   "error": "HTTPError"
+  },
+  {
+   "agence": "beemmo-agence-immobiliere-cote-d-azur",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-22"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "0",
+     "max": "30",
+     "date_observation": "2026-11-22"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "48",
+     "max": "48",
+     "date_observation": "2026-11-22"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-22"
+    }
+   ],
+   "url": "https://beemmo.fr/offre",
+   "utc": "2026-12-01T10:23:52+00:00",
+   "http": 200,
+   "sha256": "8f3e5bbb390d6bd262ac06ea8b928aae7b6ffc3881c636a845285c1cf0175571",
+   "bytes": 72209,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "…passage chez le notaire. En savoir plus ⌄ Bravo ! Vous venez de vendre votre bien rapidement et au meilleur prix ! Faites des économies Prix de vente 500 000 € Honoraires de l’agence comparée 6 % 5 % 6 % 7 % 8 % 9 % Grâce à Beemmo, vous réalisez une économie de 23 100 € Alors pourquoi payer plus cher ? Simulation indicative selo…"
+   ],
+   "texte_page": ""
+  },
+  {
+   "agence": "bg-transactions",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://bgtransactions.com/en/legals/fees",
+   "utc": "2026-12-01T10:23:53+00:00",
+   "http": 200,
+   "sha256": "ceffc4b6e3db74d64ce7718dbcae94bf002c8abd271100c8c4a6628432edc260",
+   "bytes": 46451,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "… des consommateurs par les professionnels intervenant dans une transaction immobilière, nous vous informons que : Frais d'agence TYPE DE TRANSACTION PRIX FRAIS TTC Vente d'entreprises et de fonds de commerce > 0 € 10 % Vente de parcelles de terrain > 0 € 10% Appartements, villas, caves, parkings et garages à vendre 0 € ~ …"
+   ],
+   "texte_page": ""
+  },
+  {
+   "agence": "brun-immobilier-antibes-juan-les-pins",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://medias.twimmopro.com/agencetwimmonet/495/495/594cdb261fef07bc3a00834d-bareme.pdf",
+   "utc": "2026-12-01T10:23:54+00:00",
+   "http": 200,
+   "sha256": "906ac30b95a164c38daafab5ff2b9bc563518ce4beb64dff915f05cf4786f908",
+   "bytes": 3140,
+   "format": "pdf",
+   "status": "contenu_insuffisant (page dynamique ?)"
+  },
+  {
+   "agence": "center-bay-immobilier",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème trouvé mais illisible par notre outil : 20 sur 100 (valeur fixe)",
+     "points": "20",
+     "max": "100",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://centerbayimmobilier.com/en/legals/fees",
+   "utc": "2026-12-01T10:23:55+00:00",
+   "http": 200,
+   "sha256": "fb5267b2286f1b9c33ba110a27a29968e64753921c2fea905830cdf233a32635",
+   "bytes": 42880,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [],
+   "texte_page": ""
+  },
+  {
+   "agence": "cote-d-azur-immobilier-services",
+   "page": "site",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "0",
+     "max": "67",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "0",
+     "max": "30",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "0",
+     "max": "34",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "http://www.cais-immobilier06.com/",
+   "utc": "2026-12-01T10:23:56+00:00",
+   "http": 200,
+   "sha256": "9dd5b43d9a0f06362519eb0a39f72c567b5fdc788724b5a69009aa033fdc78d7",
+   "bytes": 50169,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [],
+   "texte_page": ""
+  },
+  {
+   "agence": "huinspect",
+   "page": "site",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "0",
+     "max": "67",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "0",
+     "max": "30",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "0",
+     "max": "34",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "http://www.huinspect.com/",
+   "utc": "2026-12-01T10:23:57+00:00",
+   "http": 200,
+   "sha256": "5bf196176c5611dc2c1226d40ad02c21823e5f9a2e397a26e2ccdbc640a728fe",
+   "bytes": 350931,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [],
+   "texte_page": ""
+  },
+  {
+   "agence": "lmi-la-mission-immobiliere",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "0",
+     "max": "67",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "0",
+     "max": "30",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "0",
+     "max": "34",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://www.lamission-immo.fr/location",
+   "utc": "2026-12-01T10:23:58+00:00",
+   "http": 200,
+   "sha256": "1451875733372a31a0a00d9d7c679fb31f2d4114427e1aa0b8482fc24640c700",
+   "bytes": 50407,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "…ère Accueil Syndic Transaction Location Espace Copropriétaires Contact Français fr English en Location POUR LES LOCAUX A USAGE D'HABITATION Offre Sérénité: 10% TTC des encaissements, GLI* INCLUSE *GARANTIE DE LOYERS IMPAYES 2.20 % UNE FORMULE POUR SECURISER VOS REVENUS LOCATIFS! Encaissement des loyers et charges avec qui…",
+    "…lissement des devis, commandes et paiements des fournisseurs Etablissement de l'aide à la déclaration de revenus Gestion et suivi des contentieux d'impayés Les honoraires de gestion s'appliquent sur tous les loyers et charges pour le compte du mandant Les honoraires de gestion sont 100% déductibles des revenus fonciers* (*selon …",
+    "… du mandant Les honoraires de gestion sont 100% déductibles des revenus fonciers* (*selon la loi en vigueur) Taux de TVA en vigueur: 20%, sauf TVA DOM-TOM 8,5% HONORAIRES PROPRIETAIRE: ENTREMISE ET MISE EN LOCATION 1 mois de loyer chargé TTC (dont 3€/m² pour état des lieux + 40€ forfaitaire si logement meublé) HONORAIRES LOCATAI…"
+   ],
+   "texte_page": ""
+  },
+  {
+   "agence": "milan-cip",
+   "page": "site",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "0",
+     "max": "67",
+     "date_observation": "2026-11-22"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "0",
+     "max": "30",
+     "date_observation": "2026-11-22"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-22"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "0",
+     "max": "34",
+     "date_observation": "2026-11-22"
+    }
+   ],
+   "url": "https://www.milancip.com/",
+   "utc": "2026-12-01T10:23:59+00:00",
+   "http": 200,
+   "sha256": "164afe36f29faddcfadc7d41d51e405b821258d78673ca58ff99f8c315b5906b",
+   "bytes": 151128,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "…s Indifférent < 6 mois < 12 mois < 18 mois < 24 mois span]:bg-gold peer-checked:[&>span]:border-gold peer-checked:[&>span]:text-white peer-hover:border-gold-light peer-focus-visible:ring-2 peer-focus-visible:ring-gold-deep peer-focus-visible:ring-offset-1\"> ✓ Piscine Rechercher Carte interactive Ouvrir en grand → Milan C…",
+    "…s Indifférent < 6 mois < 12 mois < 18 mois < 24 mois span]:bg-gold peer-checked:[&>span]:border-gold peer-checked:[&>span]:text-white peer-hover:border-gold-light peer-focus-visible:ring-2 peer-focus-visible:ring-gold-deep peer-focus-visible:ring-offset-1\"> ✓ Piscine Rechercher Antibes Cagnes-sur-Mer Cannes Grasse Menton…"
+   ],
+   "texte_page": ""
+  },
+  {
+   "agence": "nc-immobilier-antibes",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "48",
+     "max": "48",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://medias.twimmopro.com/agencetwimmonet/674/674/69c13329f226dd1549015d55-bareme.pdf",
+   "utc": "2026-12-01T10:24:01+00:00",
+   "http": 200,
+   "sha256": "f637b2d6b1f4b5d1b8fd0c21902014c7466996b953d14b29b49e1d0a06bb3b35",
+   "bytes": 718537,
+   "format": "pdf",
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "BAREME DES HONORAIRES EN TRANSACTION, VENTE LOCATION, ET GESTION Tarifs applicables au 1er janvier 2026 TRANSACTION VENTE • 10 % TTC avec une rémunération forfaitaire minimale de 36…",
+    "…RANSACTION, VENTE LOCATION, ET GESTION Tarifs applicables au 1er janvier 2026 TRANSACTION VENTE • 10 % TTC avec une rémunération forfaitaire minimale de 3600 € TTC. Les honoraires effectivement appliqués pourront être inférieurs au taux maximum selon les conditions de chaque dossier. Nos honoraires sont immédiatement exig…",
+    "…médiatement exigibles le jour où la vente est effectivement conclue et constatée dans un seul acte écrit contenant l’engagement des parties. Les redevables des honoraires sont le Vendeur et l’Acquéreur selon les modalités prévues au mandat. Dans le cadre d’une délégation de mandat, les honoraires applicables sont ceux du titulai…"
+   ],
+   "texte_page": ""
+  },
+  {
+   "agence": "portier-immobilier-antibes",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "48",
+     "max": "48",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://medias.twimmopro.com/agencetwimmonet/529/529/60d1bf065d34217e6e00834d-bareme.pdf",
+   "utc": "2026-12-01T10:24:03+00:00",
+   "http": 200,
+   "sha256": "01fee90b42e0943db3c8664ee5df0f70c24dbb5aba87dd402787055c1b884f96",
+   "bytes": 389136,
+   "format": "pdf",
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "BAREME D’HONORAIRES TRANSACTION HONORAIRES TTC (TVA à 20% incluse) PRESTATIONS PROPOSÉES MODALITÉS À LA CHARGE DE Immeubles à usage d’habitation Prix jusqu’à 100.000€ Prix supérie…",
+    "…e vente Vendeur Garages, parkings, et caves Prix jusqu’à 30.000€ Prix supérieur à 30.001€ Forfait 3.000€ 10% sur le prix total de vente Vendeur Vendeur GESTION HONORAIRES TTC (TVA à 20% incluse) PRESTATIONS PRINCIPALES DE GESTION MODALITÉS À LA CHARGE DE Locaux d’habitation ou mixtes (soumis à la loi du 6 juillet 1989) 7.5% sur …",
+    "…rkings 10% sur les quittancements Bailleur Garantie du paiement des loyers impayés et détériorations immobilières 2.5% sur les quittancements Bailleur LOCATION HONORAIRES TTC (TVA à 20% incluse) PRESTATIONS PROPOSÉES MODALITÉS À LA CHARGE DE Locaux d’habitation nus ou meublés (soumis à la loi du 6 juillet 1989, art. 5) Forfait 1…"
+   ],
+   "texte_page": ""
+  }
+ ],
+ "echantillon": {
+  "status": "tire",
+  "planned": {
+   "utc": "2026-12-01T06:00:00+00:00",
+   "drand_round": 34433812,
+   "rule": "premier mardi 06:00 UTC après la date du relevé"
+  },
+  "committed_snapshot": "antibes/2026-11-29",
+  "commitment": "https://github.com/thomasgestioncassini/nice-agencies-open-audit/actions/runs/46369304387",
+  "bls_reverified": true,
+  "seed": "976123ed172a67b3d8fc1878db93d3908240c89ae57953d6306f2cbad8df60d2",
+  "rule_version": "1.0",
+  "agencies": {
+   "access-properties": "tirage_aleatoire",
+   "activ-immo": "tirage_aleatoire",
+   "agence-central-office": "tirage_aleatoire",
+   "agence-des-remparts": "anciennete_comparable",
+   "agence-des-remparts-av-pasteur": "anciennete_comparable",
+   "agence-du-tanit-residence-mas-de-tanit": "tirage_aleatoire",
+   "agence-garoupe-cap-d-antibes": "tirage_aleatoire",
+   "agence-immo-cai": "anciennete_comparable",
+   "agence-immobiliere-antibes-tamara-immobilier": "tirage_aleatoire",
+   "agence-nestenn-immobilier-antibes-juan-les-pins": "tirage_aleatoire",
+   "anne-leblond-immobilier-antibes-juan-les-pins": "anciennete_comparable",
+   "argent-group-immo": "tirage_aleatoire",
+   "avenir-immobilier-international": "tirage_aleatoire",
+   "avis-immobilier-juan-les-pins": "tirage_aleatoire",
+   "azur-sud-immobilier-antibes-juan-les-pins": "anciennete_comparable",
+   "beemmo-agence-immobiliere-cote-d-azur": "tirage_aleatoire",
+   "bg-transactions": "tirage_aleatoire",
+   "brun-immobilier-antibes-juan-les-pins": "tirage_aleatoire",
+   "cap-riviera-immobilier": "anciennete_comparable",
+   "center-bay-immobilier": "tirage_aleatoire",
+   "cote-d-azur-immobilier-services": "tirage_aleatoire",
+   "cote-d-azur-immobiliere": "anciennete_comparable",
+   "huinspect": "tirage_aleatoire",
+   "lmi-la-mission-immobiliere": "tirage_aleatoire",
+   "milan-cip": "tirage_aleatoire",
+   "nc-immobilier-antibes": "tirage_aleatoire",
+   "orpi-pitois-immobilier-antibes": "anciennete_comparable",
+   "orpi-pitois-immobilier-juan-les-pins": "anciennete_comparable",
+   "peluchi-immobilier": "anciennete_comparable",
+   "planet-collection": "anciennete_comparable",
+   "planet-immobilier": "anciennete_comparable",
+   "portier-immobilier-antibes": "tirage_aleatoire",
+   "riviera-cap-antibes": "anciennete_comparable",
+   "sequoia-immobilier": "anciennete_comparable",
+   "thomas-brunet": "anciennete_comparable"
+  },
+  "drand": {
+   "round": 34433812,
+   "url": "https://api.drand.sh/52db9ba70e0cc0f6eaf7803dd07447a1f5477735fd3f661792ba94600c84e971/public/34433812"
+  },
+  "bls_signature_verified_at_draw": true
+ }
+}

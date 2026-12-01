@@ -1,0 +1,615 @@
+{
+ "rows": [
+  {
+   "agence": "ab-prestige-immobilier",
+   "siren": "378591689",
+   "statut": "conforme",
+   "date_publiee": "1990-06-15",
+   "date_registre": "1990-06-15",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=378591689&per_page=1",
+   "sha256": "288c71aff58892e9b77273dda42e2d854fbc3bd9fccff19d03348405c19a4282"
+  },
+  {
+   "agence": "aei-real-estate",
+   "siren": "921211512",
+   "statut": "conforme",
+   "date_publiee": "2022-12-15",
+   "date_registre": "2022-12-15",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=921211512&per_page=1",
+   "sha256": "5b474497fbacf8eb491e1eaca5191c81371b25c2848e36f632bf835af5b361dd"
+  },
+  {
+   "agence": "aei-real-estate-bd-paul-doumer",
+   "siren": "921211512",
+   "statut": "conforme",
+   "date_publiee": "2022-12-15",
+   "date_registre": "2022-12-15",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=921211512&per_page=1",
+   "sha256": "5b474497fbacf8eb491e1eaca5191c81371b25c2848e36f632bf835af5b361dd"
+  },
+  {
+   "agence": "ag-immo-orpi",
+   "siren": "528996291",
+   "statut": "conforme",
+   "date_publiee": "2010-12-01",
+   "date_registre": "2010-12-01",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=528996291&per_page=1",
+   "sha256": "eb8a46ea0478ead334dfa4ca7a3d6df2457d190ade73003f9fc3984928ad964f"
+  },
+  {
+   "agence": "agence-de-la-napoule-a-mandelieu",
+   "siren": "399611136",
+   "statut": "conforme",
+   "date_publiee": "1994-12-22",
+   "date_registre": "1994-12-22",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=399611136&per_page=1",
+   "sha256": "363ede07acf12713a1b300c624fdf032379632a6485033f8a6d87d3ec371591a"
+  },
+  {
+   "agence": "agence-immobiliere-berti-prestige-groupe-berti-sons",
+   "siren": "309346104",
+   "statut": "conforme",
+   "date_publiee": "1977-01-01",
+   "date_registre": "1977-01-01",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=309346104&per_page=1",
+   "sha256": "eb890344008ff84467dfdcafc7c3e562c69832209aa4af3452c24a198edb7d4f"
+  },
+  {
+   "agence": "agence-immobiliere-cannes-a-i-c-i",
+   "siren": "350320040",
+   "statut": "conforme",
+   "date_publiee": "1989-02-10",
+   "date_registre": "1989-02-10",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=350320040&per_page=1",
+   "sha256": "0db98ea7ba329f8b2cf954a292dbc704a58996d509673a66dfde1d71335ac0dc"
+  },
+  {
+   "agence": "agence-immobiliere-cannes-citya-saint-honore",
+   "siren": "380435248",
+   "statut": "conforme",
+   "date_publiee": "1991-01-02",
+   "date_registre": "1991-01-02",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=380435248&per_page=1",
+   "sha256": "ea0d3bcbb3b3468314fc6e416e306e4dacfd1b36628d75f38ef2fe63df79ea0c"
+  },
+  {
+   "agence": "agence-immobiliere-cannes-marcle",
+   "siren": "347674202",
+   "statut": "conforme",
+   "date_publiee": "1988-08-02",
+   "date_registre": "1988-08-02",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=347674202&per_page=1",
+   "sha256": "f1b813026c78859d4cabfbe21345db14cbf6d9ebea19499d33dfdfc87eb989ba"
+  },
+  {
+   "agence": "agence-immobiliere-century-21-immobilier-conseil",
+   "siren": "837824655",
+   "statut": "conforme",
+   "date_publiee": "2018-02-19",
+   "date_registre": "2018-02-19",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=837824655&per_page=1",
+   "sha256": "f07338243d0dc854756015f0aa9e9c1d07af05c564984256bee45fd78206e1ad"
+  },
+  {
+   "agence": "agence-immobiliere-century-21-immobilier-conseil-cannes-la-bocca",
+   "siren": "837824655",
+   "statut": "conforme",
+   "date_publiee": "2018-02-19",
+   "date_registre": "2018-02-19",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=837824655&per_page=1",
+   "sha256": "f07338243d0dc854756015f0aa9e9c1d07af05c564984256bee45fd78206e1ad"
+  },
+  {
+   "agence": "agence-immobiliere-de-la-poste-groupe-berti-sons",
+   "siren": "309346104",
+   "statut": "conforme",
+   "date_publiee": "1977-01-01",
+   "date_registre": "1977-01-01",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=309346104&per_page=1",
+   "sha256": "eb890344008ff84467dfdcafc7c3e562c69832209aa4af3452c24a198edb7d4f"
+  },
+  {
+   "agence": "agence-immobiliere-laforet-cannes",
+   "siren": "901037507",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "agence-immobiliere-lamy-bd-de-lorraine",
+   "siren": "487530099",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "agence-immobiliere-mayent-cannes",
+   "siren": "799388590",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "agence-immobiliere-paris-esterel-groupe-berti-sons",
+   "siren": "309346104",
+   "statut": "conforme",
+   "date_publiee": "1977-01-01",
+   "date_registre": "1977-01-01",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=309346104&per_page=1",
+   "sha256": "eb890344008ff84467dfdcafc7c3e562c69832209aa4af3452c24a198edb7d4f"
+  },
+  {
+   "agence": "agence-mandelieu-immobilier",
+   "siren": "399611136",
+   "statut": "conforme",
+   "date_publiee": "1994-12-22",
+   "date_registre": "1994-12-22",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=399611136&per_page=1",
+   "sha256": "363ede07acf12713a1b300c624fdf032379632a6485033f8a6d87d3ec371591a"
+  },
+  {
+   "agence": "aici",
+   "siren": "350320040",
+   "statut": "conforme",
+   "date_publiee": "1989-02-10",
+   "date_registre": "1989-02-10",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=350320040&per_page=1",
+   "sha256": "0db98ea7ba329f8b2cf954a292dbc704a58996d509673a66dfde1d71335ac0dc"
+  },
+  {
+   "agence": "ajc-immobilier-cannes",
+   "statut": "siren_non_publie"
+  },
+  {
+   "agence": "alex-immobilier",
+   "siren": "524182771",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "baudoin-immobilier",
+   "siren": "422244822",
+   "statut": "conforme",
+   "date_publiee": "1999-04-15",
+   "date_registre": "1999-04-15",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=422244822&per_page=1",
+   "sha256": "e961a0bee4f982dc79f8e5783883f349203e39881fa23e6a7065645063c3ec73"
+  },
+  {
+   "agence": "baxton-immobilier-cannes-alsace",
+   "siren": "398649640",
+   "statut": "conforme",
+   "date_publiee": "1994-10-01",
+   "date_registre": "1994-10-01",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=398649640&per_page=1",
+   "sha256": "6b197a761da2639eed77f68788f8792733507b1b1104bdb361d8a3b5e919d53d"
+  },
+  {
+   "agence": "cabinet-atheos",
+   "siren": "834407785",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "cannet-properties",
+   "siren": "834407785",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "cannisimmo",
+   "siren": "793218769",
+   "statut": "conforme",
+   "date_publiee": "2013-06-01",
+   "date_registre": "2013-06-01",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=793218769&per_page=1",
+   "sha256": "a793ac49c9c89bff9a06b62aa57b95554c0f81c8061407e1f77b6a204d20c99b"
+  },
+  {
+   "agence": "cannisimmo-paul-ricard",
+   "siren": "793218769",
+   "statut": "conforme",
+   "date_publiee": "2013-06-01",
+   "date_registre": "2013-06-01",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=793218769&per_page=1",
+   "sha256": "a793ac49c9c89bff9a06b62aa57b95554c0f81c8061407e1f77b6a204d20c99b"
+  },
+  {
+   "agence": "cannisimmo-rue-du-bosquet",
+   "siren": "793218769",
+   "statut": "conforme",
+   "date_publiee": "2013-06-01",
+   "date_registre": "2013-06-01",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=793218769&per_page=1",
+   "sha256": "a793ac49c9c89bff9a06b62aa57b95554c0f81c8061407e1f77b6a204d20c99b"
+  },
+  {
+   "agence": "caron-immobilier-transaction-location-viager",
+   "siren": "930676051",
+   "statut": "conforme",
+   "date_publiee": "2024-06-13",
+   "date_registre": "2024-06-13",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=930676051&per_page=1",
+   "sha256": "43d4d5a862edb282f0b1d003fbef8ac119b0c12d01fb37b0063cf0e579685ee5"
+  },
+  {
+   "agence": "ccr-immobilier",
+   "siren": "824079594",
+   "statut": "conforme",
+   "date_publiee": "2016-11-28",
+   "date_registre": "2016-11-28",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=824079594&per_page=1",
+   "sha256": "fcd7e3d3e50be46d71f9f929a4cac8eb578ee2c325835c7c2ee4fe2d56c46dfa"
+  },
+  {
+   "agence": "ccr-immobilier-cannes",
+   "siren": "824079594",
+   "statut": "conforme",
+   "date_publiee": "2016-11-28",
+   "date_registre": "2016-11-28",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=824079594&per_page=1",
+   "sha256": "fcd7e3d3e50be46d71f9f929a4cac8eb578ee2c325835c7c2ee4fe2d56c46dfa"
+  },
+  {
+   "agence": "century-21-azurim",
+   "siren": "944105485",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "century-21-azurim-immobilier-mandelieu",
+   "siren": "944105485",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "citya-le-cannet-palmerose-vente-location-gestion-syndic",
+   "siren": "380435248",
+   "statut": "conforme",
+   "date_publiee": "1991-01-02",
+   "date_registre": "1991-01-02",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=380435248&per_page=1",
+   "sha256": "ea0d3bcbb3b3468314fc6e416e306e4dacfd1b36628d75f38ef2fe63df79ea0c"
+  },
+  {
+   "agence": "croix-des-gardes-immobilier",
+   "statut": "siren_non_publie"
+  },
+  {
+   "agence": "etoile-immo-le-cannet",
+   "siren": "834407785",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "grand-duc-immobilier-groupe-berti-sons",
+   "siren": "309346104",
+   "statut": "conforme",
+   "date_publiee": "1977-01-01",
+   "date_registre": "1977-01-01",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=309346104&per_page=1",
+   "sha256": "eb890344008ff84467dfdcafc7c3e562c69832209aa4af3452c24a198edb7d4f"
+  },
+  {
+   "agence": "heracl-immo",
+   "siren": "817909450",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "home-clefs-properties",
+   "statut": "siren_non_publie"
+  },
+  {
+   "agence": "home-clefs-properties-av-francis-tonner",
+   "statut": "siren_non_publie"
+  },
+  {
+   "agence": "icm-immobiliere-cannes-marina",
+   "siren": "492923842",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "iconique-agency-agence-immobiliere-a-cannes",
+   "siren": "994609998",
+   "statut": "conforme",
+   "date_publiee": "2025-12-01",
+   "date_registre": "2025-12-01",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=994609998&per_page=1",
+   "sha256": "ec4a62bace08f23145df0f0f46b6e34dcdd858899a44752bdc7130b6d7d7f234"
+  },
+  {
+   "agence": "immobilier-mandelieu-orpi",
+   "siren": "378591689",
+   "statut": "conforme",
+   "date_publiee": "1990-06-15",
+   "date_registre": "1990-06-15",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=378591689&per_page=1",
+   "sha256": "288c71aff58892e9b77273dda42e2d854fbc3bd9fccff19d03348405c19a4282"
+  },
+  {
+   "agence": "immobiliere-cannes-marina",
+   "siren": "492923842",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "immobiliere-le-cannet",
+   "siren": "834407785",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "interservices-jmd-sarl",
+   "siren": "441138112",
+   "statut": "conforme",
+   "date_publiee": "2002-03-01",
+   "date_registre": "2002-03-01",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=441138112&per_page=1",
+   "sha256": "45c42df4d11a16fe18a1eae99184fab3010ec693d2f2e10a3505515cf4e7b6f7"
+  },
+  {
+   "agence": "marly-privilege",
+   "siren": "378565444",
+   "statut": "conforme",
+   "date_publiee": "1990-07-04",
+   "date_registre": "1990-07-04",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=378565444&per_page=1",
+   "sha256": "ecca831ad58fd32be18b79948800eee2d7838bf32eba68af827a6e433a0cd044"
+  },
+  {
+   "agence": "marly-privilege-bd-de-la-croisette",
+   "siren": "378565444",
+   "statut": "conforme",
+   "date_publiee": "1990-07-04",
+   "date_registre": "1990-07-04",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=378565444&per_page=1",
+   "sha256": "ecca831ad58fd32be18b79948800eee2d7838bf32eba68af827a6e433a0cd044"
+  },
+  {
+   "agence": "marly-privilege-rue-d-oran",
+   "siren": "378565444",
+   "statut": "conforme",
+   "date_publiee": "1990-07-04",
+   "date_registre": "1990-07-04",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=378565444&per_page=1",
+   "sha256": "ecca831ad58fd32be18b79948800eee2d7838bf32eba68af827a6e433a0cd044"
+  },
+  {
+   "agence": "mellone-gastaldi-properties",
+   "siren": "851693945",
+   "statut": "conforme",
+   "date_publiee": "2019-07-01",
+   "date_registre": "2019-07-01",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=851693945&per_page=1",
+   "sha256": "c8689462fabe70125ae1e65d8bf81152a523bee5c0347e16e350de8f14445e6a"
+  },
+  {
+   "agence": "michael-zingraf-real-estate-cannes-croisette",
+   "siren": "328695432",
+   "statut": "conforme",
+   "date_publiee": "1983-12-01",
+   "date_registre": "1983-12-01",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=328695432&per_page=1",
+   "sha256": "0ab2ce22519e0f1ba2fd2060565420e41661648ffb771c696b9ad2298929bc16"
+  },
+  {
+   "agence": "michael-zingraf-real-estate-mandelieu",
+   "siren": "328695432",
+   "statut": "conforme",
+   "date_publiee": "1983-12-01",
+   "date_registre": "1983-12-01",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=328695432&per_page=1",
+   "sha256": "0ab2ce22519e0f1ba2fd2060565420e41661648ffb771c696b9ad2298929bc16"
+  },
+  {
+   "agence": "my-agent",
+   "siren": "799388590",
+   "statut": "conforme",
+   "date_publiee": "2013-12-30",
+   "date_registre": "2013-12-30",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=799388590&per_page=1",
+   "sha256": "0cf88be6ff5ef6a2c4ea2302ea8eb8132fc734b76e5aca344303737542816d90"
+  },
+  {
+   "agence": "nat-immo",
+   "siren": "519947063",
+   "statut": "conforme",
+   "date_publiee": "2010-02-01",
+   "date_registre": "2010-02-01",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=519947063&per_page=1",
+   "sha256": "370a65c6924980b19f58bfd789875084f374f0cfbce92ba53dc9e91d0ecd68c7"
+  },
+  {
+   "agence": "nd-immobilier",
+   "siren": "824202907",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "orpi-ab-partners-mandelieu-la-napoule",
+   "siren": "378591689",
+   "statut": "conforme",
+   "date_publiee": "1990-06-15",
+   "date_registre": "1990-06-15",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=378591689&per_page=1",
+   "sha256": "288c71aff58892e9b77273dda42e2d854fbc3bd9fccff19d03348405c19a4282"
+  },
+  {
+   "agence": "orpi-ag-immo-le-cannet-mairie",
+   "siren": "528996291",
+   "statut": "conforme",
+   "date_publiee": "2010-12-01",
+   "date_registre": "2010-12-01",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=528996291&per_page=1",
+   "sha256": "eb8a46ea0478ead334dfa4ca7a3d6df2457d190ade73003f9fc3984928ad964f"
+  },
+  {
+   "agence": "orpi-ag-immo-les-mimosas-le-cannet",
+   "siren": "528996291",
+   "statut": "conforme",
+   "date_publiee": "2010-12-01",
+   "date_registre": "2010-12-01",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=528996291&per_page=1",
+   "sha256": "eb8a46ea0478ead334dfa4ca7a3d6df2457d190ade73003f9fc3984928ad964f"
+  },
+  {
+   "agence": "orpi-agence-du-grand-duc-mandelieu-la-napoule",
+   "siren": "378591689",
+   "statut": "conforme",
+   "date_publiee": "1990-06-15",
+   "date_registre": "1990-06-15",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=378591689&per_page=1",
+   "sha256": "288c71aff58892e9b77273dda42e2d854fbc3bd9fccff19d03348405c19a4282"
+  },
+  {
+   "agence": "orpi-vitrine-immobiliere-cannes-marina",
+   "siren": "378591689",
+   "statut": "conforme",
+   "date_publiee": "1990-06-15",
+   "date_registre": "1990-06-15",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=378591689&per_page=1",
+   "sha256": "288c71aff58892e9b77273dda42e2d854fbc3bd9fccff19d03348405c19a4282"
+  },
+  {
+   "agence": "palm-beach-immobilier-azur-eden",
+   "siren": "804464576",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "palm-beach-immobilier-cap-croisette-immobilier",
+   "siren": "804464576",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "postillon-immobilier-copropriete-le-beatrice",
+   "siren": "797669413",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "presence",
+   "siren": "378591689",
+   "statut": "conforme",
+   "date_publiee": "1990-06-15",
+   "date_registre": "1990-06-15",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=378591689&per_page=1",
+   "sha256": "288c71aff58892e9b77273dda42e2d854fbc3bd9fccff19d03348405c19a4282"
+  },
+  {
+   "agence": "riviera-immo",
+   "statut": "siren_non_publie"
+  },
+  {
+   "agence": "riviera-immo-rue-du-pre",
+   "siren": "441138112",
+   "statut": "conforme",
+   "date_publiee": "2002-03-01",
+   "date_registre": "2002-03-01",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=441138112&per_page=1",
+   "sha256": "45c42df4d11a16fe18a1eae99184fab3010ec693d2f2e10a3505515cf4e7b6f7"
+  },
+  {
+   "agence": "valerie-tocanier-immobilier",
+   "statut": "siren_non_publie"
+  },
+  {
+   "agence": "villa-francia-immobilier-cannes",
+   "siren": "990019317",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  }
+ ],
+ "counts": {
+  "conforme": 43,
+  "registre_injoignable": 18,
+  "siren_non_publie": 6
+ },
+ "limite": "le registre donne la date de création de la société, pas celle de l’enseigne ; une enseigne récente exploitée par une société ancienne ne peut pas être détectée ainsi"
+}

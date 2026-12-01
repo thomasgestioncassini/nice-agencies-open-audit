@@ -1,0 +1,207 @@
+{
+ "month": "2026-12",
+ "providers": {
+  "B": {
+   "model": "gemini-4-hydrogen",
+   "calls": [
+    {
+     "utc": "2026-12-01T10:15:35+00:00",
+     "report": "2026-11-29_20261201T101030Z",
+     "purpose": "audit",
+     "tokens_in": 80778,
+     "tokens_out": 33157,
+     "usd": 0.3698
+    },
+    {
+     "utc": "2026-12-01T10:17:18+00:00",
+     "report": "2026-11-29_20261201T101030Z",
+     "purpose": "confrontation",
+     "tokens_in": 89130,
+     "tokens_out": 17307,
+     "usd": 0.2635
+    },
+    {
+     "utc": "2026-12-01T10:20:03+00:00",
+     "report": "cannes_2026-11-29_20261201T101719Z",
+     "purpose": "audit",
+     "tokens_in": 41197,
+     "tokens_out": 22546,
+     "usd": 0.2309
+    },
+    {
+     "utc": "2026-12-01T10:21:54+00:00",
+     "report": "cannes_2026-11-29_20261201T101719Z",
+     "purpose": "confrontation",
+     "tokens_in": 48050,
+     "tokens_out": 9074,
+     "usd": 0.1401
+    },
+    {
+     "utc": "2026-12-01T10:26:04+00:00",
+     "report": "antibes_2026-11-29_20261201T102317Z",
+     "purpose": "audit",
+     "tokens_in": 33703,
+     "tokens_out": 26916,
+     "usd": 0.2524
+    },
+    {
+     "utc": "2026-12-01T10:27:46+00:00",
+     "report": "antibes_2026-11-29_20261201T102317Z",
+     "purpose": "confrontation",
+     "tokens_in": 40500,
+     "tokens_out": 10836,
+     "usd": 0.142
+    },
+    {
+     "utc": "2026-12-01T10:32:34+00:00",
+     "report": "cagnes-sur-mer_2026-11-29_20261201T102905Z",
+     "purpose": "audit",
+     "tokens_in": 40984,
+     "tokens_out": 32269,
+     "usd": 0.3035
+    },
+    {
+     "utc": "2026-12-01T10:33:38+00:00",
+     "report": "cagnes-sur-mer_2026-11-29_20261201T102905Z",
+     "purpose": "confrontation",
+     "tokens_in": 48183,
+     "tokens_out": 10010,
+     "usd": 0.1473
+    },
+    {
+     "utc": "2026-12-01T10:37:36+00:00",
+     "report": "menton_2026-11-29_20261201T103449Z",
+     "purpose": "audit",
+     "tokens_in": 36009,
+     "tokens_out": 26333,
+     "usd": 0.2515
+    },
+    {
+     "utc": "2026-12-01T10:39:38+00:00",
+     "report": "menton_2026-11-29_20261201T103449Z",
+     "purpose": "confrontation",
+     "tokens_in": 43044,
+     "tokens_out": 11003,
+     "usd": 0.1471
+    },
+    {
+     "utc": "2026-12-01T10:43:33+00:00",
+     "report": "grasse_2026-11-29_20261201T104106Z",
+     "purpose": "audit",
+     "tokens_in": 33544,
+     "tokens_out": 22627,
+     "usd": 0.22
+    },
+    {
+     "utc": "2026-12-01T10:45:52+00:00",
+     "report": "grasse_2026-11-29_20261201T104106Z",
+     "purpose": "confrontation",
+     "tokens_in": 39729,
+     "tokens_out": 12609,
+     "usd": 0.1542
+    }
+   ]
+  },
+  "A": {
+   "model": "gpt-6.1-sol",
+   "calls": [
+    {
+     "utc": "2026-12-01T10:15:59+00:00",
+     "report": "2026-11-29_20261201T101030Z",
+     "purpose": "audit",
+     "tokens_in": 69147,
+     "tokens_out": 11214,
+     "usd": 0.2504
+    },
+    {
+     "utc": "2026-12-01T10:17:03+00:00",
+     "report": "2026-11-29_20261201T101030Z",
+     "purpose": "confrontation",
+     "tokens_in": 77143,
+     "tokens_out": 4074,
+     "usd": 0.195
+    },
+    {
+     "utc": "2026-12-01T10:21:13+00:00",
+     "report": "cannes_2026-11-29_20261201T101719Z",
+     "purpose": "audit",
+     "tokens_in": 34826,
+     "tokens_out": 9844,
+     "usd": 0.1681
+    },
+    {
+     "utc": "2026-12-01T10:23:17+00:00",
+     "report": "cannes_2026-11-29_20261201T101719Z",
+     "purpose": "confrontation",
+     "tokens_in": 41681,
+     "tokens_out": 5886,
+     "usd": 0.1422
+    },
+    {
+     "utc": "2026-12-01T10:27:00+00:00",
+     "report": "antibes_2026-11-29_20261201T102317Z",
+     "purpose": "audit",
+     "tokens_in": 28725,
+     "tokens_out": 9915,
+     "usd": 0.1566
+    },
+    {
+     "utc": "2026-12-01T10:29:04+00:00",
+     "report": "antibes_2026-11-29_20261201T102317Z",
+     "purpose": "confrontation",
+     "tokens_in": 35778,
+     "tokens_out": 5830,
+     "usd": 0.1299
+    },
+    {
+     "utc": "2026-12-01T10:32:57+00:00",
+     "report": "cagnes-sur-mer_2026-11-29_20261201T102905Z",
+     "purpose": "audit",
+     "tokens_in": 35189,
+     "tokens_out": 9829,
+     "usd": 0.1687
+    },
+    {
+     "utc": "2026-12-01T10:34:49+00:00",
+     "report": "cagnes-sur-mer_2026-11-29_20261201T102905Z",
+     "purpose": "confrontation",
+     "tokens_in": 41685,
+     "tokens_out": 5439,
+     "usd": 0.1378
+    },
+    {
+     "utc": "2026-12-01T10:38:51+00:00",
+     "report": "menton_2026-11-29_20261201T103449Z",
+     "purpose": "audit",
+     "tokens_in": 30990,
+     "tokens_out": 9841,
+     "usd": 0.1604
+    },
+    {
+     "utc": "2026-12-01T10:41:06+00:00",
+     "report": "menton_2026-11-29_20261201T103449Z",
+     "purpose": "confrontation",
+     "tokens_in": 38113,
+     "tokens_out": 5985,
+     "usd": 0.1361
+    },
+    {
+     "utc": "2026-12-01T10:44:58+00:00",
+     "report": "grasse_2026-11-29_20261201T104106Z",
+     "purpose": "audit",
+     "tokens_in": 29286,
+     "tokens_out": 9300,
+     "usd": 0.1516
+    },
+    {
+     "utc": "2026-12-01T10:47:28+00:00",
+     "report": "grasse_2026-11-29_20261201T104106Z",
+     "purpose": "confrontation",
+     "tokens_in": 34435,
+     "tokens_out": 6403,
+     "usd": 0.1329
+    }
+   ]
+  }
+ }
+}

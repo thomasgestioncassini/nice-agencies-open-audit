@@ -1,0 +1,721 @@
+{
+ "counts": {
+  "lu": 15,
+  "contenu_insuffisant (page dynamique ?)": 4,
+  "echec": 1
+ },
+ "rows": [
+  {
+   "agence": "agence-courrin-immobilier-grasse",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "48",
+     "max": "48",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://medias.twimmopro.com/agencetwimmonet/906/906/6aa26255033143d0e309c9b4-bareme.pdf",
+   "utc": "2026-12-01T10:41:26+00:00",
+   "http": 200,
+   "sha256": "5e4a4f10fdf5b042a396faa5cd344dbd9275392dbd52c907263c749bf214b1eb",
+   "bytes": 183296,
+   "format": "pdf",
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "En cas de délégation de mandat, les honoraires applicables sont ceux de l’agence ayant reçu le mandat initial. Orpi Agence Courrin – SAS VLG GROUP 2 place Frédéric Mistral 06130 GRASSE Honoraires au 1/08/20…",
+    "…S RCS 104 469 804 La délivrance d’une note est obligatoire. ** DANS LE CADRE D’UN MANDAT EXCLUSIF : LE VENDEUR BENEFICIE D’UNE REMISE DE 10% SUR LE MONTANT DES HONORAIRES **Dans le cadre d’une cession de fonds de commerce, ou succession, les honoraires seront ou pourront être basculés exclusivement à la charge de l’acquéreur Pos…",
+    "…res seront ou pourront être basculés exclusivement à la charge de l’acquéreur Possibilité de facturer les estimations dans le cadre des successions : 390 euros TTC pour un bien jusque 250 mètres carrrés habitables, 590 euros TTC au-delà (montant déduits des honoraires dans le cadre d’une mise en vente) Honoraires de trans…"
+   ]
+  },
+  {
+   "agence": "agence-des-palmiers",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème trouvé mais illisible par notre outil : 20 sur 100 (valeur fixe)",
+     "points": "20",
+     "max": "100",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://www.agencedespalmiers-grasse.com/segments/immo/catalog/images/manufacturers_bareme/405569.pdf",
+   "utc": "2026-12-01T10:41:27+00:00",
+   "http": 200,
+   "sha256": "6ce814826cd36a5b4e51628f23ffd26c11a6bdb6d7f3558f720c54fcf3e12427",
+   "bytes": 1742520,
+   "format": "pdf",
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "Honoraires au …… / …… / ………… HONORAIRES DE TRANSACTION VENTE MODALITÉS (%, forfait, tranches) À LA CHARGE DE Appartement Maison Local commercial (murs) Parts sociales de …",
+    "…Bien rural Terrain Fonds de commerce Autres ventes (lots de lotissement, vente en l’état futur d’achèvement, garage…) LOCATION MODALITÉS (%, forfait, tranches) À LA CHARGE DE Locaux d’habitation nus ou meublés (soumis à la loi du 6 juillet 1989, art. 5) – entremise et négociation bailleur – visite, constitution du dossier du loca…",
+    "… – taxe de séjour Biens ruraux – négociation – état des lieux – rédaction de bail Terrains Autres locaux (garage, entrepôt…) PRESTATIONS PROPOSÉES www.fnaim.fr HONORAIRES TTC1 La remise d’une note est obligatoire. 1/ TVA au taux en vigueur de …… % incluse. 2/ Le montant TTC imputé au locataire ne peut excéder celui imputé au bai…"
+   ]
+  },
+  {
+   "agence": "agence-des-villages-a-peymeinade",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://www.agencedesvillages.com/docs/honoraires.pdf",
+   "utc": "2026-12-01T10:41:29+00:00",
+   "http": 200,
+   "sha256": "31e557c1eb1999cad16e7a32eee958b195908e51d06330784f150bda4f97aade",
+   "bytes": 56040,
+   "format": "pdf",
+   "status": "contenu_insuffisant (page dynamique ?)"
+  },
+  {
+   "agence": "agence-du-cours",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://medias.twimmopro.com/agencetwimmonet/335/335/58e75215be9114d68700834d-bareme.pdf",
+   "utc": "2026-12-01T10:41:30+00:00",
+   "http": 200,
+   "sha256": "297ee907f53cf6adc42456435151d3fed197107e9952e4926458592a850e72d9",
+   "bytes": 179709,
+   "format": "pdf",
+   "status": "contenu_insuffisant (page dynamique ?)"
+  },
+  {
+   "agence": "art-international-immobilier",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "0",
+     "max": "30",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://www.cbrimmobilier.fr/i/redac/honoraires",
+   "utc": "2026-12-01T10:41:31+00:00",
+   "http": 200,
+   "sha256": "3d1d5b6cb4ffdb9a867da7e75685f3531fa7853008accd0e38f625fd58742ec2",
+   "bytes": 39790,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "…des 06530 - Saint-Cézaire-sur-Siagne 06800 - Cagnes-sur-Mer 83440 - Toutes localités 83440 - Fayence 83440 - Tourrettes 83600 - Bagnols-en-Forêt Rechercher Nos honoraires Accueil Nos honoraires Vente Type de mandat: Tous types de mandat Par exemple pour la vente : En cas d'inter-cabinet, nos honoraires ne dépasseront pas les val…",
+    "…s tranches du barème sont cumulatives Espace propriétaires © 2026 | Tous droits réservés | Traduction powered by Google - Plan du site - Mentions légales - Nos honoraires - Partenaires - Admin - Politique RGPD Site internet compatible multi-supports, un seul site adaptable à tous les types d'écrans. On en reste là Comme beaucoup…"
+   ]
+  },
+  {
+   "agence": "audrey-muratore-immobilier",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "48",
+     "max": "48",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://files.netty.immo/file/company57880ncy/278/92f0c/bareme_honoraires_07.08.26.pdf",
+   "utc": "2026-12-01T10:41:32+00:00",
+   "http": 200,
+   "sha256": "9d719ac6605875ccacf2bfbbb0a08591ab6be4a435e01acb747bd37a0b672ed5",
+   "bytes": 1337982,
+   "format": "pdf",
+   "status": "lu",
+   "text_truncated": false,
+   "citations": []
+  },
+  {
+   "agence": "century-21-moulin-de-brun-a-grasse",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "48",
+     "max": "48",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://www.century21-mdb-grasse.com/imagesBien//202/820/v5/bareme_honoraires.pdf",
+   "utc": "2026-12-01T10:41:34+00:00",
+   "http": 200,
+   "sha256": "5ee99f038e7a9b428b0e02f45cdd31ee36b210ed34022bf37ec4893888f5529e",
+   "bytes": 178274,
+   "format": "pdf",
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "Honoraires Agence TVA incluse : 20% Rémunération (% appliqué sur le montant de la transaction) MONTANT DE LA TRANSACTION Locaux à usage d’habitation ou professionnel Loca…",
+    "…tir Cession de bail Jusqu'à 250 000 € 7 % 7 % 5 % 7 % De 250 001 € à 400 000 € 6 % 6 % 5 % 6 % À partir de 400 001 € 5 % 5 % 5 % 6 % AVEC UN MINIMUM DE 5 000 € TTC. CHARGE DE LA REMUNURATION Conformément aux usages locaux, la rémunération sera à la charge des vendeurs Barème établi le 01/10/2014 et modifié le 10/02/2022 H…",
+    "…1) Zone géographique dans laquelle est situé le bien loué : Zone « tendue » / Année de référence : 2014 Prix au mètre carré de surface habitable concernant les honoraires de visite, de constitution du dossier du locataire et de rédaction du bail : 10 € TTC Prix au mètre carré de surface habitable concernant les honoraires de réa…"
+   ]
+  },
+  {
+   "agence": "ciel-azur-gestion",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "0",
+     "max": "67",
+     "date_observation": "2026-11-22"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "0",
+     "max": "30",
+     "date_observation": "2026-11-22"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-22"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "0",
+     "max": "34",
+     "date_observation": "2026-11-22"
+    }
+   ],
+   "url": "https://medias.twimmopro.com/agencetwimmonet/538/538/5ba2142b1fef0768fb00834f-bareme.pdf",
+   "utc": "2026-12-01T10:41:38+00:00",
+   "http": 200,
+   "sha256": "5f2405e65bd1744cf45613071721c2fb470bdf9661c6118df9dec1507aba0c66",
+   "bytes": 258841,
+   "format": "pdf",
+   "status": "contenu_insuffisant (page dynamique ?)"
+  },
+  {
+   "agence": "city-immobilier",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "0",
+     "max": "34",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://ct-immobilier.fr/fr/mentions-legales/honoraires",
+   "utc": "2026-12-01T10:41:39+00:00",
+   "http": 200,
+   "sha256": "8e143eb6030e975ed81d464264e0fe67ee8f7b6e2dc41b3d47ea9ac3bbbb988b",
+   "bytes": 12798,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "Agence immobilière City Immobilier Facebook Instagram Linkedin fr fr Accueil Ventes Locations Locations saisonnières Mes vidéos Actualités Contactez-nous Nos honoraires City Immobilier 2 avenue Général de Gaulle 06130 Grasse France +33 6 09 02 62 22 city.immobilier.ct@gmail.com Honoraires Données personnelles Utilisation des c…"
+   ]
+  },
+  {
+   "agence": "countryside-immobilier",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-22"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "0",
+     "max": "30",
+     "date_observation": "2026-11-22"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-22"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-22"
+    }
+   ],
+   "url": "https://countryside-immobilier.com/fr/agence/",
+   "utc": "2026-12-01T10:41:40+00:00",
+   "http": 200,
+   "sha256": "c190e562d43131c073a136a0a60abf24eb7e15dfacaf14a7ccb1e1c135f7f414",
+   "bytes": 258538,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "…e analyzed our situation and approached the sale with a new strategy. Very successfully she found a buyer in a short time. ” Michael LEHMANN Nous contacter Nos honoraires HONORAIRES HT* Les honoraires représentent les pourcentages et tarifs maximums applicables à nos prestations. Ils comprennent la constitution du dossier, les d…"
+   ]
+  },
+  {
+   "agence": "golf-immo",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème trouvé mais illisible par notre outil : 20 sur 100 (valeur fixe)",
+     "points": "20",
+     "max": "100",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://golf-immo.com/en/legals/fees",
+   "utc": "2026-12-01T10:41:41+00:00",
+   "http": 200,
+   "sha256": "8a7dc186f2cccea39ce80aea0cdaaab15593bb8c118f8aa0ecf4c0768e4d5c65",
+   "bytes": 31613,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": []
+  },
+  {
+   "agence": "immoshine",
+   "page": "site",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "0",
+     "max": "67",
+     "date_observation": "2026-11-22"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "0",
+     "max": "30",
+     "date_observation": "2026-11-22"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-22"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "0",
+     "max": "34",
+     "date_observation": "2026-11-22"
+    }
+   ],
+   "url": "http://www.immoshine.com/",
+   "utc": "2026-12-01T10:41:41+00:00",
+   "http": 200,
+   "sha256": "e4c4072ee4aaa9b04ea5521bb3d307825eb4cbc0879b04fdcd6b0b3ac582c6c2",
+   "bytes": 36542,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": []
+  },
+  {
+   "agence": "mas-terra-immobilier",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "48",
+     "max": "48",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://masterraimmobilier.com/documents/bareme-honoraires-mas-terra-immobilier.pdf",
+   "utc": "2026-12-01T10:41:43+00:00",
+   "http": 200,
+   "sha256": "294fe21b3c6ae281d4ea7b9147de92e5bdcca0c4d1ff822fd0f90e9157f82b69",
+   "bytes": 160661,
+   "format": "pdf",
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "…tion de fonds110 000 € - Police n°41319159 TVA intracommunautaire : FR02 501 041 404 MAS TERRA IMMOBILIER ne détient aucun fonds pour le compte de ses clients. HONORAIRES DE TRANSACTION TTC à charge MANDANT (au 22/09/2025) Pour les biens d’une valeur de 0 € à 50.000 € …………… 5.000 € Pour les biens d’une valeur de 50.001 € à 100.0…",
+    "…ens d’une valeur de 300.001 € à 750.000 € …………........ 6 % Pour les biens d’une valeur supérieure à 750.001 € ………….…. 5.5 % Pour les terrains ...…………….10 % Les honoraires sont à la charge du vendeur sauf dans les cas suivants où ils seront à la charge de l'acquéreur : mandat de recherche, succession, vendeur en situation de sure…",
+    "… à la charge de l'acquéreur : mandat de recherche, succession, vendeur en situation de surendettement, vente de fonds de commerce et de locaux commerciaux. Les honoraires so nt calculés sur le prix net vendeur. -Honoraires de visite, de constitution de dossier de locataire et de rédaction du bail : 10 €/m2 habitable. - Honoraire…"
+   ]
+  },
+  {
+   "agence": "myriam-immobilier-grasse",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "48",
+     "max": "48",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://visuels.twimmo.net/bareme/1035/1035/6942b0fe45eca5f46304f957-bareme.pdf",
+   "utc": "2026-12-01T10:41:44+00:00",
+   "http": 200,
+   "sha256": "40df688321fb6b73400b34219cd8e7aac3281391bd9232c59acf14db9ba6675d",
+   "bytes": 934434,
+   "format": "pdf",
+   "status": "contenu_insuffisant (page dynamique ?)"
+  },
+  {
+   "agence": "nabaca-gestion-location",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème trouvé mais illisible par notre outil : 20 sur 100 (valeur fixe)",
+     "points": "20",
+     "max": "100",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://rehzzo.cloud/s/dKpFP5wwd63RQdz",
+   "utc": "2026-12-01T10:41:45+00:00",
+   "status": "echec",
+   "error": "HTTPError"
+  },
+  {
+   "agence": "neith-immobilier",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-22"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-22"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-22"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-22"
+    }
+   ],
+   "url": "http://www.neith-immobilier.fr/index.php?option=com_content&view=article&id=38&Itemid=368&lang=en",
+   "utc": "2026-12-01T10:41:46+00:00",
+   "http": 200,
+   "sha256": "eb907df6ff75b5c42cd9544d0a2c9da9577d9242878d3881bbfe30452f4b820a",
+   "bytes": 58403,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "…e Appartements Maisons Parking / Garage Terrains Locaux commerciaux Fonds de commerce Location Appartements à louer Maisons à louer Recherche avancée Agence et Honoraires Chasseur de biens Neith Immo Grasse Accueil Vente Appartements Maisons Parking / Garage Terrains Locaux commerciaux Fonds de commerce Location Appartements à l…",
+    "…e Appartements Maisons Parking / Garage Terrains Locaux commerciaux Fonds de commerce Location Appartements à louer Maisons à louer Recherche avancée Agence et Honoraires Chasseur de biens Home / Agence et Honoraires Agence Details Présentation Agence : Nous sommes une agence immobilière en transaction, et location. Nos locaux; …",
+    "…, Le Tignet, Saint Vallier, Caussols, Escragnolles, Caille etc... Nos Tarifs: (au 1er octobre 2023) TRANSACTION: Prix de vente: Honoraire: (seuil minimum 3600€ TTC) 0 à 101 000€ --------------------> 5% TTC 101 000€ à 301 000€ --------------------> 4% TTC > 301 000€ --------------------> 4% TTC (3% TTC si mandat Exclusif)…"
+   ]
+  },
+  {
+   "agence": "orpi-charabot-immobilier-grasse",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "48",
+     "max": "48",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://static.orpi.com/files/baremes/389.pdf",
+   "utc": "2026-12-01T10:41:47+00:00",
+   "http": 200,
+   "sha256": "8214b891e9ec0db73a7b1462f671bd35b3bb2de11278a2480e04070f11d92b09",
+   "bytes": 156370,
+   "format": "pdf",
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "… 1924 Orpi TARIFS APPLICABLES AU lER JANVIER-}Oz} ( T.V.A.20.00 oÂ) TRANSA ON VENTE - Rém tion à la charse u Vendeur LOCAUX A USAGE D'HABITATION DeC€à50000€ I}%TTC du prix de vente De50001 €à15000€ 9% TTC du prix de vente De 75 001 € à 100 000 € 8% TTC du prix de vente De 100 001 € à 150 000 € 7%TTC du prix de vente Audel…",
+    "…De50001 €à15000€ 9% TTC du prix de vente De 75 001 € à 100 000 € 8% TTC du prix de vente De 100 001 € à 150 000 € 7%TTC du prix de vente Audelà de 150 001 € 6% TTC du prix de vente Avis de Valeur 200.00 € H.T. * TERRAINS Honoraires l0% TTC du prix de vente FONDS DE COMMERCE ET LOCAUX COMMERCIAUX (MURS) Hor.oraires 10% TTC…",
+    "….T. * TERRAINS Honoraires l0% TTC du prix de vente FONDS DE COMMERCE ET LOCAUX COMMERCIAUX (MURS) Hor.oraires 10% TTC du prix de vente. GARAGES Hor:oraires 30% TTC du prix de vente LA R.EN4ISE N]UNE]\\OTE D'HONORAIRES EST OBLIGATOIRE* OFFERT DÀNS LE CADRE DE LA SIGNATURE D'UN MANDAT DE VENTE Charabot irnrnobilier : 3 Bd du…"
+   ]
+  },
+  {
+   "agence": "oxia-grasse",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème trouvé mais illisible par notre outil : 20 sur 100 (valeur fixe)",
+     "points": "20",
+     "max": "100",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://www.oxia.fr/honoraires",
+   "utc": "2026-12-01T10:41:49+00:00",
+   "http": 200,
+   "sha256": "e5f6b92d1a797c59c4528a15f1d9c5395e42475f3025cbb2e56bbc6bd43083f6",
+   "bytes": 50501,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "Les barèmes d'honoraires de nos agences Oxia Acheter Tous nos biens immobiliers Appartements Maisons Locaux commerciaux Locaux professionnels Terrains Louer Tous nos biens immobiliers …",
+    "…urs Actualités - Oxia Mag Rejoignez-nous Nos agences Espace client Oxia Groupe L'Atria, 1 place Marie Curie 74000 Annecy Estimer mon bien Espace client Accueil Honoraires Les barèmes d'honoraires Les barèmes par agences OXIA Ozoir-la-Ferrière 42 avenue du Général de Gaulle - 77330, OZOIR-LA-FERRIÈRE Télécharger le PDF OXIA Saint…",
+    "…Paris Découvrir Vendre son bien immobilier Syndic : gestion de copropriété Gestion locative Courtage en assurance Groupe Oxia Oxia mag Nous rejoindre Barèmes d'honoraires Notre médiateur de la consommation Espace propriétaire Espace courtage Mentions légales - Données personnelles - Nos agences - Gestion des cookies - Réalisatio…"
+   ]
+  },
+  {
+   "agence": "parfum-d-immobilier",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://www.parfumdimmobilier.fr/docs/nos-honoraires.pdf",
+   "utc": "2026-12-01T10:41:49+00:00",
+   "http": 200,
+   "sha256": "05ba9db573fc510d0785e33106199b9a8e2e2c54bd1a67ba384ace8348f541df",
+   "bytes": 203332,
+   "format": "pdf",
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "… 814 637 112 APE 6831Z - Carte n° CPI 0605 2015 000 002 534 délivrée par CCI NICE COTE D’AZUR - Caisse de garantie SOCAF 110 000 € 26 av de Suffren 75015 PARIS HONORAIRES DE L’AGENCE A partir du 1er Janvier 2022 Pour les ventes : Les prix sont appliqués sur le montant de la transaction Garage, parking, box Forfait de 3 000€ TTC …",
+    "…es ventes : Les prix sont appliqués sur le montant de la transaction Garage, parking, box Forfait de 3 000€ TTC Biens de 20 000 € à 80 000 € Forfait de 6 000 € TTC Biens de 80 001 €à 140 000 € Forfait de 7 000 € TTC Biens de 140 001 € à 500 000 € 5 % TTC Plus de 500 001 € 4.5 % TTC Pour les terrains d’une valeur inférieur…",
+    "…e 7 000 € TTC Biens de 140 001 € à 500 000 € 5 % TTC Plus de 500 001 € 4.5 % TTC Pour les terrains d’une valeur inférieur ou égale à 50 000€ Forfait de 5 000 € TTC Pour les terrains 6 % TTC Pour les locations (Conformément au décret n°2014-890 du 1er août 2014) BAILLEUR LOCATAIRE Visite constitution du dossier rédaction d…"
+   ]
+  },
+  {
+   "agence": "square-habitat",
+   "page": "site",
+   "points_publies": [
+    {
+     "critere": "Barème trouvé mais illisible par notre outil : 20 sur 100 (valeur fixe)",
+     "points": "20",
+     "max": "100",
+     "date_observation": "2026-11-22"
+    }
+   ],
+   "url": "https://www.squarehabitat.fr/",
+   "utc": "2026-12-01T10:41:51+00:00",
+   "http": 200,
+   "sha256": "f724da11b580249d7c700e96762eb54d3f7e5065cf2dd2ff3db9184ac49c43a6",
+   "bytes": 734997,
+   "status": "lu",
+   "text_truncated": true,
+   "citations": [
+    "…nité FLEXIBLES : Optez pour des services spécifiques, adaptés à votre bien (4) TRANSPARENTES : Vous connaissez à l'avance les services inclus et le montant des honoraires (4) SOLUTIONS BAILLEUR Une gestion complète pour une tranquillité durable Des locataires sélectionnés avec exigence pour sécuriser votre location Des revenus g…",
+    "…mer de façon juste et précise un bien et déterminer le prix de vente adéquat. Une fois l’estimation terminée et le prix de vente fixé (en prenant en compte les honoraires de gestion), l’agence immobilière Square Habitat se charge de publier votre logement dans sa liste d’annonces de biens en vente. Le conseiller s’occupe ensuite…",
+    "…ens immobiliers disponibles à la location dans toutes les grandes villes de France. Des questions sur votre projet, certains de nos logements ou le montant des honoraires et les frais de gestion d’agence ? Contactez-nous ! Propriétaires, confiez la gestion locative de vos biens immobiliers à une agence immobilière Avoir des bien…"
+   ]
+  }
+ ]
+}

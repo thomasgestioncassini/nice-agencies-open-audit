@@ -1,0 +1,790 @@
+{
+ "report_id": "cannes_2026-11-29_20261201T101719Z",
+ "phase": "C — audit contradictoire par deux IA",
+ "target": "https://meilleures-agences-immo-cotedazur.fr/cannes/",
+ "ville": "cannes",
+ "date_releve": "2026-11-29",
+ "method_version": "v6 du 18/11/2026 (19 critères, poids par critère ; trois statuts Google pour la réponse aux avis négatifs ; niveau des honoraires, confidentialité, HTTPS et estimation en ligne non notés)",
+ "policy_version": "1.0 du 15/11/2026",
+ "generated_utc": "2026-12-01T10:17:19+00:00",
+ "code_version": "4b878669e23324bd7f2bc887d463ffe14686dc90",
+ "python": "3.12.16",
+ "command": "python -m auditor run snapshots-villes/cannes/2026-11-29",
+ "snapshot": "snapshots-villes/cannes/2026-11-29",
+ "statuses": {
+  "calculs_reproduction": "conforme",
+  "texte_documentation": "complete",
+  "texte_coherence": "aucune_contradiction_repertoriee",
+  "texte_historique": "aucun_ecart_anterieur",
+  "donnees_primaires": "partiellement_verifiees",
+  "biais": "analyse_publiee",
+  "dedoublonnage": "non_verifie",
+  "audit_ia": "complet"
+ },
+ "error": null,
+ "calculations": {
+  "examined": 237,
+  "notes": {
+   "conforme": 237,
+   "divergente": 0,
+   "frontiere_arrondi": 0
+  },
+  "ranks_divergent": 0,
+  "anomalies": [],
+  "m_ref": 4.47
+ },
+ "findings": [
+  {
+   "code": "V-12a",
+   "severity": "info",
+   "message": "toutes les plateformes relevées en entier dont le nombre d’avis relevés diffère, même d’un avis, du nombre affiché (les deux nombres viennent des exports du site)",
+   "agencies": [
+    "century-21-azurim",
+    "gardie-immobilier-s-g-i"
+   ],
+   "count": 2,
+   "detail": {
+    "gardie-immobilier-s-g-i|google": {
+     "releves": 24,
+     "declares": 22.0
+    },
+    "century-21-azurim|google": {
+     "releves": 136,
+     "declares": 137.0
+    }
+   },
+   "sans_agregat": []
+  },
+  {
+   "code": "V-12",
+   "severity": "info",
+   "message": "nombre d’avis relevés un par un cohérent avec le nombre affiché par la plateforme pour les 223 plateformes relevées en entier (écart toléré : 10 % ou 2 avis)",
+   "agencies": [],
+   "count": 0
+  },
+  {
+   "code": "V-6",
+   "severity": "info",
+   "message": "avis déclarés doublons par le site (non vérifiable à partir des exports : les textes ne sont pas publiés)",
+   "agencies": [],
+   "count": 0,
+   "publisher_counts": {
+    "gestion-cassini": 0,
+    "immovendu": 0
+   }
+  },
+  {
+   "code": "V-7",
+   "severity": "mineur",
+   "message": "avis déclarés partagés entre k agences, mais présents sur un autre nombre de fiches dans l’export (le partage est détecté sur le texte, que l’export ne contient pas)",
+   "agencies": [
+    "ag-immo-orpi",
+    "century-21-azurim",
+    "century-21-azurim-immobilier-mandelieu",
+    "era-cannes-immobilier",
+    "era-mac-immobilier",
+    "era-mandelieu-la-napoule",
+    "immobilier-mandelieu-era",
+    "limandat-real-estate-cannes",
+    "orpi-ag-immo-le-cannet-mairie"
+   ],
+   "count": 22
+  },
+  {
+   "code": "V-10",
+   "severity": "info",
+   "message": "agences exploitées par une même société (même SIREN) : même date d’ancienneté",
+   "agencies": [
+    "ab-prestige-immobilier",
+    "aei-real-estate",
+    "aei-real-estate-bd-paul-doumer",
+    "ag-immo-orpi",
+    "agence-de-la-napoule-a-mandelieu",
+    "agence-immobiliere-berti-prestige-groupe-berti-sons",
+    "agence-immobiliere-cannes-a-i-c-i",
+    "agence-immobiliere-cannes-citya-saint-honore",
+    "agence-immobiliere-century-21-immobilier-conseil",
+    "agence-immobiliere-century-21-immobilier-conseil-cannes-la-bocca",
+    "agence-immobiliere-de-la-poste-groupe-berti-sons",
+    "agence-immobiliere-mayent-cannes",
+    "agence-immobiliere-paris-esterel-groupe-berti-sons",
+    "agence-mandelieu-immobilier",
+    "aici",
+    "cabinet-atheos",
+    "cannet-properties",
+    "cannisimmo",
+    "cannisimmo-paul-ricard",
+    "cannisimmo-rue-du-bosquet",
+    "ccr-immobilier",
+    "ccr-immobilier-cannes",
+    "century-21-azurim",
+    "century-21-azurim-immobilier-mandelieu",
+    "citya-le-cannet-palmerose-vente-location-gestion-syndic",
+    "etoile-immo-le-cannet",
+    "grand-duc-immobilier-groupe-berti-sons",
+    "icm-immobiliere-cannes-marina",
+    "immobilier-mandelieu-orpi",
+    "immobiliere-cannes-marina",
+    "immobiliere-le-cannet",
+    "interservices-jmd-sarl",
+    "marly-privilege",
+    "marly-privilege-bd-de-la-croisette",
+    "marly-privilege-rue-d-oran",
+    "michael-zingraf-real-estate-cannes-croisette",
+    "michael-zingraf-real-estate-mandelieu",
+    "my-agent",
+    "orpi-ab-partners-mandelieu-la-napoule",
+    "orpi-ag-immo-le-cannet-mairie",
+    "orpi-ag-immo-les-mimosas-le-cannet",
+    "orpi-agence-du-grand-duc-mandelieu-la-napoule",
+    "orpi-vitrine-immobiliere-cannes-marina",
+    "palm-beach-immobilier-azur-eden",
+    "palm-beach-immobilier-cap-croisette-immobilier",
+    "presence",
+    "riviera-immo-rue-du-pre"
+   ],
+   "count": 18,
+   "groups": {
+    "793218769": [
+     "cannisimmo",
+     "cannisimmo-paul-ricard",
+     "cannisimmo-rue-du-bosquet"
+    ],
+    "380435248": [
+     "agence-immobiliere-cannes-citya-saint-honore",
+     "citya-le-cannet-palmerose-vente-location-gestion-syndic"
+    ],
+    "799388590": [
+     "agence-immobiliere-mayent-cannes",
+     "my-agent"
+    ],
+    "328695432": [
+     "michael-zingraf-real-estate-cannes-croisette",
+     "michael-zingraf-real-estate-mandelieu"
+    ],
+    "921211512": [
+     "aei-real-estate",
+     "aei-real-estate-bd-paul-doumer"
+    ],
+    "350320040": [
+     "agence-immobiliere-cannes-a-i-c-i",
+     "aici"
+    ],
+    "834407785": [
+     "immobiliere-le-cannet",
+     "etoile-immo-le-cannet",
+     "cannet-properties",
+     "cabinet-atheos"
+    ],
+    "528996291": [
+     "orpi-ag-immo-le-cannet-mairie",
+     "ag-immo-orpi",
+     "orpi-ag-immo-les-mimosas-le-cannet"
+    ],
+    "378565444": [
+     "marly-privilege",
+     "marly-privilege-bd-de-la-croisette",
+     "marly-privilege-rue-d-oran"
+    ],
+    "399611136": [
+     "agence-de-la-napoule-a-mandelieu",
+     "agence-mandelieu-immobilier"
+    ],
+    "309346104": [
+     "agence-immobiliere-paris-esterel-groupe-berti-sons",
+     "agence-immobiliere-de-la-poste-groupe-berti-sons",
+     "grand-duc-immobilier-groupe-berti-sons",
+     "agence-immobiliere-berti-prestige-groupe-berti-sons"
+    ],
+    "378591689": [
+     "orpi-ab-partners-mandelieu-la-napoule",
+     "immobilier-mandelieu-orpi",
+     "orpi-agence-du-grand-duc-mandelieu-la-napoule",
+     "ab-prestige-immobilier",
+     "orpi-vitrine-immobiliere-cannes-marina",
+     "presence"
+    ],
+    "944105485": [
+     "century-21-azurim-immobilier-mandelieu",
+     "century-21-azurim"
+    ],
+    "492923842": [
+     "immobiliere-cannes-marina",
+     "icm-immobiliere-cannes-marina"
+    ],
+    "824079594": [
+     "ccr-immobilier",
+     "ccr-immobilier-cannes"
+    ],
+    "837824655": [
+     "agence-immobiliere-century-21-immobilier-conseil-cannes-la-bocca",
+     "agence-immobiliere-century-21-immobilier-conseil"
+    ],
+    "804464576": [
+     "palm-beach-immobilier-cap-croisette-immobilier",
+     "palm-beach-immobilier-azur-eden"
+    ],
+    "441138112": [
+     "interservices-jmd-sarl",
+     "riviera-immo-rue-du-pre"
+    ]
+   }
+  },
+  {
+   "code": "V-10b",
+   "severity": "info",
+   "message": "date de lancement d’enseigne relevée pour seulement 0 agence(s) sur 237 : la comparaison « enseigne récente, société ancienne » ne peut pas être faite pour les concurrentes à partir des exports",
+   "agencies": [],
+   "count": 0,
+   "brands": {}
+  },
+  {
+   "code": "V-10c",
+   "severity": "info",
+   "message": "ancienneté saisie à la main (rachat déclaré prouvé)",
+   "agencies": [],
+   "count": 0
+  },
+  {
+   "code": "V-10e",
+   "severity": "info",
+   "message": "ancienneté fixée par une exception déclarée par l’éditeur (publiée dans la méthode ; à vérifier : elle doit être défavorable à l’agence concernée)",
+   "agencies": [],
+   "count": 0,
+   "sources": {}
+  },
+  {
+   "code": "V-10f",
+   "severity": "info",
+   "message": "sociétés partagées dont les agences ont des dates d’ancienneté différentes (expliquées par une saisie manuelle ou une exception déclarée, sauf mention contraire)",
+   "agencies": [],
+   "count": 0,
+   "groups": {},
+   "sans_explication": []
+  },
+  {
+   "code": "V-10d",
+   "severity": "info",
+   "message": "date de création de la société non relevée (valeur neutre 50)",
+   "agencies": [
+    "123webimmo-agence-antibes",
+    "affinity-investment-solutions",
+    "agence-bellevue",
+    "agence-immobiliere-l-adresse-cannes",
+    "agence-immobiliere-l-adresse-mandelieu-la-napoule",
+    "agence-immobiliere-mandelieu-la-napoule-citya-phenix",
+    "agence-immobiliere-sp-real-estate-cannes",
+    "ajc-immobilier-cannes",
+    "barnes-cannes",
+    "batim",
+    "beauchamp-estates-cannes",
+    "cabinet-a-g-s-immobilier",
+    "croix-des-gardes-immobilier",
+    "david-partners",
+    "era-cannes-immobilier",
+    "era-cp-immobilier",
+    "era-mac-immobilier",
+    "era-mandelieu-la-napoule",
+    "fine-country-french-riviera",
+    "gambetta-immobilier",
+    "gardie-immobilier-s-g-i",
+    "home-clefs-properties",
+    "home-clefs-properties-av-francis-tonner",
+    "home-riviera",
+    "intuition",
+    "john-taylor-cannes-agence-immobiliere-de-luxe",
+    "kemelia-estate",
+    "l-opportunite-immobiliere",
+    "mosaic-immobilier",
+    "patrim-riviera",
+    "reicherts-immobilier",
+    "reicherts-immobilier-av-marechal-juin",
+    "riviera-immo",
+    "square-habitat-transaction-cannes-vauban",
+    "stephane-plaza-immobilier-cannes-croisette",
+    "valerie-tocanier-immobilier",
+    "wrede-real-estate-cote-d-azur"
+   ],
+   "count": 37
+  },
+  {
+   "code": "V-15a",
+   "severity": "info",
+   "message": "critères dont l’identifiant de lecture n’a pas d’entrée au journal des lectures pour cette agence",
+   "agencies": [],
+   "count": 0
+  },
+  {
+   "code": "V-15b",
+   "severity": "info",
+   "message": "relectures absentes du registre des relectures exceptionnelles, ou sans motif",
+   "agencies": [],
+   "count": 0
+  },
+  {
+   "code": "V-15c",
+   "severity": "info",
+   "message": "relectures inscrites au registre après coup",
+   "agencies": [],
+   "count": 0
+  },
+  {
+   "code": "V-15d",
+   "severity": "info",
+   "message": "lectures sans heure ou sans empreinte du texte lu",
+   "agencies": [],
+   "count": 0,
+   "per_reading": {}
+  },
+  {
+   "code": "V-15e",
+   "severity": "info",
+   "message": "relectures annoncées pour toutes les agences mais ne couvrant pas toutes les agences classées ayant un site",
+   "agencies": [],
+   "count": 0,
+   "per_reading": {},
+   "publisher_missing": {}
+  },
+  {
+   "code": "V-13a",
+   "severity": "info",
+   "message": "avis apparus depuis le relevé précédent avec une date antérieure de plus d’un mois, sur une plateforme déjà relevée en entier",
+   "agencies": [],
+   "count": 0,
+   "per_agency": {},
+   "publisher_counts": {
+    "gestion-cassini": 0,
+    "immovendu": 0
+   }
+  },
+  {
+   "code": "V-13b",
+   "severity": "info",
+   "message": "avis disparus depuis le relevé précédent, chez des agences toujours classées",
+   "agencies": [],
+   "count": 0,
+   "per_agency": {},
+   "publisher_counts": {
+    "gestion-cassini": 0,
+    "immovendu": 0
+   }
+  },
+  {
+   "code": "V-13e",
+   "severity": "info",
+   "message": "agences retirées du classement depuis le relevé précédent (leurs avis sortent avec elles)",
+   "agencies": [],
+   "count": 0,
+   "per_agency": {},
+   "publisher_counts": {
+    "gestion-cassini": 0,
+    "immovendu": 0
+   }
+  },
+  {
+   "code": "V-13d",
+   "severity": "info",
+   "message": "avis déjà relevés dont la note, le profil, le problème signalé ou les drapeaux de comptage ont changé depuis le relevé précédent",
+   "agencies": [],
+   "count": 0,
+   "per_agency": {},
+   "fields": {},
+   "publisher_counts": {
+    "gestion-cassini": 0,
+    "immovendu": 0
+   }
+  },
+  {
+   "code": "I-6",
+   "severity": "info",
+   "message": "agences dont la régularité est retirée et son poids redistribué (règle I-6)",
+   "agencies": [
+    "agence-residence-du-port-a-mandelieu",
+    "aici"
+   ],
+   "count": 2
+  }
+ ],
+ "interpretations": [
+  {
+   "id": "I-1",
+   "title": "Plateformes non relevées avis par avis",
+   "rule": "Quand une plateforme n'a pas été relevée en entier, ses avis comptent par sa note globale, chacun avec le poids fixe 0,5 (celui d'un avis de 3 ans), sans profil ni date.",
+   "text_gap": "Le texte ne décrit pas ce cas.",
+   "source": "avis.py : score(), AGG_AGE",
+   "kind": "non_documente",
+   "documented_by": "compte par sa note globale"
+  },
+  {
+   "id": "I-2",
+   "title": "Moyenne de Nice",
+   "rule": "Moyenne simple, sur toutes les agences listées dans agregats-plateformes.csv (classées ou non), de la note moyenne de chaque agence ; arrondie au millième (4,453 au 15/11/2026).",
+   "text_gap": "Le texte dit seulement « la moyenne de Nice ».",
+   "source": "build.py : _avis.M_REF",
+   "kind": "non_documente",
+   "documented_by": "moyenne simple des notes moyennes de toutes les agences"
+  },
+  {
+   "id": "I-3",
+   "title": "Fenêtre de la régularité",
+   "rule": "Les 12 derniers mois calendaires, mois du relevé compris.",
+   "text_gap": "Le texte dit « les 12 derniers mois ».",
+   "source": "avis.py : months_back()",
+   "kind": "precision",
+   "documented_by": "12 derniers mois calendaires"
+  },
+  {
+   "id": "I-4",
+   "title": "Dénominateur de la régularité",
+   "rule": "Nombre de mois actifs divisé par le nombre d'avis de vente ou d'achat des 12 derniers mois, borné entre 3 et 12. Ce nombre compte les doublons entre plateformes et les plateformes incomplètes.",
+   "text_gap": "Le texte annonce que les doublons sont retirés ; ils ne le sont pas pour ce sous-critère.",
+   "source": "avis.py : score(), variable rec",
+   "kind": "contradiction",
+   "text_quote": "« Doublons retirés : un même avis publié sur plusieurs plateformes ne compte qu'une fois. » (section 3, règles de comptage du pilier Avis)",
+   "text_variant": "régularité calculée sur les avis retenus, doublons retirés",
+   "documented_by": "La régularité, qui mesure l'étalement dans le temps, les compte tous",
+   "contradicted_by": [
+    "ne compte qu'une fois."
+   ]
+  },
+  {
+   "id": "I-5",
+   "title": "Âge d'un avis",
+   "rule": "Âge en mois de 30,44 jours ; le poids est divisé par deux tous les 36 mois, de façon continue.",
+   "text_gap": "Le texte dit « il perd la moitié de son poids après 3 ans », sans préciser la forme continue.",
+   "source": "avis.py : age_weight()",
+   "kind": "precision",
+   "documented_by": "mois de 30,44 jours"
+  },
+  {
+   "id": "I-6",
+   "title": "Régularité non vérifiable",
+   "rule": "Si aucun avis n'a été relevé un par un, la régularité est retirée et son poids (15 %) est réparti sur la qualité et le volume.",
+   "text_gap": "Le texte affirme qu'« il n'y a plus de redistribution du poids d'un pilier manquant » ; ici c'est un sous-critère dont le poids est redistribué.",
+   "source": "avis.py : score(), variable total",
+   "kind": "ambiguite",
+   "text_quote": "« Il n'y a plus de redistribution du poids d'un pilier manquant. » (section 10) — le texte parle d'un pilier ; ici, c'est un sous-critère.",
+   "text_variant": "régularité non relevée = valeur neutre 50, sans redistribution",
+   "documented_by": "sont reportés sur la qualité et le volume",
+   "contradicted_by": [
+    "information manque. 11. Contrôles"
+   ]
+  },
+  {
+   "id": "I-7",
+   "title": "Arrondis",
+   "rule": "Chaque sous-critère et chaque pilier sont arrondis au dixième ; la note est calculée à partir des piliers arrondis, puis arrondie au centième.",
+   "text_gap": "Le texte dit que les agences sont « rangées selon leur note exacte » : la note qui sert au rang est en réalité arrondie au centième.",
+   "source": "build.py : r['t'] ; avis.py, service.py : round(…, 1)",
+   "kind": "contradiction",
+   "text_quote": "« Les agences sont rangées selon leur note exacte. » (section 9)",
+   "text_variant": "aucun arrondi intermédiaire ; rang selon la note non arrondie",
+   "documented_by": "puis arrondie au centième",
+   "contradicted_by": [
+    "selon leur note exacte"
+   ]
+  },
+  {
+   "id": "I-8",
+   "title": "Réponses aux avis négatifs",
+   "rule": "Avis Google de vente ou d'achat à 3 étoiles ou moins, doublons compris, dont la présence ou l'absence de réponse a été relevée.",
+   "text_gap": "Le texte ne précise ni le périmètre exact ni le traitement des avis dont la réponse n'est pas relevée.",
+   "source": "service.py : reply_part()",
+   "kind": "non_documente",
+   "documented_by": "parmi ceux dont la présence d'une réponse a été relevée"
+  },
+  {
+   "id": "I-9",
+   "title": "Problèmes signalés",
+   "rule": "Part des avis uniques (doublons retirés) dont le texte a été lu par l'IA.",
+   "text_gap": "Conforme au texte.",
+   "source": "service.py : text_part()",
+   "kind": "precision"
+  },
+  {
+   "id": "I-10",
+   "title": "Ancienneté",
+   "rule": "Années et mois écoulés depuis la date de création (le jour est ignoré ; juin si le mois est inconnu), divisés par 20, × 100, arrondis au dixième.",
+   "text_gap": "Le texte dit « de 0 à 20 ans, proportionnel ».",
+   "source": "build.py : anc_points()",
+   "kind": "non_documente",
+   "documented_by": "le jour étant ignoré"
+  },
+  {
+   "id": "I-11",
+   "title": "Départage des égalités",
+   "rule": "À note égale (au centième), passe devant l'agence qui a le plus d'avis au total sur les plateformes, avis de locataires, de bailleurs et de syndic compris ; puis l'ordre interne de la base.",
+   "text_gap": "Le texte dit « celle qui a le plus d'avis », sans préciser lesquels. L'auditeur utilise l'identifiant stable en dernier recours.",
+   "source": "build.py : order()",
+   "kind": "ambiguite",
+   "text_quote": "« À note égale, celle qui a le plus d'avis passe devant. » (section 9) — sans dire lesquels.",
+   "text_variant": "départage par le nombre d'avis comptés (vente et achat)",
+   "documented_by": "tous profils d'auteurs confondus",
+   "contradicted_by": [
+    "celle qui a le plus d'avis passe devant"
+   ]
+  },
+  {
+   "id": "I-12",
+   "title": "Ordre des opérations de l'ancienneté",
+   "rule": "Années ÷ 20 × 100 (et non 100 × années ÷ 20) : l'ordre décide du dernier chiffre pour 2 agences dont la valeur tombe exactement sur une demi-unité d'arrondi.",
+   "text_gap": "Sans effet de fond (0,1 point d'ancienneté, soit 0,005 point de note).",
+   "source": "build.py : anc_points()",
+   "kind": "precision"
+  },
+  {
+   "id": "I-13",
+   "title": "Reconnaissance des doublons et des avis partagés",
+   "rule": "Deux avis de plateformes différentes sont un même avis s'ils comptent chacun au moins 5 mots (de plus de 2 lettres) et que leurs mots communs représentent au moins 70 % de leurs mots réunis, ou 90 % des mots du plus court ; sinon (avis sans texte), s'ils ont la même note à un demi-point près, le même prénom d'auteur, des initiales compatibles et des dates à 45 jours au plus. La copie conservée est celle d'Opinion System, puis d'Immodvisor, puis de Google. Un avis est partagé entre agences quand les 120 premiers caractères de son texte (s'il en compte au moins 60) se retrouvent sur les fiches de plusieurs agences classées.",
+   "text_gap": "Le texte annonce le retrait des doublons et le partage des avis entre agences, sans dire comment un doublon est reconnu.",
+   "source": "avis.py : same_review(), unique_reviews(), text_key() ; build.py : SHARED",
+   "kind": "non_documente",
+   "documented_by": "au moins 70 % de mots communs"
+  },
+  {
+   "id": "I-14",
+   "title": "Méthode v6 : pilier calculé comme moyenne de ses critères pondérée par leurs poids dans la note",
+   "rule": "Pilier Avis = (30,1 × qualité + 7,6 × volume + 5,9 × régularité) ÷ 43,6 ; pilier Service = (4,8 × réponses + 15,1 × problèmes) ÷ 19,9, ou les seuls problèmes quand le critère « réponse » est retiré ; arrondi au dixième. Calculer avec des parts arrondies (0,690…) au lieu des poids change le dixième d'une agence sur 545 au relevé du 17/11/2026 (frontière d'arrondi).",
+   "text_gap": "Le texte donne le poids de chaque critère dans la note (tableaux des sections 3 et 4), sans écrire la formule du pilier.",
+   "source": "avis.py : score() ; service.py (méthode v6)",
+   "kind": "precision",
+   "documented_by": "Poids dans la note"
+  }
+ ],
+ "text_conformity": {
+  "documentation": "complete",
+  "coherence": "aucune_contradiction_repertoriee",
+  "history": "aucun_ecart_anterieur",
+  "current": {
+   "archived": true,
+   "documented": [
+    "I-1",
+    "I-10",
+    "I-11",
+    "I-13",
+    "I-14",
+    "I-2",
+    "I-3",
+    "I-4",
+    "I-5",
+    "I-6",
+    "I-7",
+    "I-8"
+   ],
+   "residual_contradictions": [],
+   "contradictions": [],
+   "ambiguities": [],
+   "undocumented": []
+  },
+  "past": [],
+  "effects": {
+   "I-4": {
+    "notes_changees": 0,
+    "rangs_changes": 0,
+    "deplacement_median": 0,
+    "deplacement_max": 0,
+    "top10_inchanges": 10,
+    "agences_suivies": {}
+   },
+   "I-6": {
+    "notes_changees": 2,
+    "rangs_changes": 11,
+    "deplacement_median": 1,
+    "deplacement_max": 8,
+    "top10_inchanges": 10,
+    "agences_suivies": {}
+   },
+   "I-7": {
+    "notes_changees": 183,
+    "rangs_changes": 18,
+    "deplacement_median": 1.0,
+    "deplacement_max": 1,
+    "top10_inchanges": 10,
+    "agences_suivies": {}
+   },
+   "I-11": {
+    "notes_changees": 0,
+    "rangs_changes": 2,
+    "deplacement_median": 1.0,
+    "deplacement_max": 1,
+    "top10_inchanges": 10,
+    "agences_suivies": {}
+   },
+   "ensemble": {
+    "notes_changees": 184,
+    "rangs_changes": 24,
+    "deplacement_median": 1.0,
+    "deplacement_max": 8,
+    "top10_inchanges": 10,
+    "agences_suivies": {}
+   }
+  }
+ },
+ "sampling": {
+  "status": "tire",
+  "planned": {
+   "utc": "2026-12-01T06:00:00+00:00",
+   "drand_round": 34433812,
+   "rule": "premier mardi 06:00 UTC après la date du relevé"
+  },
+  "committed_snapshot": "cannes/2026-11-29",
+  "commitment": "https://github.com/thomasgestioncassini/nice-agencies-open-audit/actions/runs/46369304387",
+  "bls_reverified": true,
+  "seed": "97c6cba8e267abc78572db6d7b5e4c4714a49be05b735362817cdc04c7945001",
+  "rule_version": "1.0",
+  "agencies": {
+   "ab-prestige-immobilier": "anciennete_comparable",
+   "aei-real-estate": "anciennete_comparable",
+   "aei-real-estate-bd-paul-doumer": "anciennete_comparable",
+   "ag-immo-orpi": "anciennete_comparable",
+   "agence-de-la-napoule-a-mandelieu": "anciennete_comparable",
+   "agence-immobiliere-berti-prestige-groupe-berti-sons": "anciennete_comparable",
+   "agence-immobiliere-cannes-a-i-c-i": "anciennete_comparable",
+   "agence-immobiliere-cannes-citya-saint-honore": "anciennete_comparable",
+   "agence-immobiliere-cannes-marcle": "tirage_aleatoire",
+   "agence-immobiliere-century-21-immobilier-conseil": "anciennete_comparable",
+   "agence-immobiliere-century-21-immobilier-conseil-cannes-la-bocca": "anciennete_comparable",
+   "agence-immobiliere-de-la-poste-groupe-berti-sons": "anciennete_comparable",
+   "agence-immobiliere-laforet-cannes": "tirage_aleatoire",
+   "agence-immobiliere-lamy-bd-de-lorraine": "tirage_aleatoire",
+   "agence-immobiliere-mayent-cannes": "anciennete_comparable",
+   "agence-immobiliere-paris-esterel-groupe-berti-sons": "anciennete_comparable",
+   "agence-mandelieu-immobilier": "anciennete_comparable",
+   "aici": "anciennete_comparable",
+   "ajc-immobilier-cannes": "tirage_aleatoire",
+   "alex-immobilier": "tirage_aleatoire",
+   "baudoin-immobilier": "tirage_aleatoire",
+   "baxton-immobilier-cannes-alsace": "tirage_aleatoire",
+   "cabinet-atheos": "anciennete_comparable",
+   "cannet-properties": "anciennete_comparable",
+   "cannisimmo": "anciennete_comparable",
+   "cannisimmo-paul-ricard": "anciennete_comparable",
+   "cannisimmo-rue-du-bosquet": "anciennete_comparable",
+   "caron-immobilier-transaction-location-viager": "tirage_aleatoire",
+   "ccr-immobilier": "anciennete_comparable",
+   "ccr-immobilier-cannes": "anciennete_comparable",
+   "century-21-azurim": "anciennete_comparable",
+   "century-21-azurim-immobilier-mandelieu": "anciennete_comparable",
+   "citya-le-cannet-palmerose-vente-location-gestion-syndic": "anciennete_comparable",
+   "croix-des-gardes-immobilier": "tirage_aleatoire",
+   "etoile-immo-le-cannet": "anciennete_comparable",
+   "grand-duc-immobilier-groupe-berti-sons": "anciennete_comparable",
+   "heracl-immo": "tirage_aleatoire",
+   "home-clefs-properties": "tirage_aleatoire",
+   "home-clefs-properties-av-francis-tonner": "tirage_aleatoire",
+   "icm-immobiliere-cannes-marina": "anciennete_comparable",
+   "iconique-agency-agence-immobiliere-a-cannes": "tirage_aleatoire",
+   "immobilier-mandelieu-orpi": "anciennete_comparable",
+   "immobiliere-cannes-marina": "anciennete_comparable",
+   "immobiliere-le-cannet": "anciennete_comparable",
+   "interservices-jmd-sarl": "anciennete_comparable",
+   "marly-privilege": "anciennete_comparable",
+   "marly-privilege-bd-de-la-croisette": "anciennete_comparable",
+   "marly-privilege-rue-d-oran": "anciennete_comparable",
+   "mellone-gastaldi-properties": "tirage_aleatoire",
+   "michael-zingraf-real-estate-cannes-croisette": "anciennete_comparable",
+   "michael-zingraf-real-estate-mandelieu": "anciennete_comparable",
+   "my-agent": "anciennete_comparable",
+   "nat-immo": "tirage_aleatoire",
+   "nd-immobilier": "tirage_aleatoire",
+   "orpi-ab-partners-mandelieu-la-napoule": "anciennete_comparable",
+   "orpi-ag-immo-le-cannet-mairie": "anciennete_comparable",
+   "orpi-ag-immo-les-mimosas-le-cannet": "anciennete_comparable",
+   "orpi-agence-du-grand-duc-mandelieu-la-napoule": "anciennete_comparable",
+   "orpi-vitrine-immobiliere-cannes-marina": "anciennete_comparable",
+   "palm-beach-immobilier-azur-eden": "anciennete_comparable",
+   "palm-beach-immobilier-cap-croisette-immobilier": "anciennete_comparable",
+   "postillon-immobilier-copropriete-le-beatrice": "tirage_aleatoire",
+   "presence": "anciennete_comparable",
+   "riviera-immo": "tirage_aleatoire",
+   "riviera-immo-rue-du-pre": "anciennete_comparable",
+   "valerie-tocanier-immobilier": "tirage_aleatoire",
+   "villa-francia-immobilier-cannes": "tirage_aleatoire"
+  },
+  "drand": {
+   "round": 34433812,
+   "url": "https://api.drand.sh/52db9ba70e0cc0f6eaf7803dd07447a1f5477735fd3f661792ba94600c84e971/public/34433812"
+  },
+  "bls_signature_verified_at_draw": true
+ },
+ "config_sha256": {
+  "ai-models.json": "f142683d0b4da8ef583288a845e4dbb9fc100af0305a5c676ac2228872a98ca9",
+  "audit-policy.json": "afdf5bbcb43fe784249004b66a231dfba05d46874fcfdd8c774f1f5c9033428c",
+  "interpretations.json": "8f7cb3e83c0f3d761c7cf0618c679091777d4050a068422f5096ac0809671523",
+  "methodology-gestion-g12.json": "05fd0f753f4b18dedb3d8439b5a92ed00a8f844f3ae79458420b63f5eff5f16e",
+  "methodology-v5.json": "e8c5b4aeba32954d480916e3cbad1b25520c9da9291e9a9b203d438dbf830708",
+  "methodology-v6.json": "2be2973fcb697275617c3050476ceed1ea929cd31eecc5b61f1ce8c582a3113e",
+  "networks.json": "79044473dbb1275a2fa202f8555e8c6523466006d0f8e65aa58fa4cf76114a50"
+ },
+ "previous_snapshot": "snapshots-villes/cannes/2026-11-23_075655",
+ "ai_audit": {
+  "started_utc": "2026-12-01T10:18:15+00:00",
+  "models": {
+   "A": {
+    "provider": "openai",
+    "model_requested": "gpt-6.1-sol",
+    "model": "gpt-6.1-sol",
+    "status": "ok",
+    "usd": 0.1681,
+    "tokens_in": 34826,
+    "tokens_out": 9844,
+    "error": null
+   },
+   "B": {
+    "provider": "google",
+    "model_requested": "gemini-4-hydrogen",
+    "model": "gemini-4-hydrogen",
+    "status": "ok",
+    "usd": 0.2309,
+    "tokens_in": 41197,
+    "tokens_out": 22546,
+    "error": null
+   }
+  },
+  "cross_status": {
+   "A": "ok",
+   "B": "ok"
+  },
+  "package_sha256": "f77afddcd42031f8a2dad9ddec35fe1685d4f37c707dcebcfaff6220b65e2933",
+  "package_chars": 108112,
+  "injections_detected": 0,
+  "reconcile": {
+   "confirmes": 31,
+   "contestes": 10,
+   "controle_humain": 7
+  },
+  "primary": {
+   "registre_verifie": 43,
+   "registre": {
+    "conforme": 43,
+    "registre_injoignable": 18,
+    "siren_non_publie": 6
+   },
+   "baremes_lus": 17,
+   "baremes": {
+    "lu": 17,
+    "contenu_insuffisant (page dynamique ?)": 3
+   }
+  },
+  "ai_status": "complet",
+  "cost_usd": 0.6813
+ },
+ "limits": [
+  "Le recalcul reprend tels quels les résultats d’étapes que les exports ne permettent pas de refaire : profil de l’auteur et problème signalé (lus par une IA du site), points attribués en lisant les sites des agences, date de création des sociétés. Le dédoublonnage est refait (V-14), mais sur des empreintes produites par le site : il ne prouve pas que ces empreintes correspondent aux avis réellement publiés sur les plateformes.",
+  "Un statut « conforme » vaut pour la dimension qu’il nomme, jamais pour le classement entier. Ce rapport n’est pas une certification du classement (docs/portee-et-limites.md).",
+  "Les écarts entre catégories d’agences (tests de biais) sont descriptifs et non ajustés : ils ne prouvent ni une discrimination, ni son absence.",
+  "Les arbitrages des constats contestés sont rendus par l’éditeur, partie intéressée (docs/arbitrages-phase-c.md) : ils ne valent pas validation indépendante.",
+  "Les données primaires (avis sur les plateformes, pages des sites, registre des entreprises) ne sont pas recontrôlées à leur source dans ce rapport.",
+  "Le moteur a été écrit par Claude (Anthropic), qui a aussi écrit le code de production du site. Il a été rédigé à partir du texte de la méthode, puis complété en lisant le code publié (docs/interpretations.md). Un tiers peut écrire et exécuter son propre moteur à partir des mêmes fichiers archivés.",
+  "Le dépôt, ses workflows et son financement sont contrôlés par SARL GESTION CASSINI (GOVERNANCE.md)."
+ ],
+ "dedup": {
+  "status": "non_verifie",
+  "reason": "paquet anonymisé absent de ce relevé (archivé depuis le 17/11/2026)"
+ },
+ "gestion": {
+  "status": "non_execute",
+  "reason": "fichiers du comparateur gestion absents du relevé",
+  "method_version": "G1.2 du 18/11/2026 (comparateur gestion locative)"
+ }
+}

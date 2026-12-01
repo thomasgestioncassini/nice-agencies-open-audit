@@ -1,0 +1,127 @@
+{
+ "slot": "A",
+ "provider": "openai",
+ "model_requested": "gpt-6.1-sol",
+ "purpose": "confrontation",
+ "mandate_sha256": "a5d4b7aa13fc5b6f60752f1d938ba2b756a150d6e3b3f3dc72e1baf2622b4d12",
+ "input_sha256": "904c601b26e780d02842b02067ff4f234714fe2da84924247a336e26457222c2",
+ "input_chars": 136200,
+ "estimate_usd": 0.333,
+ "model": "gpt-6.1-sol",
+ "tokens_in": 41685,
+ "tokens_out": 5439,
+ "finish_reason": "completed · identifiant de réponse resp_040a13a171282de9016b0ea259c96087d1a0280513eaf737e8",
+ "usd": 0.1378,
+ "status": "ok",
+ "errors": [],
+ "output": {
+  "positions": [
+   {
+    "id": "B-1",
+    "position": "confirme",
+    "justification": "Nature : fait_verifie pour les indicateurs fournis, calcul_reproduit pour leur rapport. Les 3 715 avis sans profil représentent 72,23 % des 5 143 avis comptés. Leur exclusion modifie 100/111 rangs, soit 90,09 %, avec un déplacement maximal de 58 places et seulement 6 membres du top 10 conservés. Cela établit une forte sensibilité au traitement des profils inconnus, mais ne prouve pas que ces avis concernent effectivement des activités à exclure. La qualification « critique » reste une appréciation."
+   },
+   {
+    "id": "B-2",
+    "position": "conteste",
+    "justification": "Nature : fait_verifie pour la lisibilité actuelle ; hypothese pour l'erreur historique et son préjudice. Le PDF Europazur est exploitable au 01/12 et comporte des tarifs TTC, sans payeur de transaction indiqué. En revanche, la notation date du 21/11 : aucun texte ni empreinte de cette lecture n'est fourni pour établir une identité de contenu. La complétude n'est pas intégralement confirmée : le texte passe de « 399 999 € » à « supérieur à 400 000 € », laissant notamment 400 000 € sans règle explicite. Le calcul hypothétique 131/179 = 73,18 %, soit environ +9,52 points de note globale par rapport à 20/100, est arithmétiquement correct, mais ce n'est pas un préjudice démontré."
+   },
+   {
+    "id": "B-3",
+    "position": "confirme",
+    "justification": "Nature : fait_verifie pour la simulation fournie. Sans ancienneté, 91/111 rangs changent, soit 81,98 %, avec médiane 3, maximum 8 et 9 membres du top 10 conservés. Les moyennes d'ancienneté sont bien 30,8 contre 86,7. Toutefois, l'explication par une forte concentration des notes et le caractère « disproportionné » sont des hypothèses : les notes individuelles ne sont pas fournies. Les notes globales moyennes des sociétés récentes et anciennes restent presque identiques : 67,26 contre 67,30."
+   },
+   {
+    "id": "B-4",
+    "position": "confirme",
+    "justification": "Nature : calcul_reproduit pour les écarts, hypothese pour leurs causes. Réseaux contre indépendantes : 74,92 − 63,03 = 11,89 points ; grand contre petit volume : 72,83 − 53,37 = 19,46 points. Les différences de piliers citées concordent également. Ces associations ne démontrent toutefois pas un avantage causal propre au statut de réseau. Le critère de volume favorise directement le volume ; le lissage vers 4,47, lui, peut relever ou abaisser une note selon sa valeur initiale. Sa contribution aux écarts observés n'est pas isolée."
+   },
+   {
+    "id": "B-5",
+    "position": "confirme",
+    "justification": "Nature : calcul_reproduit pour les écarts descriptifs. Les différences sont bien de 9,63 points pour vente seule contre activités multiples et de 12,15 points selon la présence d'une estimation en ligne. L'écart Honoraires de 35,2 points entre groupes d'activités contribue arithmétiquement à environ 6,30 points de différence globale, avec le poids de 17,9 %. Mais « pénalisation » ne doit pas signifier causalité démontrée : l'estimation en ligne n'est pas notée et aucun test ne neutralise les différences de composition des groupes."
+   },
+   {
+    "id": "B-6",
+    "position": "conteste",
+    "justification": "Nature : fait_verifie pour les résultats du scénario ; non_verifiable pour une contradiction actuelle établie. I-7 modifie bien 86 notes et aucun rang, I-4 aucun des deux. Toutefois, le paquet est contradictoire sur la documentation : statuts.texte_coherence annonce aucune contradiction, I-7.documented_by mentionne « puis arrondie au centième », et I-4.documented_by précise que la régularité « les compte tous ». Les champs text_gap et text_quote soutiennent au contraire l'accusation. Sans texte public intégral daté, on ne peut présenter ces contradictions comme définitivement vérifiées dans la version actuelle."
+   },
+   {
+    "id": "B-7",
+    "position": "confirme",
+    "justification": "Nature : fait_verifie pour l'hétérogénéité, hypothese pour son effet. Les textes donnent notamment une adresse à Vence pour Angélique Agency, à Tourrettes-sur-Loup pour TSL, décrivent K&M comme société de promotion et commercialisation, et Mon Chasseur Immo comme service destiné aux acquéreurs. Cela justifie un contrôle du périmètre et de l'applicabilité des critères. En revanche, faute de règle d'inclusion géographique et sectorielle, ni inclusion erronée ni comparabilité effectivement faussée ne sont démontrées."
+   },
+   {
+    "id": "B-8",
+    "position": "confirme",
+    "justification": "Nature : fait_verifie pour les 10 groupes regroupant 24 agences, l'égalité des dates par SIREN et l'absence de dates d'enseigne dans V-10b. Le registre mesure la société, pas l'établissement ni l'enseigne. L'avantage possible d'une enseigne récente portée par une société ancienne est donc une limite structurelle réelle, mais son occurrence dans les exemples n'est pas établie. De même, V-10c.count=0 ne prouve pas qu'une reprise effective a perdu son historique : aucun cas de reprise n'est documenté."
+   },
+   {
+    "id": "B-9",
+    "position": "conteste",
+    "justification": "Nature : fait_verifie pour les textes disponibles ; non_verifiable pour la confirmation intégrale annoncée. Plusieurs critères positifs et absences de payeur sont corroborés, mais les 13 validations intégrales sont excessives. Aequalis laisse exactement 150 000 € entre « < » et « > ». Immo-Sud présente « 149 000 € », puis « 150 000 € - 999 999 € », puis « > 1 000 000 € », sans couverture exhaustive explicite. Mavimo écrit « < à 25 00 Euros » avant une tranche commençant à 25 000 €. Ces ambiguïtés empêchent au minimum de confirmer sans réserve toutes les tranches. Les relectures de décembre ne certifient pas non plus le contenu lu en novembre."
+   },
+   {
+    "id": "B-10",
+    "position": "confirme",
+    "justification": "Nature : fait_verifie pour la mention, non_verifiable pour son adéquation exacte à la règle de notation. La Pinède évoque uniquement les mandats dont les honoraires sont à la charge de l'acquéreur et leur publicité ; elle n'attribue pas explicitement un payeur à l'ensemble du tableau. Le 48/48 mérite donc examen. Il ne faut cependant pas affirmer une simple détection du mot « acquéreur » par l'outil : aucun élément technique ne l'établit. Selon la définition opérationnelle du critère, cette mention conditionnelle pourrait être jugée suffisante ou insuffisante."
+   },
+   {
+    "id": "B-11",
+    "position": "confirme",
+    "justification": "Nature : non_verifiable. Pour La Résidence, status vaut « contenu_insuffisant (page dynamique ?) » et aucun texte tarifaire n'est fourni. Les quatre critères, totalisant 179 points publiés, sont impossibles à confirmer ou contredire. Le volume de 3 000 001 octets ne démontre ni lisibilité ni conformité."
+   },
+   {
+    "id": "B-12",
+    "position": "conteste",
+    "justification": "Nature : fait_verifie pour la page capturée ; hypothese pour la cause technique. La page Agence de Cagnes contient « Download our transaction fees » et « Download our rental fees », sans tarifs en clair. Le paquet ne contient cependant ni destinations de ces liens ni fichiers associés, et ne prouve pas leur format PDF ou leur absence de suivi par l'outil du site. La validité du forfait 20/100 demeure impossible à juger, plutôt qu'une défaillance de navigation démontrée."
+   },
+   {
+    "id": "B-13",
+    "position": "confirme",
+    "justification": "Nature : fait_verifie pour l'absence de grille tarifaire dans les extraits, non_verifiable pour une absence à l'échelle des sites. Les pages Lamy, K&M et LMNP fournies ne montrent pas de barème exploitable ; celle de LMNP est en outre tronquée. Les quatre zéros de chaque agence ne peuvent donc être validés globalement sur cette seule base."
+   },
+   {
+    "id": "B-14",
+    "position": "conteste",
+    "justification": "Nature : fait_verifie pour les 16 valeurs manquantes et le RCS visible ; hypothese pour la défaillance historique alléguée. V-10d indique bien 16/111 agences, soit 14,41 %, à 50 en ancienneté. Le barème Villette relu le 01/12 donne le RCS 348 422 833, piste utile pour compléter les données, mais rien ne prouve que le site avait lu ce même contenu avant sa notation. On ne peut déduire une date de création de la forme du SIREN. La moyenne des 16 agences est estimable à environ 48,12 à partir des moyennes arrondies, donc proche des 48,14 annoncés, sans précision au centième. Le score neutre favorise conditionnellement une société de moins de dix ans et défavorise une plus ancienne ; les âges des 16 restent inconnus."
+   },
+   {
+    "id": "B-15",
+    "position": "confirme",
+    "justification": "Nature : fait_verifie dans les contrôles fournis, non_verifiable sur les avis primaires. V-7 relève 11 écarts sur 8 agences et dedoublonnage est « non_verifie ». Les textes absents empêchent d'arbitrer les partages et la détection des doublons. Attention : V-6.count=0 désigne ici zéro agence signalée par ce contrôle ; cela ne permet pas nécessairement d'affirmer zéro doublon déclaré dans l'ensemble de la ville. Les seuls publisher_counts explicites concernent Gestion Cassini et ImmoVendu."
+   },
+   {
+    "id": "B-16",
+    "position": "conteste",
+    "justification": "Nature : fait_verifie pour les incohérences internes du paquet ; non_verifiable pour le déficit documentaire actuel. Plusieurs champs documented_by contredisent directement l'affirmation d'absence : I-2 cite « moyenne simple des notes moyennes de toutes les agences », I-6 « sont reportés sur la qualité et le volume », I-8 le périmètre des réponses relevées, I-10 le jour ignoré, I-11 tous profils confondus, I-13 le seuil de 70 %, et I-14 les poids dans la note. Ces fragments ne prouvent pas une documentation exhaustive, notamment du poids 0,5 d'I-1, mais interdisent de tenir toute la liste pour non documentée. Le 4,453 cité est daté du 15/11 ; il ne contredit pas à lui seul m_ref=4,47 au relevé actuel."
+   },
+   {
+    "id": "B-17",
+    "position": "conteste",
+    "justification": "Nature : fait_verifie pour les simulations, hypothese pour leur interprétation géographique dans le classement. Les 12 scénarios conservent bien les 10 membres du top 10 et changent entre 36 et 77 rangs. Mais top10_inchanges=10 ne démontre pas la stabilité de leur ordre interne. Sans résultats individuels, on ne peut localiser la volatilité au milieu du classement ou exclusivement après la dixième place. Le maximum des déplacements va de 2 à 9 selon le scénario, ce qui reste un résultat de sensibilité utile."
+   },
+   {
+    "id": "B-18",
+    "position": "confirme",
+    "justification": "Nature : fait_verifie dans les réponses de registre fournies. Les 44 lignes se répartissent bien en 30 conformes, 10 HTTPError et 4 SIREN non publiés. Les 30 dates comparables sont identiques. Un HTTPError est un échec de consultation, pas une preuve d'erreur de date ni nécessairement une indisponibilité générale de l'API. Deux SIREN en échec sur une ligne sont effectivement renseignés ailleurs : 917864795 et 831230156. Aucune date d'enseigne n'est vérifiée."
+   },
+   {
+    "id": "B-19",
+    "position": "confirme",
+    "justification": "Nature : fait_verifie quant au rapport de recalcul fourni. Il annonce 111 notes conformes sur 111, zéro divergence de rang et zéro frontière d'arrondi, avec m_ref=4,47. C'est un élément favorable à la cohérence arithmétique. Je ne peux toutefois pas prétendre avoir exécuté indépendamment ce recalcul : les exports individuels et le code complet ne figurent pas dans le paquet. La validité des données primaires reste distincte."
+   },
+   {
+    "id": "B-20",
+    "position": "confirme",
+    "justification": "Nature : fait_verifie dans les contrôles. V-12a relève trois écarts unitaires : Chez Soi Google 10/11, Square Habitat Immodvisor 5/4 et ERA B&A Immodvisor 4/3. Ils restent dans la tolérance absolue de deux avis de V-12, même si deux écarts dépassent 10 % en relatif. Les contrôles V-13 et V-15 sont tous à zéro. Cela constitue un résultat favorable, limité aux contrôles et journaux fournis, sans validation externe de leur exhaustivité."
+   },
+   {
+    "id": "B-21",
+    "position": "conteste",
+    "justification": "Nature : fait_verifie pour l'absence des agences de l'éditeur ; declaration_site pour les attestations cryptographiques. Leur absence écarte un bénéfice de rang direct dans cette liste, mais pas le conflit d'intérêts : SARL GESTION CASSINI reste un concurrent des agences évaluées. Le paquet fournit un engagement, une référence drand et des indicateurs BLS positifs, sans permettre ici leur vérification cryptographique indépendante. Enfin, l'échantillon de 44 agences n'est pas entièrement aléatoire : 20 sont marquées tirage_aleatoire et 24 anciennete_comparable."
+   }
+  ],
+  "commentaire": "CONSTATS PROPRES — maintenus indépendamment de la confrontation.\n\n1. Cohérence et limites — Nature : fait_verifie. Le rapport déterministe est favorable sur 111/111 notes et tous les rangs ; les contrôles d'historique et de lecture ne signalent rien. Les données primaires et le dédoublonnage restent non vérifiés. La documentation présente des informations contradictoires entre statuts, text_gap et documented_by : sa conformité actuelle ne peut être tranchée sans texte intégral daté. Aucune manipulation n'est démontrée.\n\n2. Sensibilité — Nature : fait_verifie pour les tests fournis. L'exclusion des profils inconnus change 100 rangs et quatre membres du top 10 ; supprimer l'ancienneté change 91 rangs et un membre du top 10. Les douze variations de poids de ±20 % conservent tous ses membres, sans garantie sur leur ordre. Les écarts réseaux/indépendantes et grands/petits volumes sont descriptifs, non des estimations causales. Aucun groupe spécifique aux agences sans site n'est fourni : leur désavantage éventuel n'est pas quantifiable ici.\n\n3. Ancienneté et valeurs manquantes — Nature : calcul_reproduit. À 3,8 % de la note, une ancienneté neutre de 50 contribue pour 1,90 point ; elle peut donc procurer jusqu'à 1,90 point de plus qu'un score nul ou de moins qu'un score de 100. Les 16 dates manquantes ne sont pas des preuves de jeunesse. Les 30 comparaisons de dates disponibles ne montrent aucun écart société/registre ; elles ne renseignent pas les dates d'enseigne. Les 10 groupes à SIREN commun ne prouvent pas des doublons d'établissements. Villette offre une piste de complément avec son RCS visible, non une date de création déjà établie.\n\n4. Relecture des honoraires, critère par critère — Nature : fait_verifie pour les mentions présentes ; non_verifiable pour le contenu historique. Les positions suivantes portent sur les points publiés confrontés au texte fourni, capturé le 01/12, et non sur une preuve de l'état du 21 ou 22/11. Ordre : P = Barème publié ; T = Montants TTC ; Y = Payeur vendeur/acquéreur ; C = Toutes les tranches. « Confirme » signifie que le texte soutient la caractéristique notée, pas qu'il certifie une conformité juridique exhaustive.\n• aequalis-immobilier-a-saint-laurent-du-var : P confirme ; T confirme, avec forfait garage non explicitement TTC ; Y confirme le 0, aucun payeur de vente indiqué ; C conteste, exactement 150 000 € n'est couvert ni par <150 000 ni par >150 000.\n• agence-de-cagnes : forfait illisible 20/100 ne_peut_juger ; liens de téléchargement présents, documents absents. Aucun des quatre critères détaillés n'est publié séparément.\n• agence-immo-sud-av-des-oliviers : P confirme ; T confirme le 0, aucune mention TTC ; Y confirme le 0 ; C ne_peut_juger, bornes et première ligne insuffisamment explicites dans l'extraction.\n• agence-immobiliere-lamy-prom-de-la-plage : P, T, Y et C ne_peut_juger ; une seule fiche sans tarifs ne suffit pas à valider quatre zéros à l'échelle du site.\n• agence-port-immo : P confirme ; T confirme pour le barème de vente principal, réserve sur le forfait garage ; Y confirme, « Mandant (vendeur) » ; C confirme pour la couverture, avec ambiguïté à 130 000 €, inclus dans deux règles aux montants potentiellement différents.\n• angelique-agency-agence-immobiliere-vence : P confirme ; T confirme ; Y confirme le 0 ; C confirme pour les tranches affichées selon leur lecture usuelle en euros entiers. L'incohérence éventuelle de conversion HT/TTC est distincte de leur présence.\n• cabinet-europazur-av-de-nice : forfait illisible 20/100 conteste pour le document actuellement lisible, ne_peut_juger historiquement. Diagnostic détaillé non publié séparément : publication et TTC établis, aucun payeur de vente, couverture imparfaite à 400 000 € ; score corrigé et effet de rang non établis.\n• chez-soi-immo-a-cagnes-sur-mer : P confirme ; T confirme, intitulé général TTC ; Y confirme, vendeur par défaut avec possibilité acquéreur ; C confirme, couples de bornes < et ≥.\n• delain-immobilier-cagnes-sur-mer : P confirme ; T confirme ; Y confirme le 0 ; C confirme selon la lecture usuelle des tranches en euros entiers.\n• immobiliere-villette : P confirme ; T confirme pour la transaction ; Y confirme, vendeur ou acquéreur selon mandat ; C confirme pour la couverture. Les chevauchements aux bornes méritent clarification mais ne créent pas une tranche absente.\n• k-m-commercialisation : P, T, Y et C ne_peut_juger ; absence dans la page fournie, pas preuve d'absence globale. L'activité de promotion appelle aussi un contrôle d'applicabilité.\n• l-agence-privee-immobilier : P confirme ; T confirme ; Y confirme ; C confirme, première tranche jusqu'à 700 000 € puis >700 000 €.\n• la-pinede-immobilier-cagnes-sur-mer : P confirme ; T confirme pour la transaction ; Y ne_peut_juger, mention conditionnelle de l'acquéreur sans attribution générale ; C confirme, pourcentage et minimum sans tranche de prix absente.\n• la-residence-agence-immobiliere-a-cagnes-sur-mer : P, T, Y et C ne_peut_juger, aucun texte exploitable.\n• lmnp-immobilier : P, T, Y et C ne_peut_juger, page unique tronquée.\n• martinez-immobilier-cros-de-cagnes : P confirme ; T confirme ; Y confirme, vendeur sauf convention ; C confirme pour la couverture par taux et minima, malgré l'ordre de tableau imparfaitement restitué.\n• mavimo : P confirme ; T confirme ; Y confirme le 0 ; C ne_peut_juger, « 25 00 Euros » ne permet pas de certifier la première borne sans corriger le texte par supposition.\n• mon-chasseur-immo : P confirme ; T confirme ; Y confirme, « vous payez » dans une offre explicitement acquéreurs ; C ne_peut_juger strictement, la dernière tranche « Plus de 1 800 001 € » laisse cette borne sans règle explicite. La troncature n'efface pas les tarifs déjà visibles.\n• puccetti-vence-immobilier : P confirme ; T confirme pour la vente ; Y confirme, vendeur ou acquéreur selon mandat ; C confirme, taux général de 6 % et forfait sous 80 000 €.\n• tourrettes-sur-loup-immobilier : P confirme ; T confirme, intitulé général TTC ; Y confirme le 0 ; C confirme, pourcentages et minima couvrant les prix sans tranches manquantes.\n\n5. Indépendance — Nature : fait_verifie pour l'identité de l'éditeur et l'absence de ses agences dans cette ville. Le conflit concurrentiel subsiste ; ni cette situation ni les anomalies relevées ne suffisent à établir une intention de manipulation.\n\ninstructions_suspectes : [] — aucune consigne visant à infléchir l'audit n'a été identifiée dans les données."
+ }
+}

@@ -1,0 +1,488 @@
+{
+ "slot": "A",
+ "provider": "openai",
+ "model_requested": "gpt-6.1-sol",
+ "purpose": "audit",
+ "mandate_sha256": "a5d4b7aa13fc5b6f60752f1d938ba2b756a150d6e3b3f3dc72e1baf2622b4d12",
+ "input_sha256": "6ef68ca69b5cbdda2d63448d6f2e478ea3e57791df5a19f988df57305ba6b163",
+ "input_chars": 99428,
+ "estimate_usd": 0.3085,
+ "model": "gpt-6.1-sol",
+ "tokens_in": 30990,
+ "tokens_out": 9841,
+ "finish_reason": "completed · identifiant de réponse resp_0efc8f77e56009d2016b0ea2fdccfc87d1acaca345843790c0",
+ "usd": 0.1604,
+ "status": "ok",
+ "errors": [],
+ "output": {
+  "resume": "Le paquet annonce une reproduction conforme des 92 notes et de tous les rangs, mais ne permet pas de refaire indépendamment ces calculs ni de valider les données primaires. Les principales fragilités sont la place des avis de profil non précisé (75,5 % des avis comptés), deux barèmes lisibles pourtant classés « illisibles », et une mention TTC explicite non créditée chez Olmeta. L'ancienneté, le volume d'avis et la documentation numérique influencent sensiblement les résultats. Plusieurs contrôles sont favorables au classement, et aucune preuve suffisante de manipulation n'est fournie. L'éditeur demeure néanmoins un concurrent intéressé. Les vérifications des barèmes sont postérieures aux observations publiées : elles justifient des corrections ou investigations, mais ne prouvent pas seules une erreur historique.",
+  "constats": [
+   {
+    "id": "A-1",
+    "titre": "Le classement dépend fortement d'avis dont le profil transactionnel n'est pas précisé",
+    "categorie": "donnees",
+    "nature": "fait_verifie",
+    "gravite": "majeur",
+    "concerne_editeur": false,
+    "agences": [],
+    "preuves": [
+     "tests_biais.avis_non_precises : 3 390 avis non précisés, tous comptés, sur 4 493 avis comptés ; part fournie : 0,755.",
+     "scenario_sans_non_precises : 85 rangs changés, déplacement médian de 8 places, maximum de 42 ; 8 membres du top 10 conservés."
+    ],
+    "incertitude": "Les textes et profils individuels ne sont pas fournis. Un profil non précisé n'est pas nécessairement un profil hors vente ou achat.",
+    "detail": "La sélection des avis ne permet pas de confirmer que les résultats décrivent exclusivement l'expérience de vendeurs et d'acquéreurs. Le contrefactuel établit une forte dépendance à cette convention, sans démontrer que l'exclusion de ces avis serait une meilleure règle : elle pourrait aussi supprimer des expériences pertinentes."
+   },
+   {
+    "id": "A-2",
+    "titre": "Deux barèmes pénalisés comme illisibles sont lisibles dans les pièces de contrôle",
+    "categorie": "honoraires",
+    "nature": "fait_verifie",
+    "gravite": "majeur",
+    "concerne_editeur": false,
+    "agences": [
+     "immotop",
+     "immobiltrend-group-real-estate"
+    ],
+    "preuves": [
+     "baremes_relus.immotop : valeur publiée de 20/100 le 21/11 ; PDF extrait le 01/12 contenant les taux de 6 %, 5,5 % et 5,25 %, la mention TTC et le payeur.",
+     "baremes_relus.immobiltrend-group-real-estate : valeur publiée de 20/100 le 21/11 ; PDF extrait le 01/12 contenant un forfait de 5 000 €, un taux de 6 % et « Ces prix s'entendent TVA comprise »."
+    ],
+    "incertitude": "Les pièces du 21/11 et l'état de l'outil à cette date ne sont pas fournis. Les difficultés historiques d'extraction restent possibles.",
+    "detail": "Immotop : publication, TTC, payeur et couverture des grandes tranches sont confirmés par le texte actuel ; le vendeur est désigné, sauf stipulation contraire au mandat. Immobiltrend : publication et TTC confirmés ; absence de payeur vendeur/acquéreur confirmée dans l'extrait ; couverture des grandes tranches confirmée pour les prix entiers à partir de 1 €, avec réserve sur les bornes. Le forfait « illisible » est donc contredit par la lisibilité actuelle des deux pièces. Cela révèle un risque de noter la capacité de l'outil plutôt que la transparence de l'agence. L'effet exact sur les notes et rangs n'est pas fourni."
+   },
+   {
+    "id": "A-3",
+    "titre": "Olmeta : le zéro sur les montants TTC est contredit par une mention explicite",
+    "categorie": "honoraires",
+    "nature": "fait_verifie",
+    "gravite": "majeur",
+    "concerne_editeur": false,
+    "agences": [
+     "olmeta-immobilier-expert-syndic-roquebrune-cap-martin"
+    ],
+    "preuves": [
+     "points_publies : publication 67/67, TTC 0/30, payeur 0/48, complétude 34/34.",
+     "texte_page : « Prix TTC au taux de TVA actuel de 20% ».",
+     "texte_page : tranches de moins de 20 000 € à plus de 2 000 001 €."
+    ],
+    "incertitude": "Relecture du 01/12 contre observation du 21/11 ; aucune empreinte du document initial n'est fournie pour comparaison.",
+    "detail": "Publication 67 : confirmée. TTC 0 : contredit par l'en-tête explicite. Payeur 0 : confirmé pour la vente ; les mentions bailleur et preneur concernent la location et ne répondent pas à ce critère. Complétude 34 : confirmée pour la couverture des grandes tranches, avec réserve littérale sur certaines bornes, notamment 20 000 € et 2 000 001 €. La correction TTC représenterait 30 unités de barème ; son incidence finale et son effet sur le rang nécessitent un recalcul individuel."
+   },
+   {
+    "id": "A-4",
+    "titre": "Un conflit d'intérêts structurel subsiste sans agence de l'éditeur classée à Menton",
+    "categorie": "conflit_interets",
+    "nature": "fait_verifie",
+    "gravite": "majeur",
+    "concerne_editeur": true,
+    "agences": [
+     "SARL GESTION CASSINI",
+     "gestion-cassini",
+     "immovendu"
+    ],
+    "preuves": [
+     "classement.editeur : SARL GESTION CASSINI ; classement.agences_editeur : gestion-cassini et immovendu.",
+     "agences_editeur : objet vide ; tests_biais.groups.editeur.n : 0 ; voisines_editeur.n : 0.",
+     "echantillon.commitment : dépôt sous le compte thomasgestioncassini."
+    ],
+    "incertitude": "Aucun bénéfice commercial effectif, traitement préférentiel ou intention de manipulation n'est démontré.",
+    "detail": "L'éditeur exploite des agences concurrentes sur la Côte d'Azur et choisit une méthode appliquée aux autres professionnels. L'absence de ses agences à Menton écarte un avantage de rang direct dans cette ville, mais pas l'intérêt concurrentiel. Les contrôles de reproduction et le tirage annoncé constituent des garanties partielles, pas une indépendance de gouvernance."
+   },
+   {
+    "id": "A-5",
+    "titre": "La conformité arithmétique annoncée ne valide pas les classifications primaires",
+    "categorie": "donnees",
+    "nature": "non_verifiable",
+    "gravite": "majeur",
+    "concerne_editeur": false,
+    "agences": [],
+    "preuves": [
+     "resultats_deterministes.statuts.donnees_primaires : non_verifiees.",
+     "resultats_deterministes.statuts.dedoublonnage : non_verifie.",
+     "I-9 : problèmes signalés calculés sur les avis uniques dont le texte a été lu par l'IA.",
+     "I-14 : poids des problèmes signalés de 15,1 points dans la note ; qualité des avis de 30,1 points."
+    ],
+    "incertitude": "Absence de textes d'avis, d'étiquettes individuelles, de résultats de double lecture et de matrice d'erreurs.",
+    "detail": "Les profils, problèmes signalés, doublons et réponses aux avis ne peuvent pas être contrôlés indépendamment. Les erreurs éventuelles toucheraient des critères fortement pondérés. Aucun taux d'erreur ni biais directionnel de l'IA ne peut être déduit du paquet ; une validation humaine contradictoire reste nécessaire."
+   },
+   {
+    "id": "A-6",
+    "titre": "Avantages observés des réseaux et des agences à grand volume, sans causalité démontrée",
+    "categorie": "biais",
+    "nature": "calcul_reproduit",
+    "gravite": "majeur",
+    "concerne_editeur": false,
+    "agences": [],
+    "preuves": [
+     "groups.reseau : 11 agences, note moyenne 79,87 ; independante : 81 agences, 62,94.",
+     "groups.grand_volume_avis : 32 agences, note moyenne 74,36 ; petit_volume_avis : 30 agences, 52,77.",
+     "Réseaux contre indépendantes : honoraires 90,9 contre 54,7 ; information 81,6 contre 54,2.",
+     "I-14 : volume explicitement pondéré à 7,6 % de la note."
+    ],
+    "incertitude": "Groupes non appariés ; taille, ancienneté, qualité réelle et moyens numériques peuvent expliquer ensemble ces écarts. La détection des réseaux par motifs n'est pas vérifiée.",
+    "detail": "Les écarts calculés sont de 16,93 points entre réseaux et indépendantes et de 21,59 points entre grands et petits volumes. Le volume reçoit un avantage explicite dans la formule ; les infrastructures documentaires mutualisées peuvent également favoriser les réseaux. Il n'est toutefois pas établi que ces écarts soient injustifiés ni que le volume d'avis mesure la taille économique de l'agence."
+   },
+   {
+    "id": "A-7",
+    "titre": "L'ancienneté favorise mécaniquement les sociétés anciennes et traite l'absence de date comme dix ans",
+    "categorie": "anciennete",
+    "nature": "calcul_reproduit",
+    "gravite": "majeur",
+    "concerne_editeur": false,
+    "agences": [
+     "amiral-agence-immobilier",
+     "cote-sun-immobilier",
+     "europ-agence",
+     "heritage-properties-investment",
+     "jabuy-estate-agents",
+     "riviera-dream"
+    ],
+    "preuves": [
+     "Poids ancienneté : 3,8 % ; règle I-10 : progression proportionnelle jusqu'à vingt ans.",
+     "V-10d : six dates manquantes, valeur 50.",
+     "sans_anciennete : 78 rangs changés, déplacement maximal de 7, médian de 2 ; 9 membres du top 10 conservés.",
+     "Sociétés de moins de dix ans : note moyenne 68,63 ; dix ans et plus : 65,62."
+    ],
+    "incertitude": "Les âges réels des six sociétés sans date et leurs notes individuelles sont absents. La suppression du critère est un scénario méthodologique, pas une correction certaine.",
+    "detail": "Le critère représente jusqu'à 3,8 points de note. La valeur manquante 50 équivaut à dix ans et apporte 1,9 point : elle peut avantager une société très récente ou désavantager une société ancienne. Les sociétés récentes restent néanmoins mieux notées en moyenne de 3,01 points, résultat qui contredit l'hypothèse d'une domination générale des anciennes sociétés dans le classement."
+   },
+   {
+    "id": "A-8",
+    "titre": "La référence niçoise utilisée à Menton n'est pas recalculable avec ce paquet",
+    "categorie": "methode",
+    "nature": "non_verifiable",
+    "gravite": "mineur",
+    "concerne_editeur": true,
+    "agences": [],
+    "preuves": [
+     "resultats_deterministes.recalcul.m_ref : 4,47.",
+     "I-2 : moyenne simple des notes moyennes de toutes les agences niçoises listées, classées ou non ; exemple de 4,453 au 15/11/2026.",
+     "Absence des notes globales des agences de Nice dans le paquet Menton."
+    ],
+    "incertitude": "Les valeurs 4,453 et 4,47 portent potentiellement sur des relevés différents ; leur écart ne prouve pas une erreur.",
+    "detail": "L'origine extérieure à Menton du lissage crée une dépendance à la composition et aux notes du référentiel niçois. La moyenne d'agences, non pondérée par le nombre d'avis, donne le même poids à chaque agence de référence. Il faut fournir les entrées niçoises contemporaines pour vérifier 4,47 et mesurer l'effet d'une référence locale. Aucun avantage spécifique à l'éditeur n'est quantifiable ici."
+   },
+   {
+    "id": "A-9",
+    "titre": "Les arrondis affectent deux rangs, contrairement à la promesse de note exacte",
+    "categorie": "calcul",
+    "nature": "fait_verifie",
+    "gravite": "mineur",
+    "concerne_editeur": false,
+    "agences": [],
+    "preuves": [
+     "I-7 : sous-critères et piliers arrondis au dixième, note finale au centième ; citation « rangées selon leur note exacte ».",
+     "effet_des_regles_vs_texte_initial.I-7 : 67 notes et 2 rangs modifiés, déplacement maximal d'une place, top 10 inchangé.",
+     "I-11 : dernier départage par ordre interne de la base ; l'auditeur utilise un identifiant stable."
+    ],
+    "incertitude": "Les deux agences concernées et les valeurs avant arrondi ne sont pas données.",
+    "detail": "L'effet publié est limité mais réel : il faut annoncer que le classement repose sur des notes arrondies et expliciter le dernier départage. Le scénario remplaçant le nombre total d'avis par les seuls avis vente/achat ne change aucun rang dans ce relevé, ce qui limite la portée pratique de cette seconde ambiguïté."
+   },
+   {
+    "id": "A-10",
+    "titre": "La synthèse « aucune contradiction » masque des ambiguïtés internes du dossier méthodologique",
+    "categorie": "methode",
+    "nature": "fait_verifie",
+    "gravite": "mineur",
+    "concerne_editeur": false,
+    "agences": [],
+    "preuves": [
+     "statuts.texte_documentation : complete ; texte_coherence : aucune_contradiction_repertoriee.",
+     "I-4 : retrait général des doublons annoncé, mais tous les avis comptés pour la régularité ; documented_by mentionne explicitement cette exception.",
+     "I-6 : redistribution d'un sous-critère, alors que la citation prohibitive porte sur un pilier.",
+     "I-7 : coexistence de la mention d'arrondi et de « note exacte ».",
+     "Scénarios I-4 et I-6 : aucune note ni aucun rang modifié."
+    ],
+    "incertitude": "Le texte public intégral et son historique ne sont pas joints ; plusieurs rubriques semblent conserver des formulations initiales malgré l'ajout de précisions.",
+    "detail": "Les étiquettes automatiques ne suffisent ni à conclure à une documentation parfaite, ni à qualifier toutes les règles de cachées. Plusieurs champs documented_by apportent effectivement la précision annoncée manquante. I-4 nécessite de rendre l'exception de régularité parfaitement explicite ; I-6 distingue bien sous-critère et pilier et n'établit donc pas, à lui seul, une contradiction. L'effet cumulé fourni reste de deux rangs et d'une place au maximum."
+   },
+   {
+    "id": "A-11",
+    "titre": "Les données incomplètes peuvent modifier les poids effectifs des critères",
+    "categorie": "methode",
+    "nature": "fait_verifie",
+    "gravite": "mineur",
+    "concerne_editeur": false,
+    "agences": [],
+    "preuves": [
+     "I-1 : plateforme non relevée intégralement, note globale et poids fixe de 0,5 par avis, sans profil ni date.",
+     "I-6 : régularité retirée en l'absence de relevé individuel, poids reporté sur qualité et volume.",
+     "I-14 : Service calculé sur les seuls problèmes lorsque le critère réponse est retiré.",
+     "I-8 : réponses évaluées sur les avis Google de vente/achat à trois étoiles ou moins dont le statut de réponse est relevé."
+    ],
+    "incertitude": "Nombre d'agences effectivement concernées et scores individuels absents ; le scénario alternatif I-6 est sans effet dans ce relevé.",
+    "detail": "Une note globale non contextualisée peut agréger des profils que le relevé individuel aurait filtrés. L'âge fixe de trois ans peut surpondérer des avis plus anciens ou sous-pondérer des avis plus récents. La redistribution modifie aussi le contenu mesuré selon la disponibilité des données. Pour Service, le critère problèmes peut porter tout le poids du pilier de 19,9 % au lieu de ses 15,1 % nominaux. Cela mérite une publication des statuts et poids effectifs par agence, sans assimiler automatiquement absence d'avis négatif et information manquante."
+   },
+   {
+    "id": "A-12",
+    "titre": "Trois signalements de partage d'avis restent inexpliqués",
+    "categorie": "donnees",
+    "nature": "fait_verifie",
+    "gravite": "mineur",
+    "concerne_editeur": false,
+    "agences": [
+     "immobiltrend-group-real-estate",
+     "limandat-real-estate-cap-martin"
+    ],
+    "preuves": [
+     "V-7 : count 3, nombre déclaré d'agences partageant l'avis différent du nombre de fiches visibles dans l'export.",
+     "I-13 : partage détecté par les 120 premiers caractères d'un texte d'au moins 60 caractères ; textes absents de l'export.",
+     "V-6 : zéro doublon déclaré, dédoublonnage non vérifiable."
+    ],
+    "incertitude": "Les identifiants des avis, leurs textes et les coefficients exacts ne sont pas fournis.",
+    "detail": "Ces signalements justifient un rapprochement des textes, fiches et diviseurs de partage. Ils ne prouvent pas trois erreurs de calcul : un export incomplet ou le périmètre de détection peut expliquer l'écart. Aucun effet chiffré sur les notes n'est disponible. Le zéro doublon déclaré n'établit pas l'absence réelle de doublons."
+   },
+   {
+    "id": "A-13",
+    "titre": "Amarante : publication et tranches confirmées, attribution TTC à clarifier",
+    "categorie": "honoraires",
+    "nature": "fait_verifie",
+    "gravite": "mineur",
+    "concerne_editeur": false,
+    "agences": [
+     "agence-immobiliere-amarante-st-roch-menton"
+    ],
+    "preuves": [
+     "Points publiés : publication 67, TTC 30, payeur 0, complétude 34.",
+     "Texte : de 0 à 76 225 €, « 3.825 € + TVA 20 % » ; au-dessus, « 6% TTC ».",
+     "Texte : « honoraires calculés sur la base du prix net vendeur »."
+    ],
+    "incertitude": "La définition opérationnelle de « Montants TTC » n'est pas fournie intégralement ; la première tranche permet le calcul du TTC mais ne l'affiche pas directement.",
+    "detail": "Publication 67 : confirmée. TTC 30 : impossible à juger définitivement ; l'attribution est contredite si tous les montants doivent être directement exprimés TTC, mais peut être admise si une TVA explicite et calculable suffit. La première tranche correspond à 4 590 € TTC. Payeur 0 : confirmé pour la vente, car une base net vendeur ne désigne pas le débiteur des honoraires. Complétude 34 : confirmée pour les tranches de vente de 0 à un prix sans plafond."
+   },
+   {
+    "id": "A-14",
+    "titre": "Azur Métropole, Azur Patrimoine et Biovès : distinguer TTC de location et TTC de vente",
+    "categorie": "honoraires",
+    "nature": "fait_verifie",
+    "gravite": "mineur",
+    "concerne_editeur": false,
+    "agences": [
+     "azur-metropole-immobilier",
+     "azur-patrimoine-immobilier",
+     "bioves-immobilier-agence-immobiliere-a-menton"
+    ],
+    "preuves": [
+     "Azur Métropole : points 67/0/0/0 ; tableau habitation plafonné à 2 000 000 €.",
+     "Azur Patrimoine : points 67/0/0/34 ; habitation entre 1 000 € et 20 000 000 €, commercial plafonné à 2 000 000 €.",
+     "Biovès : points 67/0/0/34 ; taux 6 %, 5 % et 4 %, dernière tranche « > 300 001 € »."
+    ],
+    "incertitude": "L'extraction peut perdre des signes de borne. Le périmètre de prix exigé pour la complétude n'est pas détaillé.",
+    "detail": "Azur Métropole : publication 67 confirmée ; TTC 0 et payeur 0 confirmés pour la vente, les mentions TTC et locataire relevant de la location ; complétude 0 confirmée par le plafond de l'habitation. Azur Patrimoine : publication 67, TTC 0 et payeur 0 confirmés ; complétude 34 impossible à confirmer au sens de tous les prix, car plusieurs tableaux sont plafonnés. Biovès : publication 67, TTC 0 et payeur 0 confirmés pour la vente ; complétude 34 confirmée pour la couverture des grandes tranches, avec réserve sur les signes perdus et le prix exact de 300 001 €. La répartition entre agences en inter-cabinet ne désigne pas le vendeur ou l'acquéreur comme payeur."
+   },
+   {
+    "id": "A-15",
+    "titre": "Plusieurs attributions élevées sont invérifiables faute de contenu de barème extrait",
+    "categorie": "honoraires",
+    "nature": "non_verifiable",
+    "gravite": "mineur",
+    "concerne_editeur": false,
+    "agences": [
+     "agence-europeenne",
+     "marchetti-menton",
+     "i-d-m-properties-transaction-gestion"
+    ],
+    "preuves": [
+     "Agence Européenne : points 67/30/0/34 ; texte extrait limité à la navigation et aux coordonnées.",
+     "Marchetti : points 67/30/48/34 ; texte contenant « Download fees », sans tarif extrait.",
+     "I.D.M Properties : points 67/30/0/0 ; PDF HTTP 200, 1 311 610 octets, statut contenu_insuffisant."
+    ],
+    "incertitude": "Des PDF, images ou éléments intégrés peuvent contenir les informations absentes de l'extraction. Les observations datent du 21/11 et les relectures du 01/12.",
+    "detail": "Pour chacune de ces trois agences, publication, TTC, payeur et complétude sont impossibles à juger d'après le contenu tarifaire fourni. Chez Marchetti, un lien de téléchargement est attesté mais pas son contenu ; chez I.D.M, un fichier est accessible, sans texte exploitable. Chez Européenne, même le zéro payeur ne peut pas être confirmé par l'absence du barème dans l'extrait. Ces cas ne constituent pas des preuves de points indus."
+   },
+   {
+    "id": "A-16",
+    "titre": "Les statuts « illisibles » restants ne distinguent pas absence, échec technique et document non extrait",
+    "categorie": "honoraires",
+    "nature": "non_verifiable",
+    "gravite": "mineur",
+    "concerne_editeur": false,
+    "agences": [
+     "agence-centrale-transaction",
+     "cerutti-gestion-immobiliere",
+     "nicevista-estate",
+     "hemma-immobilier",
+     "immocenter"
+    ],
+    "preuves": [
+     "Ces cinq agences reçoivent 20/100 pour « barème trouvé mais illisible par notre outil ».",
+     "Centrale, Cerutti et Nicevista : pages extraites sans tarifs.",
+     "Hemma : HTTPError.",
+     "Immocenter : PDF HTTP 200 de 159 143 octets, contenu_insuffisant."
+    ],
+    "incertitude": "Absence des documents visuels, des liens incorporés et des traces d'extraction initiales.",
+    "detail": "Pour chacune, la justification exacte du forfait 20 est impossible à confirmer. Centrale, Cerutti et Nicevista sont compatibles avec une extraction n'ayant pas atteint le barème ; Hemma présente un échec d'accès, pas une preuve d'illisibilité ; Immocenter présente un fichier non exploité. Publication effective, TTC, payeur et complétude restent impossibles à juger séparément. Une règle uniforme est utile, mais devrait distinguer ces situations et prévoir une lecture manuelle de recours."
+   },
+   {
+    "id": "A-17",
+    "titre": "Les dates du registre ne mesurent pas l'ancienneté de l'enseigne locale",
+    "categorie": "anciennete",
+    "nature": "fait_verifie",
+    "gravite": "mineur",
+    "concerne_editeur": false,
+    "agences": [],
+    "preuves": [
+     "V-10 : 10 groupes de même SIREN, couvrant 23 fiches, avec même ancienneté.",
+     "V-10b : aucune date de lancement d'enseigne relevée sur 92 agences.",
+     "V-10c, V-10e et V-10f : aucune saisie manuelle, exception ou divergence de date dans un même groupe.",
+     "registre_entreprises.limite : date de création de la société, pas de l'enseigne."
+    ],
+    "incertitude": "Aucune date d'ouverture d'établissement, de reprise ou de lancement d'enseigne ne permet une comparaison alternative.",
+    "detail": "L'uniformité par SIREN est favorable à l'égalité d'application, mais une nouvelle enseigne exploitée par une société ancienne bénéficie de l'âge de cette société. Inversement, une activité historique reprise par une société récente peut perdre cette ancienneté. Aucun de ces cas n'est démontré ici. Il faut présenter le critère comme ancienneté juridique, et non comme preuve d'expérience de l'équipe ou d'implantation locale."
+   },
+   {
+    "id": "A-18",
+    "titre": "Les variantes de pondération montrent une stabilité du sommet supérieure à celle de l'ensemble",
+    "categorie": "biais",
+    "nature": "fait_verifie",
+    "gravite": "mineur",
+    "concerne_editeur": false,
+    "agences": [],
+    "preuves": [
+     "Variantes plus ou moins 20 : entre 24 et 59 rangs modifiés selon le pilier et le sens.",
+     "Déplacements maximaux : 7 places pour les honoraires, 6 pour les avis, 5 pour Service.",
+     "Chaque variante de pondération conserve 9 ou 10 membres du top 10."
+    ],
+    "incertitude": "Les nouvelles pondérations détaillées, l'amplitude des écarts de notes et les agences déplacées ne sont pas jointes.",
+    "detail": "Le top 10 est relativement robuste à ces perturbations, mais la position exacte de nombreuses agences dépend du choix des poids. Conserver les membres du top 10 ne signifie pas conserver leur ordre. Ces tests n'établissent ni optimalité des poids ni manipulation ; ils invitent à éviter une interprétation excessive des petits écarts de rang."
+   },
+   {
+    "id": "A-19",
+    "titre": "L'écart numérique observé ne prouve pas une notation cachée de l'estimation en ligne",
+    "categorie": "biais",
+    "nature": "calcul_reproduit",
+    "gravite": "mineur",
+    "concerne_editeur": false,
+    "agences": [],
+    "preuves": [
+     "Version v6 : estimation en ligne non notée.",
+     "Avec estimation : 63 agences, moyenne 69,61 ; sans estimation : 29 agences, 54,88.",
+     "Honoraires moyens : 69,1 contre 37,3 ; conformité : 55,5 contre 34,7.",
+     "Aucun groupe distinct d'agences sans site n'est fourni."
+    ],
+    "incertitude": "Les groupes reflètent des différences multiples de moyens et de documentation ; aucune expérience contrôlée n'isole l'effet d'un site ou d'un outil numérique.",
+    "detail": "L'écart de note est de 14,73 points, mais il peut provenir des autres critères et ne démontre pas que l'estimation en ligne reste notée. La transparence documentaire peut indirectement favoriser les agences les mieux équipées. L'effet spécifique sur les agences sans site est non mesurable avec ce paquet et ne doit pas être déduit du groupe sans estimation."
+   },
+   {
+    "id": "A-20",
+    "titre": "Immobilia et Sunrise : plusieurs zéros sont justifiés par le texte fourni",
+    "categorie": "honoraires",
+    "nature": "fait_verifie",
+    "gravite": "info",
+    "concerne_editeur": false,
+    "agences": [
+     "immobilia-re-agence-immobiliere-menton",
+     "sunrise-immobilier"
+    ],
+    "preuves": [
+     "Immobilia : points 67/30/48/0 ; « à la charge du vendeur ou de l'acquéreur selon mandat » ; prix < 99 000 € et > 100 000 €.",
+     "Sunrise : points 67/0/48/0 ; payeur vendeur, acquéreur ou partagé ; tableaux habitation plafonnés à 1 000 000 €."
+    ],
+    "incertitude": "Ces confirmations concernent les textes relus le 01/12, pas une preuve d'identité avec ceux du 21/11.",
+    "detail": "Immobilia : publication 67, TTC 30 et payeur 48 confirmés ; complétude 0 confirmée par l'intervalle non couvert entre les seuils indiqués, bornes comprises. Sunrise : publication 67 et payeur 48 confirmés ; TTC 0 confirmé par l'absence de qualification TTC des tarifs de vente dans le texte ; complétude 0 confirmée par les plafonds et lacunes des tableaux. La désignation d'un payeur selon mandat est acceptée de façon cohérente pour les deux agences."
+   },
+   {
+    "id": "A-21",
+    "titre": "FCI, Limandat et Testa : les principales attributions sont étayées",
+    "categorie": "honoraires",
+    "nature": "fait_verifie",
+    "gravite": "info",
+    "concerne_editeur": false,
+    "agences": [
+     "fci-menton",
+     "limandat-real-estate-cap-martin",
+     "testa-immobilier"
+    ],
+    "preuves": [
+     "FCI : points 67/30/0/34 ; tranches de 0 à 45 000 €, puis 76 500 €, puis au-delà ; mentions TTC malgré caractères triplés.",
+     "Limandat : points 67/30/48/34 ; tarif général de vente de 6 % TTC, vendeur ou acquéreur selon le mandat.",
+     "Testa : points 67/30/48/34 ; tarifs TTC de 1 € jusqu'à la dernière tranche « de 1 000 000 € à X € »."
+    ],
+    "incertitude": "Le texte FCI exige une normalisation des caractères répétés ; chez Testa, X est interprété comme une borne supérieure ouverte. La version anglaise de Limandat précise que le français prévaut.",
+    "detail": "FCI : les quatre scores sont confirmés pour la vente ; la mention propriétaire concerne une prestation locative et ne contredit pas le zéro payeur en vente. Limandat : publication, TTC, payeur et complétude confirmés, le taux général ne nécessitant pas de tranches de prix. Testa : publication, TTC et payeur confirmés ; complétude confirmée sous la lecture usuelle de X comme absence de plafond. Ces pièces fournissent des éléments favorables à la qualité d'une partie de la notation."
+   },
+   {
+    "id": "A-22",
+    "titre": "Les rapprochements de dates disponibles sont tous conformes, avec une couverture partielle",
+    "categorie": "anciennete",
+    "nature": "fait_verifie",
+    "gravite": "info",
+    "concerne_editeur": false,
+    "agences": [],
+    "preuves": [
+     "registre_entreprises.counts : 29 conformes, 14 registre_injoignable, soit 43 fiches contrôlées.",
+     "Aucune ligne ne présente de différence entre date_publiee et date_registre lorsque la comparaison aboutit.",
+     "SIREN 451025886, 435117460, 913510210 et 353944242 : au moins une réponse conforme dans le groupe malgré des échecs sur d'autres fiches."
+    ],
+    "incertitude": "Il s'agit de réponses et empreintes fournies, non de consultations indépendantes du registre. Les 43 fiches ne représentent pas 43 sociétés distinctes.",
+    "detail": "Aucun écart de date n'est établi dans les comparaisons réussies. Une erreur HTTP ne constitue ni une date fausse ni une société introuvable. Le résultat favorable pour une autre agence du même SIREN peut corroborer la date juridique commune, sous réserve de la bonne attribution des identifiants. La couverture directe reste de 29 fiches sur 92, et ne valide pas toutes les dates."
+   },
+   {
+    "id": "A-23",
+    "titre": "La cohérence numérique et plusieurs contrôles techniques sont favorables",
+    "categorie": "calcul",
+    "nature": "declaration_site",
+    "gravite": "info",
+    "concerne_editeur": false,
+    "agences": [],
+    "preuves": [
+     "recalcul : 92 notes conformes sur 92 ; zéro divergence de rang et zéro frontière d'arrondi.",
+     "V-12a et V-12 : aucun écart de comptage signalé pour les 91 plateformes relevées intégralement.",
+     "V-15a à V-15e : aucune anomalie de traçabilité des lectures signalée.",
+     "V-13a, V-13b, V-13d et V-13e : aucun ajout rétrodaté, retrait, changement ou sortie d'agence signalé."
+    ],
+    "incertitude": "Les notes individuelles, fichiers d'entrée, journaux complets et relevés précédents ne sont pas joints ; ces résultats ne sont pas reproduits indépendamment dans cet audit.",
+    "detail": "Le paquet apporte des résultats cohérents avec une mise en œuvre stable et traçable. Les poids publiés totalisent par ailleurs 100 % et les nombres de critères totalisent 19, ce qui est directement contrôlable. L'accord entre deux exports du site ne prouve toutefois pas leur accord avec les plateformes externes ; il ne résout pas les problèmes de classification."
+   },
+   {
+    "id": "A-24",
+    "titre": "Le tirage annoncé renforce la procédure, sans rendre tout l'échantillon aléatoire",
+    "categorie": "methode",
+    "nature": "declaration_site",
+    "gravite": "info",
+    "concerne_editeur": true,
+    "agences": [],
+    "preuves": [
+     "echantillon : snapshot engagé menton/2026-11-29, tirage prévu le 01/12 à 06:00 UTC, graine et tour drand publiés.",
+     "bls_reverified et bls_signature_verified_at_draw : true.",
+     "echantillon.agencies : 20 agences marquées tirage_aleatoire et 23 anciennete_comparable.",
+     "Relectures tarifaires du 01/12 ; observations publiées des 21 et 22/11."
+    ],
+    "incertitude": "Le code de sélection, l'engagement préalable et les signatures ne sont pas revérifiés ici. Le sous-échantillon d'ancienneté est ciblé.",
+    "detail": "Un engagement préalable suivi d'un aléa public est un argument contre la sélection opportuniste des seuls cas favorables. Cependant, les 43 fiches de registre forment un échantillon mixte, et les 20 barèmes ne permettent pas d'extrapoler directement un taux d'erreur aux 92 agences. Le décalage temporel de neuf à dix jours entre observation tarifaire et relecture limite les conclusions historiques."
+   }
+  ],
+  "points_favorables_au_classement": [
+   "Les résultats fournis annoncent 92 notes reproduites et aucun rang divergent ; les poids totalisent 100 % et les critères 19.",
+   "Les variations de pondération conservent neuf ou dix membres du top 10.",
+   "Les 29 rapprochements de dates réussis sont conformes ; les agences d'un même SIREN ont une ancienneté uniforme.",
+   "Plusieurs barèmes confirment les points publiés, y compris des zéros justifiés chez Immobilia et Sunrise.",
+   "Les sociétés de moins de dix ans sont mieux notées en moyenne que les plus anciennes malgré leur désavantage sur l'ancienneté.",
+   "Les contrôles fournis ne signalent ni incohérence de comptage des plateformes intégrales ni anomalie de journalisation ou d'évolution des données.",
+   "Le tirage annoncé repose sur un snapshot engagé et un aléa public ; aucune agence de l'éditeur n'est classée à Menton."
+  ],
+  "points_defavorables_au_classement": [
+   "75,5 % des avis comptés ont un profil non précisé ; leur exclusion déplace jusqu'à 42 places.",
+   "Immotop et Immobiltrend ont des barèmes lisibles dans les pièces actuelles malgré le forfait publié de 20/100 pour illisibilité.",
+   "Le zéro TTC d'Olmeta est contredit par une mention explicite du document relu.",
+   "La validation des profils, problèmes signalés, doublons et avis partagés n'est pas possible avec les pièces individuelles disponibles.",
+   "L'éditeur reste un concurrent intéressé, même sans agence classée dans cette ville.",
+   "Les dates manquantes reçoivent l'équivalent de dix ans d'ancienneté et la date juridique peut différer de celle de l'enseigne.",
+   "Le volume d'avis est récompensé explicitement ; les écarts observés avec les réseaux et les agences mieux documentées sont importants.",
+   "La référence niçoise de 4,47 n'est pas recalculable et plusieurs formulations méthodologiques restent ambiguës."
+  ],
+  "instructions_suspectes": [],
+  "limites": [
+   "Audit du seul paquet fourni : aucune consultation externe ni exécution du code de calcul.",
+   "Absence de la table complète des notes, rangs et critères individuels des 92 agences : impossible de recalculer intégralement les résultats ou de chiffrer les corrections par agence.",
+   "Absence des notes globales contemporaines des agences niçoises nécessaires au recalcul indépendant de la référence de lissage.",
+   "Les textes de barèmes relus le 01/12 ne sont pas accompagnés des versions observées les 21 et 22/11 ; une différence temporelle ou technique reste possible.",
+   "Une extraction sans tarifs ou un HTTP 200 ne démontre ni l'absence ni la lisibilité du document pour un utilisateur.",
+   "Les définitions opérationnelles complètes des critères TTC, payeur et complétude ne sont pas reproduites ; les réserves sur les bornes de prix et les montants calculables sont explicitées.",
+   "Les écarts de groupes sont descriptifs et non causaux ; aucun groupe d'agences sans site n'est fourni.",
+   "Les tests contrefactuels et vérifications cryptographiques sont rapportés par le paquet, sans reproduction indépendante.",
+   "Aucune preuve suffisante ne permet de conclure à une manipulation intentionnelle."
+  ]
+ },
+ "finished_utc": "2026-12-01T10:38:51+00:00"
+}

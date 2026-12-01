@@ -1,0 +1,5318 @@
+{
+ "classement": {
+  "site": "https://meilleures-agences-immo-cotedazur.fr/",
+  "ville": "Nice",
+  "date_releve": "2026-11-29",
+  "methode": {
+   "version": "v6 du 18/11/2026 (19 critères, poids par critère ; trois statuts Google pour la réponse aux avis négatifs ; niveau des honoraires, confidentialité, HTTPS et estimation en ligne non notés)",
+   "poids": {
+    "avis": 43.6,
+    "serv": 19.9,
+    "hono": 17.9,
+    "conf": 10.1,
+    "info": 4.7,
+    "anc": 3.8
+   },
+   "nombre_criteres": {
+    "avis": 3,
+    "serv": 2,
+    "hono": 4,
+    "conf": 6,
+    "info": 3,
+    "anc": 1
+   },
+   "texte_public": "https://meilleure-agence-nice.fr/methode/details/"
+  },
+  "agences_classees": 539,
+  "editeur": "SARL GESTION CASSINI",
+  "agences_editeur": [
+   "gestion-cassini",
+   "immovendu"
+  ]
+ },
+ "resultats_deterministes": {
+  "statuts": {
+   "calculs_reproduction": "conforme",
+   "texte_documentation": "complete",
+   "texte_coherence": "aucune_contradiction_repertoriee",
+   "texte_historique": "ecarts_anterieurs",
+   "donnees_primaires": "non_verifiees",
+   "biais": "non_evalue",
+   "dedoublonnage": "divergences",
+   "calculs_gestion": "conforme"
+  },
+  "recalcul": {
+   "examined": 539,
+   "notes": {
+    "conforme": 539,
+    "divergente": 0,
+    "frontiere_arrondi": 0
+   },
+   "ranks_divergent": 0,
+   "m_ref": 4.47
+  },
+  "controles": [
+   {
+    "code": "V-4b",
+    "severity": "mineur",
+    "message": "avis notés sous 1/5, minimum habituel d’une échelle à étoiles : ils entrent tels quels dans la moyenne ; échelle d’Opinion System à vérifier à la source",
+    "agencies": [
+     "agence-immobiliere-nice-citya-baie-des-anges",
+     "citya-dalbera-gestion",
+     "nestenn-nice-port-riquier",
+     "orpi-alazard-immo",
+     "orpi-dasa-immo-nice",
+     "orpi-helios-transactions-nice",
+     "orpi-immobiliere-gti-nice",
+     "orpi-lior",
+     "riviera-ts-immobilier-orpi",
+     "votre-agence-immo-nice-nord"
+    ],
+    "count": 19,
+    "counted": 9
+   },
+   {
+    "code": "V-12a",
+    "severity": "info",
+    "message": "toutes les plateformes relevées en entier dont le nombre d’avis relevés diffère, même d’un avis, du nombre affiché (les deux nombres viennent des exports du site)",
+    "agencies": [
+     "agence-californie",
+     "agence-winter-immobilier",
+     "beau-site-estate",
+     "cabinet-hestia",
+     "fit-immobilier",
+     "foncia-nice-ouest",
+     "gairaut-immobilier-nice-nord",
+     "immobiliere-nicoise",
+     "isit-immobilier",
+     "joseph-garnier-immobilier-liberation",
+     "keller-williams-massena",
+     "laforet-nice-fabron",
+     "nemeos-immobilier-nice-mont-boron",
+     "optimmo-arson-agence-immobiliere-a-nice",
+     "orpi-agerim-properties-nice",
+     "palais-immobilier-prestige-agence-de-nice-port-mont-boron"
+    ],
+    "count": 16,
+    "detail": {
+     "agence-winter-immobilier|google": {
+      "releves": 443,
+      "declares": 441.0
+     },
+     "immobiliere-nicoise|opinionsystem": {
+      "releves": 91,
+      "declares": 90.0
+     },
+     "joseph-garnier-immobilier-liberation|google": {
+      "releves": 67,
+      "declares": 66.0
+     },
+     "orpi-agerim-properties-nice|google": {
+      "releves": 154,
+      "declares": 151.0
+     },
+     "gairaut-immobilier-nice-nord|google": {
+      "releves": 100,
+      "declares": 99.0
+     },
+     "agence-californie|google": {
+      "releves": 94,
+      "declares": 93.0
+     },
+     "foncia-nice-ouest|google": {
+      "releves": 79,
+      "declares": 80.0
+     },
+     "laforet-nice-fabron|google": {
+      "releves": 81,
+      "declares": 80.0
+     },
+     "optimmo-arson-agence-immobiliere-a-nice|google": {
+      "releves": 312,
+      "declares": 311.0
+     },
+     "palais-immobilier-prestige-agence-de-nice-port-mont-boron|google": {
+      "releves": 23,
+      "declares": 22.0
+     },
+     "keller-williams-massena|google": {
+      "releves": 458,
+      "declares": 459.0
+     },
+     "cabinet-hestia|google": {
+      "releves": 32,
+      "declares": 33.0
+     },
+     "isit-immobilier|google": {
+      "releves": 132,
+      "declares": 133.0
+     },
+     "nemeos-immobilier-nice-mont-boron|google": {
+      "releves": 28,
+      "declares": 27.0
+     },
+     "beau-site-estate|google": {
+      "releves": 14,
+      "declares": 13.0
+     },
+     "fit-immobilier|google": {
+      "releves": 33,
+      "declares": 32.0
+     }
+    },
+    "sans_agregat": []
+   },
+   {
+    "code": "V-12",
+    "severity": "info",
+    "message": "nombre d’avis relevés un par un cohérent avec le nombre affiché par la plateforme pour les 519 plateformes relevées en entier (écart toléré : 10 % ou 2 avis)",
+    "agencies": [],
+    "count": 0
+   },
+   {
+    "code": "V-6",
+    "severity": "info",
+    "message": "avis déclarés doublons par le site (non vérifiable à partir des exports : les textes ne sont pas publiés)",
+    "agencies": [
+     "aagestion",
+     "agence-beaumont-immobilier",
+     "agence-du-centre",
+     "agence-du-ray",
+     "agence-immobiliere-guy-hoquet-nice-gambetta",
+     "agence-winter-immobilier",
+     "akorimmo-nice-centre",
+     "akorimmo-nice-nord",
+     "aparte-immobilier",
+     "cabinet-immobilier-nice",
+     "citya-dalbera-gestion",
+     "confiance-immobiliere",
+     "domi-nice-immobilier",
+     "era-immobilier-raimbaldi-nice-centre",
+     "espaces-atypiques-nice",
+     "foncia-nice-ouest",
+     "gestion-immobiliere-tissinie",
+     "groupe-nice-transactions",
+     "immo-de-france-cote-d-azur-nice",
+     "immo-terrasse",
+     "immobiliere-nicoise",
+     "immovendu",
+     "keller-williams-massena",
+     "l-adresse-cec-gestion",
+     "l-agence-rivoli",
+     "l-agence-signature",
+     "la-chouette-agence-immobiliere",
+     "lambda-immobilier-bo-marche",
+     "maison-quatre",
+     "midem-nice-ouest-immobilier",
+     "nestenn-nice-port-riquier",
+     "optimmo",
+     "optimmo-arson-agence-immobiliere-a-nice",
+     "orpi-agence-des-palais",
+     "orpi-agerim-properties-nice",
+     "orpi-alazard-immo",
+     "orpi-dasa-immo-nice",
+     "orpi-helios-transactions-nice",
+     "orpi-immobiliere-gti-nice",
+     "orpi-lior",
+     "orpi-lp-invest-immobilier-nice",
+     "orpi-riviera-ts-immobilier",
+     "partners-immo-nice",
+     "riviera-angels-immobilier",
+     "riviera-ts-immobilier-orpi",
+     "safi-mediterranee",
+     "saint-roch-property",
+     "votre-agence-immo",
+     "votre-agence-immo-nice-est",
+     "votre-agence-immo-nice-nord"
+    ],
+    "count": 835,
+    "publisher_counts": {
+     "gestion-cassini": 0,
+     "immovendu": 21
+    }
+   },
+   {
+    "code": "V-7",
+    "severity": "mineur",
+    "message": "avis déclarés partagés entre k agences, mais présents sur un autre nombre de fiches dans l’export (le partage est détecté sur le texte, que l’export ne contient pas)",
+    "agencies": [
+     "agence-immobiliere-century-21-maison-de-l-immobilier",
+     "agence-immobiliere-lamy-rue-barla",
+     "agence-immobiliere-nice-citya-baie-des-anges",
+     "agence-privilege",
+     "agence-privilege-2",
+     "agence-solucio-remere-portage-immobilier",
+     "agence-winter-immobilier",
+     "agit",
+     "ashley-parker-agence-carre-d-or",
+     "ashley-parker-agence-mont-boron",
+     "aurus-immobilier",
+     "bomarche",
+     "cabinet-europazur",
+     "cabinet-vogue",
+     "cabinet-vogue-bd-victor-hugo",
+     "carletta-immobilier",
+     "century-21-lafage-transactions-nice-bonaparte",
+     "century-21-lafage-transactions-nice-mont-boron",
+     "cimiez-residences-cap-de-croix",
+     "citya-dalbera-gestion",
+     "cl-immo-gestion",
+     "confiance-immobiliere",
+     "confiance-immobiliere-av-de-la-californie",
+     "cot-ouest-real-nice",
+     "foncia-nice-est",
+     "foncia-nice-ouest",
+     "gestion-cassini",
+     "gestion-immobiliere-tissinie",
+     "immo-cp-musiciens",
+     "immo-cp-musiciens-rue-verdi",
+     "immo-de-france-cote-d-azur-nice",
+     "immovendu",
+     "l-adresse-cec-cessole-nice-nord",
+     "l-adresse-cec-gestion",
+     "l-agence-rivoli",
+     "laforet-nice-gambetta",
+     "laforet-nice-madeleine",
+     "laforet-nice-port",
+     "leprince-immobilier",
+     "m-a-v-developpement-immobilier",
+     "maison-quatre",
+     "massena-immobilier",
+     "mirabello-immobilier",
+     "nice-properties-massena",
+     "nice-properties-opera",
+     "nice-properties-promenade",
+     "orpi-lior",
+     "palais-immobilier-agence-du-vieux-nice",
+     "safi-mediterranee",
+     "zuccarelli-immobilier"
+    ],
+    "count": 185
+   },
+   {
+    "code": "V-10",
+    "severity": "info",
+    "message": "agences exploitées par une même société (même SIREN) : même date d’ancienneté",
+    "agencies": [
+     "agence-du-port",
+     "agence-immo2nice",
+     "agence-immobiliere-century-21-a-cimiez-lafage",
+     "agence-immobiliere-century-21-maison-de-l-immobilier",
+     "agence-immobiliere-nice-citya-baie-des-anges",
+     "agence-nice-gambetta",
+     "agence-privilege",
+     "agence-privilege-2",
+     "agence-winter-immobilier",
+     "agence-winter-immobilier-gioffredo",
+     "agency-fabron",
+     "agit",
+     "akorimmo-nice-centre",
+     "akorimmo-nice-nord",
+     "ang-immobilier",
+     "arthurimmo",
+     "arthurimmo-com-lmi-la-maison-immobiliere",
+     "ashley-parker-agence-carre-d-or",
+     "ashley-parker-agence-cimiez",
+     "ashley-parker-agence-le-port",
+     "ashley-parker-agence-mont-boron",
+     "blue-residences",
+     "bomarche",
+     "borne-et-delaunay-valperga",
+     "cabinet-agir-gestion-locative-et-transaction-immobiliere",
+     "cabinet-assalit-syndic",
+     "cabinet-borne-et-delaunay",
+     "cabinet-cordier",
+     "cabinet-cordier-bd-virgile-barel",
+     "cabinet-merengone-associes",
+     "cabinet-rasori",
+     "cabinet-vogue",
+     "cabinet-vogue-bd-victor-hugo",
+     "century-21-gilles-bosse-immobilier",
+     "century-21-gilles-bosse-immobilier-pessicart",
+     "century-21-lafage-promenade",
+     "century-21-lafage-transactions",
+     "century-21-lafage-transactions-nice-bonaparte",
+     "century-21-lafage-transactions-nice-mont-boron",
+     "cimiez-immobilier",
+     "cimiez-residences-boulevard-de-cimiez",
+     "cimiez-residences-cap-de-croix",
+     "citya-dalbera-gestion",
+     "confiance-immobiliere",
+     "confiance-immobiliere-av-de-la-californie",
+     "cot-ouest-immobilier-napoleon-iii",
+     "cot-ouest-immobilier-nice-la-lanterne",
+     "cot-ouest-real-nice",
+     "cote-riviera-agence-massena",
+     "cp-immo-massena"
+    ],
+    "count": 44,
+    "groups": {
+     "813618659": [
+      "agence-immo2nice",
+      "immobilier2nice-maison2nice-gestion2nice"
+     ],
+     "478261233": [
+      "agence-immobiliere-century-21-a-cimiez-lafage",
+      "century-21-lafage-transactions",
+      "century-21-lafage-promenade",
+      "century-21-lafage-transactions-nice-mont-boron",
+      "french-riviera-property",
+      "lafayette-transactions",
+      "century-21-lafage-transactions-nice-bonaparte"
+     ],
+     "380435248": [
+      "agence-immobiliere-nice-citya-baie-des-anges",
+      "citya-dalbera-gestion"
+     ],
+     "817573181": [
+      "agence-nice-gambetta",
+      "ang-immobilier"
+     ],
+     "538779729": [
+      "agence-privilege",
+      "agence-privilege-2"
+     ],
+     "394227128": [
+      "agence-winter-immobilier-gioffredo",
+      "agence-winter-immobilier"
+     ],
+     "511186363": [
+      "akorimmo-nice-centre",
+      "akorimmo-nice-nord",
+      "maison-06"
+     ],
+     "443739784": [
+      "ashley-parker-agence-carre-d-or",
+      "ashley-parker-agence-cimiez",
+      "ashley-parker-agence-mont-boron",
+      "laugier-properties",
+      "ashley-parker-agence-le-port"
+     ],
+     "809672710": [
+      "blue-residences",
+      "cimiez-residences-boulevard-de-cimiez",
+      "cimiez-residences-cap-de-croix"
+     ],
+     "442281127": [
+      "cabinet-agir-gestion-locative-et-transaction-immobiliere",
+      "agit"
+     ],
+     "510085798": [
+      "cimiez-immobilier",
+      "easy-property-fabron",
+      "les-belles-terres"
+     ],
+     "490825791": [
+      "gecko-immobilier-nice-centre",
+      "gecko-immobilier-nice-port"
+     ],
+     "533987293": [
+      "gubernatis-immobilier-agence-immobiliere-vente-appartement-maison-vill",
+      "cabinet-merengone-associes"
+     ],
+     "823781760": [
+      "la-maison-orea-nice-cimiez-riviera",
+      "grand-bleu-estate",
+      "la-maison-orea-nice-nord",
+      "la-maison-orea-nice-ouest",
+      "la-maison-orea-nice-port",
+      "la-maison-orea-felix-faure",
+      "la-maison-orea-carre-d-or"
+     ],
+     "801820184": [
+      "leprince-immobilier",
+      "leprince-immobilier-cimiez"
+     ],
+     "832564470": [
+      "nice-carre-d-or",
+      "france-properties-real-estate",
+      "nice-carre-d-or-immobilier"
+     ],
+     "391026531": [
+      "palais-immobilier-liberation",
+      "palais-immobilier-agence-du-vieux-nice"
+     ],
+     "803291418": [
+      "sixieme-avenue-nice-liberation",
+      "sixieme-avenue-nice-port",
+      "sixieme-avenue-nice-port-rue-bonaparte"
+     ],
+     "449530203": [
+      "square-habitat-nice",
+      "square-habitat-transaction-nice-gambetta",
+      "square-habitat-nice-republique"
+     ],
+     "349534115": [
+      "agence-immobiliere-century-21-maison-de-l-immobilier",
+      "immo-gestion"
+     ],
+     "451454730": [
+      "groupe-nice-transactions",
+      "groupe-nice-transactions-est"
+     ],
+     "350791422": [
+      "l-adresse-cec-gestion",
+      "l-adresse-cec-cessole-nice-nord"
+     ],
+     "394928576": [
+      "lambda-immobilier-bo-marche",
+      "bomarche"
+     ],
+     "507939171": [
+      "nice-nord-immo",
+      "votre-agence-immo-nice-nord",
+      "votre-agence-immo",
+      "votre-agence-immo-nice-est"
+     ],
+     "431430297": [
+      "optimmo",
+      "cabinet-assalit-syndic",
+      "optimmo-syndic-gestion-nice-ouest",
+      "optimmo-arson-agence-immobiliere-a-nice"
+     ],
+     "814646592": [
+      "agency-fabron",
+      "palais-immobilier-agence-de-nice-saint-antoine-ginestiere",
+      "palais-immobilier-araucaria",
+      "palais-immobilier-prestige-agence-de-nice-port-mont-boron"
+     ],
+     "451688949": [
+      "cot-ouest-immobilier-napoleon-iii",
+      "cot-ouest-real-nice",
+      "cot-ouest-immobilier-nice-la-lanterne"
+     ],
+     "503698664": [
+      "foncia-nice-ouest",
+      "foncia-nice-est",
+      "foncia-transaction-riviera-nice-massena",
+      "cote-riviera-agence-massena"
+     ],
+     "821286614": [
+      "agence-du-port",
+      "l-immobiliere-du-port"
+     ],
+     "400877866": [
+      "gestion-cassini",
+      "immovendu"
+     ],
+     "397422833": [
+      "cabinet-cordier",
+      "cabinet-cordier-bd-virgile-barel"
+     ],
+     "502612815": [
+      "cabinet-vogue",
+      "cabinet-vogue-bd-victor-hugo"
+     ],
+     "453784258": [
+      "century-21-gilles-bosse-immobilier-pessicart",
+      "century-21-gilles-bosse-immobilier"
+     ],
+     "971800735": [
+      "cabinet-borne-et-delaunay",
+      "borne-et-delaunay-valperga"
+     ],
+     "503449779": [
+      "confiance-immobiliere",
+      "confiance-immobiliere-av-de-la-californie"
+     ],
+     "834288490": [
+      "cp-immo-massena",
+      "immo-cp-musiciens-rue-verdi"
+     ],
+     "819687401": [
+      "maison-a-nice",
+      "omaison"
+     ],
+     "808428783": [
+      "norait-immobilier",
+      "norait-immobilier-rue-cros-de-capeu"
+     ],
+     "804806412": [
+      "arthurimmo",
+      "arthurimmo-com-lmi-la-maison-immobiliere"
+     ],
+     "350499877": [
+      "nice-properties-promenade",
+      "nice-properties-massena",
+      "nice-properties-opera"
+     ],
+     "441695657": [
+      "ici-info-conseil-immobilier",
+      "cabinet-rasori"
+     ],
+     "342698008": [
+      "fit-immobilier",
+      "fit-immobilier-port"
+     ],
+     "797669413": [
+      "postillon-patrimoine",
+      "postillon-immobilier"
+     ],
+     "487971681": [
+      "turner-consultant",
+      "turner-international-real-estate-consulting"
+     ]
+    }
+   },
+   {
+    "code": "V-10b",
+    "severity": "majeur",
+    "message": "date de lancement d’enseigne relevée pour seulement 1 agence(s) sur 539 : la comparaison « enseigne récente, société ancienne » ne peut pas être faite pour les concurrentes à partir des exports",
+    "agencies": [
+     "immovendu"
+    ],
+    "count": 1,
+    "brands": {
+     "immovendu": "2024"
+    }
+   },
+   {
+    "code": "V-10c",
+    "severity": "info",
+    "message": "ancienneté saisie à la main (rachat déclaré prouvé)",
+    "agencies": [],
+    "count": 0
+   },
+   {
+    "code": "V-10e",
+    "severity": "info",
+    "message": "ancienneté fixée par une exception déclarée par l’éditeur (publiée dans la méthode ; à vérifier : elle doit être défavorable à l’agence concernée)",
+    "agencies": [
+     "immovendu"
+    ],
+    "count": 1,
+    "sources": {
+     "immovendu": "exception_editeur_depot_de_marque"
+    }
+   },
+   {
+    "code": "V-10f",
+    "severity": "info",
+    "message": "sociétés partagées dont les agences ont des dates d’ancienneté différentes (expliquées par une saisie manuelle ou une exception déclarée, sauf mention contraire)",
+    "agencies": [
+     "gestion-cassini",
+     "immovendu"
+    ],
+    "count": 1,
+    "groups": {
+     "400877866": {
+      "gestion-cassini": "1995-05-02",
+      "immovendu": "2024-05-01"
+     }
+    },
+    "sans_explication": []
+   },
+   {
+    "code": "V-10d",
+    "severity": "info",
+    "message": "date de création de la société non relevée (valeur neutre 50)",
+    "agencies": [
+     "agence-agence-borriglione",
+     "agence-auguste-immobilier",
+     "agence-immobiliere-l-adresse-nice-carre-d-or",
+     "agence-immobiliere-lamy-rue-barla",
+     "agence-riviera-real-estate",
+     "agence-solucio-remere-portage-immobilier",
+     "alliance-riviera",
+     "cabinet-arditi",
+     "dernier-etage-com",
+     "easy-immobilier-fabron",
+     "immo-cp-musiciens",
+     "immo-riviera-transactions",
+     "jean-christophe-dimino-immobilier-nice-cote-d-azur",
+     "nice-gestion",
+     "orpi-nina-co-nice",
+     "prestige-real-estate-luxury"
+    ],
+    "count": 16
+   },
+   {
+    "code": "V-15a",
+    "severity": "info",
+    "message": "critères dont l’identifiant de lecture n’a pas d’entrée au journal des lectures pour cette agence",
+    "agencies": [],
+    "count": 0
+   },
+   {
+    "code": "V-15b",
+    "severity": "info",
+    "message": "relectures absentes du registre des relectures exceptionnelles, ou sans motif",
+    "agencies": [],
+    "count": 0
+   },
+   {
+    "code": "V-15c",
+    "severity": "mineur",
+    "message": "relectures inscrites au registre après coup",
+    "agencies": [
+     "baremes-2026-11-17",
+     "mentions-final-v3-2026-11-17",
+     "payeur-2026-11-17",
+     "payeur-gel-2026-11-18"
+    ],
+    "count": 4
+   },
+   {
+    "code": "V-15d",
+    "severity": "mineur",
+    "message": "lectures sans heure ou sans empreinte du texte lu",
+    "agencies": [
+     "baremes-2026-11-17",
+     "mentions-final-v3-2026-11-17",
+     "payeur-2026-11-17",
+     "payeur-gel-2026-11-18"
+    ],
+    "count": 2119,
+    "per_reading": {
+     "payeur-2026-11-17": 179,
+     "baremes-2026-11-17": 62,
+     "mentions-final-v3-2026-11-17": 1876,
+     "payeur-gel-2026-11-18": 2
+    }
+   },
+   {
+    "code": "V-15e",
+    "severity": "majeur",
+    "message": "relectures annoncées pour toutes les agences mais ne couvrant pas toutes les agences classées ayant un site",
+    "agencies": [
+     "agence-agence-borriglione",
+     "agence-auguste-immobilier",
+     "batazzi-immobilier",
+     "blue-sky-immobilier",
+     "cabinet-taboni",
+     "century-21-gilles-bosse-immobilier",
+     "century-21-lafage-promenade",
+     "espaces-atypiques-nice",
+     "foncia-nice-est",
+     "foncia-nice-ouest",
+     "gestion-immobiliere-tissinie",
+     "groupe-marshall",
+     "immobilier-optimise-nice",
+     "kaliz-nice",
+     "laq-nice-gairaut-falicon",
+     "m-a-v-developpement-immobilier",
+     "safi-mediterranee",
+     "square-habitat-nice"
+    ],
+    "count": 18,
+    "per_reading": {
+     "mentions-final-v3-2026-11-17": 18
+    },
+    "publisher_missing": {
+     "mentions-final-v3-2026-11-17": []
+    }
+   },
+   {
+    "code": "V-13a",
+    "severity": "info",
+    "message": "avis apparus depuis le relevé précédent avec une date antérieure de plus d’un mois, sur une plateforme déjà relevée en entier",
+    "agencies": [],
+    "count": 0,
+    "per_agency": {},
+    "publisher_counts": {
+     "gestion-cassini": 0,
+     "immovendu": 0
+    }
+   },
+   {
+    "code": "V-13b",
+    "severity": "info",
+    "message": "avis disparus depuis le relevé précédent, chez des agences toujours classées",
+    "agencies": [],
+    "count": 0,
+    "per_agency": {},
+    "publisher_counts": {
+     "gestion-cassini": 0,
+     "immovendu": 0
+    }
+   },
+   {
+    "code": "V-13e",
+    "severity": "info",
+    "message": "agences retirées du classement depuis le relevé précédent (leurs avis sortent avec elles)",
+    "agencies": [
+     "agence-icade-immobilier-nice",
+     "axo-actifs"
+    ],
+    "count": 2,
+    "per_agency": {
+     "agence-icade-immobilier-nice": 6,
+     "axo-actifs": 0
+    },
+    "publisher_counts": {
+     "gestion-cassini": 0,
+     "immovendu": 0
+    }
+   },
+   {
+    "code": "V-13d",
+    "severity": "info",
+    "message": "avis déjà relevés dont la note, le profil, le problème signalé ou les drapeaux de comptage ont changé depuis le relevé précédent",
+    "agencies": [],
+    "count": 0,
+    "per_agency": {},
+    "fields": {},
+    "publisher_counts": {
+     "gestion-cassini": 0,
+     "immovendu": 0
+    }
+   },
+   {
+    "code": "V-13c",
+    "severity": "majeur",
+    "message": "points de critère modifiés sans nouvelle date ni nouvel identifiant de lecture du site (l’identifiant est déclaré par le site : ce contrôle ne prouve pas qu’une lecture a eu lieu)",
+    "agencies": [
+     "cabinet-reynier",
+     "cimiez-residences-boulevard-de-cimiez"
+    ],
+    "count": 2,
+    "cases": [
+     {
+      "agence": "cimiez-residences-boulevard-de-cimiez",
+      "critere": "Identification de la société (RCS, SIREN)",
+      "avant": "0",
+      "apres": "11",
+      "date_observation": "2026-11-17",
+      "id_lecture": "mentions-final-v3-2026-11-17"
+     },
+     {
+      "agence": "cabinet-reynier",
+      "critere": "Carte professionnelle (numéro et CCI) sur le site",
+      "avant": "0",
+      "apres": "27",
+      "date_observation": "2026-11-17",
+      "id_lecture": "mentions-final-v3-2026-11-17"
+     }
+    ],
+    "publisher_counts": {
+     "gestion-cassini": 0,
+     "immovendu": 0
+    }
+   },
+   {
+    "code": "V-14",
+    "severity": "majeur",
+    "message": "agences dont le dédoublonnage des avis, refait par l’auditeur, diffère des fichiers publiés",
+    "agencies": [
+     "cabinet-europazur",
+     "gestion-immobiliere-tissinie",
+     "immo-de-france-cote-d-azur-nice",
+     "safi-mediterranee"
+    ],
+    "count": 4,
+    "publisher_counts": {
+     "gestion-cassini": 0,
+     "immovendu": 0
+    }
+   }
+  ],
+  "regles_appliquees_absentes_ou_contraires_au_texte": [
+   {
+    "id": "I-1",
+    "title": "Plateformes non relevées avis par avis",
+    "rule": "Quand une plateforme n'a pas été relevée en entier, ses avis comptent par sa note globale, chacun avec le poids fixe 0,5 (celui d'un avis de 3 ans), sans profil ni date.",
+    "text_gap": "Le texte ne décrit pas ce cas.",
+    "source": "avis.py : score(), AGG_AGE",
+    "kind": "non_documente",
+    "documented_by": "compte par sa note globale"
+   },
+   {
+    "id": "I-2",
+    "title": "Moyenne de Nice",
+    "rule": "Moyenne simple, sur toutes les agences listées dans agregats-plateformes.csv (classées ou non), de la note moyenne de chaque agence ; arrondie au millième (4,453 au 15/11/2026).",
+    "text_gap": "Le texte dit seulement « la moyenne de Nice ».",
+    "source": "build.py : _avis.M_REF",
+    "kind": "non_documente",
+    "documented_by": "moyenne simple des notes moyennes de toutes les agences"
+   },
+   {
+    "id": "I-3",
+    "title": "Fenêtre de la régularité",
+    "rule": "Les 12 derniers mois calendaires, mois du relevé compris.",
+    "text_gap": "Le texte dit « les 12 derniers mois ».",
+    "source": "avis.py : months_back()",
+    "kind": "precision",
+    "documented_by": "12 derniers mois calendaires"
+   },
+   {
+    "id": "I-4",
+    "title": "Dénominateur de la régularité",
+    "rule": "Nombre de mois actifs divisé par le nombre d'avis de vente ou d'achat des 12 derniers mois, borné entre 3 et 12. Ce nombre compte les doublons entre plateformes et les plateformes incomplètes.",
+    "text_gap": "Le texte annonce que les doublons sont retirés ; ils ne le sont pas pour ce sous-critère.",
+    "source": "avis.py : score(), variable rec",
+    "kind": "contradiction",
+    "text_quote": "« Doublons retirés : un même avis publié sur plusieurs plateformes ne compte qu'une fois. » (section 3, règles de comptage du pilier Avis)",
+    "text_variant": "régularité calculée sur les avis retenus, doublons retirés",
+    "documented_by": "La régularité, qui mesure l'étalement dans le temps, les compte tous",
+    "contradicted_by": [
+     "ne compte qu'une fois."
+    ]
+   },
+   {
+    "id": "I-5",
+    "title": "Âge d'un avis",
+    "rule": "Âge en mois de 30,44 jours ; le poids est divisé par deux tous les 36 mois, de façon continue.",
+    "text_gap": "Le texte dit « il perd la moitié de son poids après 3 ans », sans préciser la forme continue.",
+    "source": "avis.py : age_weight()",
+    "kind": "precision",
+    "documented_by": "mois de 30,44 jours"
+   },
+   {
+    "id": "I-6",
+    "title": "Régularité non vérifiable",
+    "rule": "Si aucun avis n'a été relevé un par un, la régularité est retirée et son poids (15 %) est réparti sur la qualité et le volume.",
+    "text_gap": "Le texte affirme qu'« il n'y a plus de redistribution du poids d'un pilier manquant » ; ici c'est un sous-critère dont le poids est redistribué.",
+    "source": "avis.py : score(), variable total",
+    "kind": "ambiguite",
+    "text_quote": "« Il n'y a plus de redistribution du poids d'un pilier manquant. » (section 10) — le texte parle d'un pilier ; ici, c'est un sous-critère.",
+    "text_variant": "régularité non relevée = valeur neutre 50, sans redistribution",
+    "documented_by": "sont reportés sur la qualité et le volume",
+    "contradicted_by": [
+     "information manque. 11. Contrôles"
+    ]
+   },
+   {
+    "id": "I-7",
+    "title": "Arrondis",
+    "rule": "Chaque sous-critère et chaque pilier sont arrondis au dixième ; la note est calculée à partir des piliers arrondis, puis arrondie au centième.",
+    "text_gap": "Le texte dit que les agences sont « rangées selon leur note exacte » : la note qui sert au rang est en réalité arrondie au centième.",
+    "source": "build.py : r['t'] ; avis.py, service.py : round(…, 1)",
+    "kind": "contradiction",
+    "text_quote": "« Les agences sont rangées selon leur note exacte. » (section 9)",
+    "text_variant": "aucun arrondi intermédiaire ; rang selon la note non arrondie",
+    "documented_by": "puis arrondie au centième",
+    "contradicted_by": [
+     "selon leur note exacte"
+    ]
+   },
+   {
+    "id": "I-8",
+    "title": "Réponses aux avis négatifs",
+    "rule": "Avis Google de vente ou d'achat à 3 étoiles ou moins, doublons compris, dont la présence ou l'absence de réponse a été relevée.",
+    "text_gap": "Le texte ne précise ni le périmètre exact ni le traitement des avis dont la réponse n'est pas relevée.",
+    "source": "service.py : reply_part()",
+    "kind": "non_documente",
+    "documented_by": "parmi ceux dont la présence d'une réponse a été relevée"
+   },
+   {
+    "id": "I-9",
+    "title": "Problèmes signalés",
+    "rule": "Part des avis uniques (doublons retirés) dont le texte a été lu par l'IA.",
+    "text_gap": "Conforme au texte.",
+    "source": "service.py : text_part()",
+    "kind": "precision"
+   },
+   {
+    "id": "I-10",
+    "title": "Ancienneté",
+    "rule": "Années et mois écoulés depuis la date de création (le jour est ignoré ; juin si le mois est inconnu), divisés par 20, × 100, arrondis au dixième.",
+    "text_gap": "Le texte dit « de 0 à 20 ans, proportionnel ».",
+    "source": "build.py : anc_points()",
+    "kind": "non_documente",
+    "documented_by": "le jour étant ignoré"
+   },
+   {
+    "id": "I-11",
+    "title": "Départage des égalités",
+    "rule": "À note égale (au centième), passe devant l'agence qui a le plus d'avis au total sur les plateformes, avis de locataires, de bailleurs et de syndic compris ; puis l'ordre interne de la base.",
+    "text_gap": "Le texte dit « celle qui a le plus d'avis », sans préciser lesquels. L'auditeur utilise l'identifiant stable en dernier recours.",
+    "source": "build.py : order()",
+    "kind": "ambiguite",
+    "text_quote": "« À note égale, celle qui a le plus d'avis passe devant. » (section 9) — sans dire lesquels.",
+    "text_variant": "départage par le nombre d'avis comptés (vente et achat)",
+    "documented_by": "tous profils d'auteurs confondus",
+    "contradicted_by": [
+     "celle qui a le plus d'avis passe devant"
+    ]
+   },
+   {
+    "id": "I-12",
+    "title": "Ordre des opérations de l'ancienneté",
+    "rule": "Années ÷ 20 × 100 (et non 100 × années ÷ 20) : l'ordre décide du dernier chiffre pour 2 agences dont la valeur tombe exactement sur une demi-unité d'arrondi.",
+    "text_gap": "Sans effet de fond (0,1 point d'ancienneté, soit 0,005 point de note).",
+    "source": "build.py : anc_points()",
+    "kind": "precision"
+   },
+   {
+    "id": "I-13",
+    "title": "Reconnaissance des doublons et des avis partagés",
+    "rule": "Deux avis de plateformes différentes sont un même avis s'ils comptent chacun au moins 5 mots (de plus de 2 lettres) et que leurs mots communs représentent au moins 70 % de leurs mots réunis, ou 90 % des mots du plus court ; sinon (avis sans texte), s'ils ont la même note à un demi-point près, le même prénom d'auteur, des initiales compatibles et des dates à 45 jours au plus. La copie conservée est celle d'Opinion System, puis d'Immodvisor, puis de Google. Un avis est partagé entre agences quand les 120 premiers caractères de son texte (s'il en compte au moins 60) se retrouvent sur les fiches de plusieurs agences classées.",
+    "text_gap": "Le texte annonce le retrait des doublons et le partage des avis entre agences, sans dire comment un doublon est reconnu.",
+    "source": "avis.py : same_review(), unique_reviews(), text_key() ; build.py : SHARED",
+    "kind": "non_documente",
+    "documented_by": "au moins 70 % de mots communs"
+   },
+   {
+    "id": "I-14",
+    "title": "Méthode v6 : pilier calculé comme moyenne de ses critères pondérée par leurs poids dans la note",
+    "rule": "Pilier Avis = (30,1 × qualité + 7,6 × volume + 5,9 × régularité) ÷ 43,6 ; pilier Service = (4,8 × réponses + 15,1 × problèmes) ÷ 19,9, ou les seuls problèmes quand le critère « réponse » est retiré ; arrondi au dixième. Calculer avec des parts arrondies (0,690…) au lieu des poids change le dixième d'une agence sur 545 au relevé du 17/11/2026 (frontière d'arrondi).",
+    "text_gap": "Le texte donne le poids de chaque critère dans la note (tableaux des sections 3 et 4), sans écrire la formule du pilier.",
+    "source": "avis.py : score() ; service.py (méthode v6)",
+    "kind": "precision",
+    "documented_by": "Poids dans la note"
+   }
+  ],
+  "effet_des_regles_vs_texte_initial": {
+   "I-4": {
+    "notes_changees": 8,
+    "rangs_changes": 68,
+    "deplacement_median": 1.0,
+    "deplacement_max": 19,
+    "top10_inchanges": 10,
+    "agences_suivies": {
+     "gestion-cassini": {
+      "rang_production": 145,
+      "rang_variante": 145
+     },
+     "immovendu": {
+      "rang_production": 29,
+      "rang_variante": 33
+     }
+    }
+   },
+   "I-6": {
+    "notes_changees": 22,
+    "rangs_changes": 208,
+    "deplacement_median": 1.0,
+    "deplacement_max": 28,
+    "top10_inchanges": 10,
+    "agences_suivies": {
+     "gestion-cassini": {
+      "rang_production": 145,
+      "rang_variante": 145
+     },
+     "immovendu": {
+      "rang_production": 29,
+      "rang_variante": 29
+     }
+    }
+   },
+   "I-7": {
+    "notes_changees": 427,
+    "rangs_changes": 82,
+    "deplacement_median": 1.0,
+    "deplacement_max": 4,
+    "top10_inchanges": 10,
+    "agences_suivies": {
+     "gestion-cassini": {
+      "rang_production": 145,
+      "rang_variante": 145
+     },
+     "immovendu": {
+      "rang_production": 29,
+      "rang_variante": 29
+     }
+    }
+   },
+   "I-11": {
+    "notes_changees": 0,
+    "rangs_changes": 4,
+    "deplacement_median": 1.0,
+    "deplacement_max": 3,
+    "top10_inchanges": 10,
+    "agences_suivies": {
+     "gestion-cassini": {
+      "rang_production": 145,
+      "rang_variante": 145
+     },
+     "immovendu": {
+      "rang_production": 29,
+      "rang_variante": 29
+     }
+    }
+   },
+   "ensemble": {
+    "notes_changees": 432,
+    "rangs_changes": 269,
+    "deplacement_median": 1,
+    "deplacement_max": 28,
+    "top10_inchanges": 10,
+    "agences_suivies": {
+     "gestion-cassini": {
+      "rang_production": 145,
+      "rang_variante": 145
+     },
+     "immovendu": {
+      "rang_production": 29,
+      "rang_variante": 33
+     }
+    }
+   }
+  }
+ },
+ "agences_editeur": {
+  "gestion-cassini": {
+   "rang": 145,
+   "note": 74.41,
+   "piliers": {
+    "avis": 77.6,
+    "serv": 73.2,
+    "hono": 73.2,
+    "conf": 43.6,
+    "info": 100.0,
+    "anc": 100.0
+   },
+   "sources": {
+    "agence": "gestion-cassini",
+    "id": "173",
+    "url_fiche": "https://meilleures-agences-immo-cotedazur.fr/agence/gestion-cassini/",
+    "url_site": "https://www.gestioncassini.com/fr/",
+    "date_releve_avis": "2026-11-29",
+    "date_lecture_site": "2026-11-12",
+    "url_bareme": "https://www.gestioncassini.com/fr/mentions-legales/honoraires",
+    "url_estimation": "https://www.gestioncassini.com/fr/estimation",
+    "bareme_illisible": "0",
+    "sans_site": "0",
+    "piliers_provisoires": "",
+    "regles_valeurs_absentes": "criteres_non_applicables:3",
+    "siren": "400877866",
+    "raison_sociale": "GESTION CASSINI",
+    "date_creation_societe": "1995-05-02",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": "",
+    "date_relecture_payeur": "2026-11-18",
+    "statut_avis_google": "releve",
+    "date_relecture_bareme": "",
+    "activites": "gestion,location,vente"
+   }
+  },
+  "immovendu": {
+   "rang": 29,
+   "note": 85.21,
+   "piliers": {
+    "avis": 94.7,
+    "serv": 97.2,
+    "hono": 73.2,
+    "conf": 62.4,
+    "info": 100.0,
+    "anc": 12.5
+   },
+   "sources": {
+    "agence": "immovendu",
+    "id": "174",
+    "url_fiche": "https://meilleures-agences-immo-cotedazur.fr/agence/immovendu/",
+    "url_site": "https://www.immo-vendu.fr/",
+    "date_releve_avis": "2026-11-29",
+    "date_lecture_site": "2026-11-12",
+    "url_bareme": "https://www.immo-vendu.fr/honoraires/",
+    "url_estimation": "https://www.immo-vendu.fr/estimation-immobiliere-nice/",
+    "bareme_illisible": "0",
+    "sans_site": "0",
+    "piliers_provisoires": "",
+    "regles_valeurs_absentes": "criteres_non_applicables:3",
+    "siren": "400877866",
+    "raison_sociale": "GESTION CASSINI",
+    "date_creation_societe": "1995-05-02",
+    "source_anciennete": "exception_editeur_depot_de_marque",
+    "enseigne_depuis": "2024",
+    "date_relecture_payeur": "2026-11-18",
+    "statut_avis_google": "releve",
+    "date_relecture_bareme": "",
+    "activites": "vente"
+   }
+  }
+ },
+ "tests_biais": {
+  "scenarios": {
+   "sans_anciennete": {
+    "rangs_changes": 524,
+    "deplacement_max": 36,
+    "deplacement_median": 9.0,
+    "top10_inchanges": 9,
+    "agences_suivies": {
+     "gestion-cassini": {
+      "rang": 159,
+      "rang_officiel": 145,
+      "note": 73.4,
+      "note_officielle": 74.41
+     },
+     "immovendu": {
+      "rang": 17,
+      "rang_officiel": 29,
+      "note": 88.08,
+      "note_officielle": 85.21
+     }
+    }
+   },
+   "avis_plus20": {
+    "rangs_changes": 484,
+    "deplacement_max": 27,
+    "deplacement_median": 5.5,
+    "top10_inchanges": 10,
+    "agences_suivies": {
+     "gestion-cassini": {
+      "rang": 145,
+      "rang_officiel": 145,
+      "note": 74.66,
+      "note_officielle": 74.41
+     },
+     "immovendu": {
+      "rang": 25,
+      "rang_officiel": 29,
+      "note": 85.97,
+      "note_officielle": 85.21
+     }
+    }
+   },
+   "avis_moins20": {
+    "rangs_changes": 476,
+    "deplacement_max": 33,
+    "deplacement_median": 6.0,
+    "top10_inchanges": 10,
+    "agences_suivies": {
+     "gestion-cassini": {
+      "rang": 145,
+      "rang_officiel": 145,
+      "note": 74.1,
+      "note_officielle": 74.41
+     },
+     "immovendu": {
+      "rang": 35,
+      "rang_officiel": 29,
+      "note": 84.31,
+      "note_officielle": 85.21
+     }
+    }
+   },
+   "serv_plus20": {
+    "rangs_changes": 462,
+    "deplacement_max": 26,
+    "deplacement_median": 4.0,
+    "top10_inchanges": 10,
+    "agences_suivies": {
+     "gestion-cassini": {
+      "rang": 149,
+      "rang_officiel": 145,
+      "note": 74.36,
+      "note_officielle": 74.41
+     },
+     "immovendu": {
+      "rang": 28,
+      "rang_officiel": 29,
+      "note": 85.67,
+      "note_officielle": 85.21
+     }
+    }
+   },
+   "serv_moins20": {
+    "rangs_changes": 449,
+    "deplacement_max": 23,
+    "deplacement_median": 4,
+    "top10_inchanges": 10,
+    "agences_suivies": {
+     "gestion-cassini": {
+      "rang": 140,
+      "rang_officiel": 145,
+      "note": 74.46,
+      "note_officielle": 74.41
+     },
+     "immovendu": {
+      "rang": 31,
+      "rang_officiel": 29,
+      "note": 84.72,
+      "note_officielle": 85.21
+     }
+    }
+   },
+   "hono_plus20": {
+    "rangs_changes": 460,
+    "deplacement_max": 29,
+    "deplacement_median": 7.0,
+    "top10_inchanges": 10,
+    "agences_suivies": {
+     "gestion-cassini": {
+      "rang": 147,
+      "rang_officiel": 145,
+      "note": 74.37,
+      "note_officielle": 74.41
+     },
+     "immovendu": {
+      "rang": 34,
+      "rang_officiel": 29,
+      "note": 84.8,
+      "note_officielle": 85.21
+     }
+    }
+   },
+   "hono_moins20": {
+    "rangs_changes": 475,
+    "deplacement_max": 31,
+    "deplacement_median": 8,
+    "top10_inchanges": 10,
+    "agences_suivies": {
+     "gestion-cassini": {
+      "rang": 142,
+      "rang_officiel": 145,
+      "note": 74.45,
+      "note_officielle": 74.41
+     },
+     "immovendu": {
+      "rang": 24,
+      "rang_officiel": 29,
+      "note": 85.66,
+      "note_officielle": 85.21
+     }
+    }
+   },
+   "conf_plus20": {
+    "rangs_changes": 460,
+    "deplacement_max": 18,
+    "deplacement_median": 3.0,
+    "top10_inchanges": 10,
+    "agences_suivies": {
+     "gestion-cassini": {
+      "rang": 146,
+      "rang_officiel": 145,
+      "note": 73.8,
+      "note_officielle": 74.41
+     },
+     "immovendu": {
+      "rang": 31,
+      "rang_officiel": 29,
+      "note": 84.76,
+      "note_officielle": 85.21
+     }
+    }
+   },
+   "conf_moins20": {
+    "rangs_changes": 463,
+    "deplacement_max": 19,
+    "deplacement_median": 4,
+    "top10_inchanges": 10,
+    "agences_suivies": {
+     "gestion-cassini": {
+      "rang": 143,
+      "rang_officiel": 145,
+      "note": 75.04,
+      "note_officielle": 74.41
+     },
+     "immovendu": {
+      "rang": 30,
+      "rang_officiel": 29,
+      "note": 85.68,
+      "note_officielle": 85.21
+     }
+    }
+   },
+   "info_plus20": {
+    "rangs_changes": 418,
+    "deplacement_max": 10,
+    "deplacement_median": 2.0,
+    "top10_inchanges": 10,
+    "agences_suivies": {
+     "gestion-cassini": {
+      "rang": 139,
+      "rang_officiel": 145,
+      "note": 74.65,
+      "note_officielle": 74.41
+     },
+     "immovendu": {
+      "rang": 26,
+      "rang_officiel": 29,
+      "note": 85.35,
+      "note_officielle": 85.21
+     }
+    }
+   },
+   "info_moins20": {
+    "rangs_changes": 417,
+    "deplacement_max": 10,
+    "deplacement_median": 2,
+    "top10_inchanges": 10,
+    "agences_suivies": {
+     "gestion-cassini": {
+      "rang": 150,
+      "rang_officiel": 145,
+      "note": 74.16,
+      "note_officielle": 74.41
+     },
+     "immovendu": {
+      "rang": 33,
+      "rang_officiel": 29,
+      "note": 85.07,
+      "note_officielle": 85.21
+     }
+    }
+   },
+   "anc_plus20": {
+    "rangs_changes": 439,
+    "deplacement_max": 10,
+    "deplacement_median": 2,
+    "top10_inchanges": 10,
+    "agences_suivies": {
+     "gestion-cassini": {
+      "rang": 142,
+      "rang_officiel": 145,
+      "note": 74.6,
+      "note_officielle": 74.41
+     },
+     "immovendu": {
+      "rang": 34,
+      "rang_officiel": 29,
+      "note": 84.66,
+      "note_officielle": 85.21
+     }
+    }
+   },
+   "anc_moins20": {
+    "rangs_changes": 424,
+    "deplacement_max": 10,
+    "deplacement_median": 2.0,
+    "top10_inchanges": 10,
+    "agences_suivies": {
+     "gestion-cassini": {
+      "rang": 148,
+      "rang_officiel": 145,
+      "note": 74.21,
+      "note_officielle": 74.41
+     },
+     "immovendu": {
+      "rang": 26,
+      "rang_officiel": 29,
+      "note": 85.77,
+      "note_officielle": 85.21
+     }
+    }
+   }
+  },
+  "publisher_specific": {
+   "anciennete_depuis_enseigne": {
+    "agences_concernees": [
+     "immovendu"
+    ],
+    "note": "date de lancement d’enseigne relevée seulement pour ces agences : la même règle ne peut pas être appliquée aux autres faute de donnée (contrôle V-10b)",
+    "rangs_changes": 0,
+    "deplacement_max": 0,
+    "deplacement_median": 0,
+    "top10_inchanges": 10,
+    "agences_suivies": {
+     "gestion-cassini": {
+      "rang": 145,
+      "rang_officiel": 145,
+      "note": 74.41,
+      "note_officielle": 74.41
+     },
+     "immovendu": {
+      "rang": 29,
+      "rang_officiel": 29,
+      "note": 85.28,
+      "note_officielle": 85.21
+     }
+    }
+   }
+  },
+  "groups": {
+   "editeur": {
+    "n": 2,
+    "note_moyenne": 79.81,
+    "avis": 86.2,
+    "serv": 85.2,
+    "hono": 73.2,
+    "conf": 53.0,
+    "info": 100.0,
+    "anc": 56.2
+   },
+   "voisines_editeur": {
+    "n": 20,
+    "note_moyenne": 79.88,
+    "avis": 81.8,
+    "serv": 88.4,
+    "hono": 85.4,
+    "conf": 54.4,
+    "info": 55.5,
+    "anc": 84.5
+   },
+   "toutes": {
+    "n": 539,
+    "note_moyenne": 61.29,
+    "avis": 67.7,
+    "serv": 65.3,
+    "hono": 54.5,
+    "conf": 42.1,
+    "info": 46.3,
+    "anc": 68.4
+   },
+   "petit_volume_avis": {
+    "n": 179,
+    "note_moyenne": 46.91,
+    "avis": 50.5,
+    "serv": 50.8,
+    "hono": 42.7,
+    "conf": 31.7,
+    "info": 33.8,
+    "anc": 61.8
+   },
+   "volume_moyen": {
+    "n": 179,
+    "note_moyenne": 63.76,
+    "avis": 70.0,
+    "serv": 69.4,
+    "hono": 56.1,
+    "conf": 45.0,
+    "info": 47.1,
+    "anc": 68.8
+   },
+   "grand_volume_avis": {
+    "n": 181,
+    "note_moyenne": 73.08,
+    "avis": 82.3,
+    "serv": 75.7,
+    "hono": 64.8,
+    "conf": 49.4,
+    "info": 57.8,
+    "anc": 74.7
+   },
+   "societe_moins_10_ans": {
+    "n": 158,
+    "note_moyenne": 60.27,
+    "avis": 67.2,
+    "serv": 69.5,
+    "hono": 53.5,
+    "conf": 41.6,
+    "info": 49.4,
+    "anc": 27.3
+   },
+   "societe_10_ans_et_plus": {
+    "n": 365,
+    "note_moyenne": 62.25,
+    "avis": 68.2,
+    "serv": 63.7,
+    "hono": 56.0,
+    "conf": 43.2,
+    "info": 45.6,
+    "anc": 87.1
+   },
+   "reseau": {
+    "n": 70,
+    "note_moyenne": 71.61,
+    "avis": 78.2,
+    "serv": 73.6,
+    "hono": 68.9,
+    "conf": 48.8,
+    "info": 61.0,
+    "anc": 72.2
+   },
+   "independante": {
+    "n": 469,
+    "note_moyenne": 59.75,
+    "avis": 66.1,
+    "serv": 64.1,
+    "hono": 52.4,
+    "conf": 41.1,
+    "info": 44.1,
+    "anc": 67.9
+   },
+   "vente_seule": {
+    "n": 95,
+    "note_moyenne": 63.66,
+    "avis": 67.3,
+    "serv": 69.9,
+    "hono": 62.6,
+    "conf": 43.8,
+    "info": 51.7,
+    "anc": 61.8
+   },
+   "vente_et_location_ou_gestion": {
+    "n": 382,
+    "note_moyenne": 64.85,
+    "avis": 70.3,
+    "serv": 66.4,
+    "hono": 61.4,
+    "conf": 48.1,
+    "info": 52.1,
+    "anc": 70.5
+   },
+   "estimation_en_ligne": {
+    "n": 304,
+    "note_moyenne": 68.21,
+    "avis": 72.8,
+    "serv": 69.3,
+    "hono": 68.3,
+    "conf": 51.5,
+    "info": 55.0,
+    "anc": 70.7
+   },
+   "sans_estimation_en_ligne": {
+    "n": 180,
+    "note_moyenne": 57.69,
+    "avis": 64.2,
+    "serv": 63.0,
+    "hono": 48.0,
+    "conf": 39.0,
+    "info": 45.7,
+    "anc": 65.0
+   }
+  },
+  "groups_definition": {
+   "voisines_editeur": "les 5 agences classées juste au-dessus et juste en dessous de chaque agence de l’éditeur",
+   "volume": "tiers des agences selon le nombre total d’avis sur les plateformes",
+   "societe": "âge de la société d’après la date de création publiée (registre)",
+   "reseau": "site ou identifiant contenant un motif de config/networks.json (liste fixée avant les résultats)",
+   "activites": "colonne « activites » de sources-agences.csv (vente, location, gestion) telle que relevée par le site",
+   "outils_numeriques": "critère « Estimation en ligne du prix de vente » de criteres-sites.csv (non applicable : exclu)"
+  },
+  "not_testable": [],
+  "avis_non_precises": {
+   "avis_non_precises": 18341,
+   "dont_comptes": 18341,
+   "avis_comptes": 33175,
+   "part_dans_les_avis_comptes": 0.553,
+   "exclus_faute_de_profil": 0,
+   "scenario_sans_non_precises": {
+    "rangs_changes": 530,
+    "deplacement_max": 268,
+    "deplacement_median": 29.0,
+    "top10_inchanges": 7,
+    "agences_suivies": {
+     "gestion-cassini": {
+      "rang": 62,
+      "rang_officiel": 145,
+      "note": 80.57,
+      "note_officielle": 74.41
+     },
+     "immovendu": {
+      "rang": 25,
+      "rang_officiel": 29,
+      "note": 85.12,
+      "note_officielle": 85.21
+     }
+    }
+   }
+  }
+ },
+ "registre_entreprises": {
+  "rows": [
+   {
+    "agence": "aagestion",
+    "siren": "399763002",
+    "statut": "conforme",
+    "date_publiee": "1995-01-01",
+    "date_registre": "1995-01-01",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=399763002&per_page=1",
+    "sha256": "81b2288b712122331f1a3ca35931bb64cbd9372dec776d2436fdf811544c3005"
+   },
+   {
+    "agence": "abyla-bosse",
+    "siren": "400178588",
+    "statut": "conforme",
+    "date_publiee": "1995-04-01",
+    "date_registre": "1995-04-01",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=400178588&per_page=1",
+    "sha256": "78b05cd67c636777f448e14dc4927a5011ec82347d52aabf02ab57118d72d2c5"
+   },
+   {
+    "agence": "agence-auguste-immobilier",
+    "statut": "siren_non_publie"
+   },
+   {
+    "agence": "agence-clemenceau",
+    "siren": "880616420",
+    "statut": "conforme",
+    "date_publiee": "2020-01-02",
+    "date_registre": "2020-01-02",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=880616420&per_page=1",
+    "sha256": "5c8467324af08982f24fd9ab094a4ba7a4ffa8b068e184c0ff59cf4df80a24b6"
+   },
+   {
+    "agence": "agence-du-port",
+    "siren": "821286614",
+    "statut": "conforme",
+    "date_publiee": "2016-06-27",
+    "date_registre": "2016-06-27",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=821286614&per_page=1",
+    "sha256": "ccdb5f9fbfaf47ee28e99a5656202ec86730efda6df13166359744db0c2fd089"
+   },
+   {
+    "agence": "agence-immo2nice",
+    "siren": "813618659",
+    "statut": "conforme",
+    "date_publiee": "2015-09-15",
+    "date_registre": "2015-09-15",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=813618659&per_page=1",
+    "sha256": "907d61f49f161436ef933e786c3aa81f4bb65a7f606c8c81cfd70bbd2277278d"
+   },
+   {
+    "agence": "agence-immobiliere-bogalet-immobilier-nice",
+    "siren": "905371217",
+    "statut": "conforme",
+    "date_publiee": "2021-11-15",
+    "date_registre": "2021-11-15",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=905371217&per_page=1",
+    "sha256": "1bd57cd78ca09973d98184e866b94fb300e3c3672b231dfb43d8a232d97a7376"
+   },
+   {
+    "agence": "agence-immobiliere-century-21-a-cimiez-lafage",
+    "siren": "478261233",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "agence-immobiliere-century-21-maison-de-l-immobilier",
+    "siren": "349534115",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "agence-immobiliere-nice-citya-baie-des-anges",
+    "siren": "380435248",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "agence-nice-gambetta",
+    "siren": "817573181",
+    "statut": "conforme",
+    "date_publiee": "2016-01-04",
+    "date_registre": "2016-01-04",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=817573181&per_page=1",
+    "sha256": "1191aa26947f16915d760a2a082cb21122fdf2cf34b44d8428aaf87d4ffbcd0b"
+   },
+   {
+    "agence": "agence-privilege",
+    "siren": "538779729",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "agence-privilege-2",
+    "siren": "538779729",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "agence-winter-immobilier",
+    "siren": "394227128",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "agence-winter-immobilier-gioffredo",
+    "siren": "394227128",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "agency-capitol",
+    "siren": "314398512",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "agency-fabron",
+    "siren": "814646592",
+    "statut": "conforme",
+    "date_publiee": "2015-11-12",
+    "date_registre": "2015-11-12",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=814646592&per_page=1",
+    "sha256": "c662ddb927c184c92007337ad6238c5685be4e80ee902ea5a07844c4e19a8eb0"
+   },
+   {
+    "agence": "agit",
+    "siren": "442281127",
+    "statut": "conforme",
+    "date_publiee": "2002-06-01",
+    "date_registre": "2002-06-01",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=442281127&per_page=1",
+    "sha256": "ddfb23e832fce040d4f38799ad2623bbb80bfa88547836644580a460357796e3"
+   },
+   {
+    "agence": "aifel-immobilier",
+    "siren": "495165250",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "akorimmo-nice-centre",
+    "siren": "511186363",
+    "statut": "conforme",
+    "date_publiee": "2009-03-18",
+    "date_registre": "2009-03-18",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=511186363&per_page=1",
+    "sha256": "901b0d47594b083de5bb641f8a660d9723580e26e8cbf1dd6aceb5317a8bee12"
+   },
+   {
+    "agence": "akorimmo-nice-nord",
+    "siren": "511186363",
+    "statut": "conforme",
+    "date_publiee": "2009-03-18",
+    "date_registre": "2009-03-18",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=511186363&per_page=1",
+    "sha256": "901b0d47594b083de5bb641f8a660d9723580e26e8cbf1dd6aceb5317a8bee12"
+   },
+   {
+    "agence": "ang-immobilier",
+    "siren": "817573181",
+    "statut": "conforme",
+    "date_publiee": "2016-01-04",
+    "date_registre": "2016-01-04",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=817573181&per_page=1",
+    "sha256": "1191aa26947f16915d760a2a082cb21122fdf2cf34b44d8428aaf87d4ffbcd0b"
+   },
+   {
+    "agence": "antares-conseil-nathalie-mille",
+    "siren": "501778245",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "aparte-immobilier",
+    "siren": "817660897",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "arthurimmo",
+    "siren": "804806412",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "arthurimmo-com-lmi-la-maison-immobiliere",
+    "siren": "804806412",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "ashley-parker-agence-carre-d-or",
+    "siren": "443739784",
+    "statut": "conforme",
+    "date_publiee": "2002-10-14",
+    "date_registre": "2002-10-14",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=443739784&per_page=1",
+    "sha256": "e802a6bf3a4c6abd5340c5cbd1f7cdc90f471c33a16fcb900e0b14d332eb4c71"
+   },
+   {
+    "agence": "ashley-parker-agence-cimiez",
+    "siren": "443739784",
+    "statut": "conforme",
+    "date_publiee": "2002-10-14",
+    "date_registre": "2002-10-14",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=443739784&per_page=1",
+    "sha256": "e802a6bf3a4c6abd5340c5cbd1f7cdc90f471c33a16fcb900e0b14d332eb4c71"
+   },
+   {
+    "agence": "ashley-parker-agence-le-port",
+    "siren": "443739784",
+    "statut": "conforme",
+    "date_publiee": "2002-10-14",
+    "date_registre": "2002-10-14",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=443739784&per_page=1",
+    "sha256": "e802a6bf3a4c6abd5340c5cbd1f7cdc90f471c33a16fcb900e0b14d332eb4c71"
+   },
+   {
+    "agence": "ashley-parker-agence-mont-boron",
+    "siren": "443739784",
+    "statut": "conforme",
+    "date_publiee": "2002-10-14",
+    "date_registre": "2002-10-14",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=443739784&per_page=1",
+    "sha256": "e802a6bf3a4c6abd5340c5cbd1f7cdc90f471c33a16fcb900e0b14d332eb4c71"
+   },
+   {
+    "agence": "belgravia",
+    "siren": "804817666",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "bellevue-gestion",
+    "siren": "944218478",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "blue-residences",
+    "siren": "809672710",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "bomarche",
+    "siren": "394928576",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "borne-et-delaunay-valperga",
+    "siren": "971800735",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "cabinet-agir-gestion-locative-et-transaction-immobiliere",
+    "siren": "442281127",
+    "statut": "conforme",
+    "date_publiee": "2002-06-01",
+    "date_registre": "2002-06-01",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=442281127&per_page=1",
+    "sha256": "ddfb23e832fce040d4f38799ad2623bbb80bfa88547836644580a460357796e3"
+   },
+   {
+    "agence": "cabinet-amandola",
+    "siren": "422482570",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "cabinet-assalit-syndic",
+    "siren": "431430297",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "cabinet-borne-et-delaunay",
+    "siren": "971800735",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "cabinet-cordier",
+    "siren": "397422833",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "cabinet-cordier-bd-virgile-barel",
+    "siren": "397422833",
+    "statut": "conforme",
+    "date_publiee": "1994-06-17",
+    "date_registre": "1994-06-17",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=397422833&per_page=1",
+    "sha256": "d50e630428daf6d75f02b138e6c9dc7a640f2e780be6628a9a3eaabdad1e1ceb"
+   },
+   {
+    "agence": "cabinet-deger",
+    "siren": "333499986",
+    "statut": "conforme",
+    "date_publiee": "1985-09-16",
+    "date_registre": "1985-09-16",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=333499986&per_page=1",
+    "sha256": "c8c4a523a1a0294f229afe40af3da26169a6b706a9a99539f767b70f6a71fd87"
+   },
+   {
+    "agence": "cabinet-merengone-associes",
+    "siren": "533987293",
+    "statut": "conforme",
+    "date_publiee": "2011-08-01",
+    "date_registre": "2011-08-01",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=533987293&per_page=1",
+    "sha256": "94ffb9aa9ee7cc3a9fa528927681535e4936c933625e9303fc4f6ed45ba98e01"
+   },
+   {
+    "agence": "cabinet-rasori",
+    "siren": "441695657",
+    "statut": "conforme",
+    "date_publiee": "2002-04-08",
+    "date_registre": "2002-04-08",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=441695657&per_page=1",
+    "sha256": "e7b218feb0c65694f5679babd0b4b08a9feec7ba6750a2e98fa5e3aafec662ae"
+   },
+   {
+    "agence": "cabinet-reynier",
+    "siren": "339972804",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "cabinet-vogue",
+    "siren": "502612815",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "cabinet-vogue-bd-victor-hugo",
+    "siren": "502612815",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "century-21-gilles-bosse-immobilier",
+    "siren": "453784258",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "century-21-gilles-bosse-immobilier-pessicart",
+    "siren": "453784258",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "century-21-lafage-horeca-commerces",
+    "siren": "839358454",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "century-21-lafage-promenade",
+    "siren": "478261233",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "century-21-lafage-transactions",
+    "siren": "478261233",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "century-21-lafage-transactions-nice-bonaparte",
+    "siren": "478261233",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "century-21-lafage-transactions-nice-mont-boron",
+    "siren": "478261233",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "cimiez-immobilier",
+    "siren": "510085798",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "cimiez-residences-boulevard-de-cimiez",
+    "siren": "809672710",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "cimiez-residences-cap-de-croix",
+    "siren": "809672710",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "citya-dalbera-gestion",
+    "siren": "380435248",
+    "statut": "conforme",
+    "date_publiee": "1991-01-02",
+    "date_registre": "1991-01-02",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=380435248&per_page=1",
+    "sha256": "ea0d3bcbb3b3468314fc6e416e306e4dacfd1b36628d75f38ef2fe63df79ea0c"
+   },
+   {
+    "agence": "confiance-immobiliere",
+    "siren": "503449779",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "confiance-immobiliere-av-de-la-californie",
+    "siren": "503449779",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "cot-ouest-immobilier-napoleon-iii",
+    "siren": "451688949",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "cot-ouest-immobilier-nice-la-lanterne",
+    "siren": "451688949",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "cot-ouest-real-nice",
+    "siren": "451688949",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "cote-riviera-agence-massena",
+    "siren": "503698664",
+    "statut": "conforme",
+    "date_publiee": "2008-04-01",
+    "date_registre": "2008-04-01",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=503698664&per_page=1",
+    "sha256": "18ad559eadedfa75964e6030e8329a7b58d704622d0ffd1aa322da806518565e"
+   },
+   {
+    "agence": "cote-sea-immobilier",
+    "siren": "401119169",
+    "statut": "conforme",
+    "date_publiee": "1995-05-09",
+    "date_registre": "1995-05-09",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=401119169&per_page=1",
+    "sha256": "42e57096ea958e0c1236c53f86e97e0ac23a39064a2e41af8c99ca9cc4b774ed"
+   },
+   {
+    "agence": "cp-immo-massena",
+    "siren": "834288490",
+    "statut": "conforme",
+    "date_publiee": "2017-12-22",
+    "date_registre": "2017-12-22",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=834288490&per_page=1",
+    "sha256": "dc6cd816317b8f913cda6fcfaba5e97eb6070270eb8b172e6305cd85cb32ad51"
+   },
+   {
+    "agence": "de-portu-immobilier",
+    "siren": "502419377",
+    "statut": "conforme",
+    "date_publiee": "2008-01-02",
+    "date_registre": "2008-01-02",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=502419377&per_page=1",
+    "sha256": "be4bd087575eaf6ae656a4fbce8cd1b30d4a9a7cb3fb13d6b4b8e9fb0cd04aab"
+   },
+   {
+    "agence": "easy-property-fabron",
+    "siren": "510085798",
+    "statut": "conforme",
+    "date_publiee": "2008-10-01",
+    "date_registre": "2008-10-01",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=510085798&per_page=1",
+    "sha256": "5af4973907530c6c5d0d69e5705c1765a3b5d4a49de3bfb62d85a8713a8db9dd"
+   },
+   {
+    "agence": "engel-volkers-nice",
+    "siren": "808801955",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "etude-lotte-gallo",
+    "siren": "491096491",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "fit-immobilier",
+    "siren": "342698008",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "fit-immobilier-port",
+    "siren": "342698008",
+    "statut": "conforme",
+    "date_publiee": "1987-10-14",
+    "date_registre": "1987-10-14",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=342698008&per_page=1",
+    "sha256": "8d3f7febab0adcc3d23a41167951dc5b05ea52bcf6d008103fb0103451e24739"
+   },
+   {
+    "agence": "foncia-nice-est",
+    "siren": "503698664",
+    "statut": "conforme",
+    "date_publiee": "2008-04-01",
+    "date_registre": "2008-04-01",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=503698664&per_page=1",
+    "sha256": "18ad559eadedfa75964e6030e8329a7b58d704622d0ffd1aa322da806518565e"
+   },
+   {
+    "agence": "foncia-nice-ouest",
+    "siren": "503698664",
+    "statut": "conforme",
+    "date_publiee": "2008-04-01",
+    "date_registre": "2008-04-01",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=503698664&per_page=1",
+    "sha256": "18ad559eadedfa75964e6030e8329a7b58d704622d0ffd1aa322da806518565e"
+   },
+   {
+    "agence": "foncia-transaction-riviera-nice-massena",
+    "siren": "503698664",
+    "statut": "conforme",
+    "date_publiee": "2008-04-01",
+    "date_registre": "2008-04-01",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=503698664&per_page=1",
+    "sha256": "18ad559eadedfa75964e6030e8329a7b58d704622d0ffd1aa322da806518565e"
+   },
+   {
+    "agence": "france-properties-real-estate",
+    "siren": "832564470",
+    "statut": "conforme",
+    "date_publiee": "2017-11-01",
+    "date_registre": "2017-11-01",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=832564470&per_page=1",
+    "sha256": "f50587d9f0ee329fecc0ea8e28a03633b38d32b0fcfd5bf6fe94f1a04e21deeb"
+   },
+   {
+    "agence": "french-riviera-property",
+    "siren": "478261233",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "gairaut-immobilier-nice-nord",
+    "siren": "441489416",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "gecko-immobilier-nice-centre",
+    "siren": "490825791",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "gecko-immobilier-nice-port",
+    "siren": "490825791",
+    "statut": "conforme",
+    "date_publiee": "2006-06-23",
+    "date_registre": "2006-06-23",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=490825791&per_page=1",
+    "sha256": "1c7ec3ac7dfe3339a9478ac040f182aed240c6f738c3fcedf3de01a000dc273e"
+   },
+   {
+    "agence": "gestion-cassini",
+    "siren": "400877866",
+    "statut": "conforme",
+    "date_publiee": "1995-05-02",
+    "date_registre": "1995-05-02",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=400877866&per_page=1",
+    "sha256": "d7f3066399a8c776f03f0d2ae018132859c6301246326cf2d6ee510b80235a57"
+   },
+   {
+    "agence": "giletta-immobilier",
+    "siren": "432482933",
+    "statut": "conforme",
+    "date_publiee": "2000-04-27",
+    "date_registre": "2000-04-27",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=432482933&per_page=1",
+    "sha256": "fe63af0021a2173b47ed2fd6f1c4d9cd19027213b4948cf2f69af69c4acded02"
+   },
+   {
+    "agence": "grand-bleu-estate",
+    "siren": "823781760",
+    "statut": "conforme",
+    "date_publiee": "2016-11-08",
+    "date_registre": "2016-11-08",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=823781760&per_page=1",
+    "sha256": "ea73787df04e3619a964050848fd00d71d51e29dd2c480af6521b53e452598c7"
+   },
+   {
+    "agence": "groupe-nice-transactions",
+    "siren": "451454730",
+    "statut": "conforme",
+    "date_publiee": "2004-01-10",
+    "date_registre": "2004-01-10",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=451454730&per_page=1",
+    "sha256": "d41667700677e47d5c5f12c062557a737d7ff8ad5b70a8d9b1ee0569a531b217"
+   },
+   {
+    "agence": "groupe-nice-transactions-est",
+    "siren": "451454730",
+    "statut": "conforme",
+    "date_publiee": "2004-01-10",
+    "date_registre": "2004-01-10",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=451454730&per_page=1",
+    "sha256": "d41667700677e47d5c5f12c062557a737d7ff8ad5b70a8d9b1ee0569a531b217"
+   },
+   {
+    "agence": "gubernatis-immobilier-agence-immobiliere-vente-appartement-maison-vill",
+    "siren": "533987293",
+    "statut": "conforme",
+    "date_publiee": "2011-08-01",
+    "date_registre": "2011-08-01",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=533987293&per_page=1",
+    "sha256": "94ffb9aa9ee7cc3a9fa528927681535e4936c933625e9303fc4f6ed45ba98e01"
+   },
+   {
+    "agence": "home-gestion-service",
+    "siren": "415130616",
+    "statut": "conforme",
+    "date_publiee": "1998-01-07",
+    "date_registre": "1998-01-07",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=415130616&per_page=1",
+    "sha256": "75b6b2d85ca61a6f4ffea89da7ddf7df4506c5c5fd441b1705a7877fdb32e333"
+   },
+   {
+    "agence": "home-on-riviera",
+    "siren": "503310252",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "ici-info-conseil-immobilier",
+    "siren": "441695657",
+    "statut": "conforme",
+    "date_publiee": "2002-04-08",
+    "date_registre": "2002-04-08",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=441695657&per_page=1",
+    "sha256": "e7b218feb0c65694f5679babd0b4b08a9feec7ba6750a2e98fa5e3aafec662ae"
+   },
+   {
+    "agence": "immo-cp-musiciens-rue-verdi",
+    "siren": "834288490",
+    "statut": "conforme",
+    "date_publiee": "2017-12-22",
+    "date_registre": "2017-12-22",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=834288490&per_page=1",
+    "sha256": "dc6cd816317b8f913cda6fcfaba5e97eb6070270eb8b172e6305cd85cb32ad51"
+   },
+   {
+    "agence": "immo-gestion",
+    "siren": "349534115",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "immobilier2nice-maison2nice-gestion2nice",
+    "siren": "813618659",
+    "statut": "conforme",
+    "date_publiee": "2015-09-15",
+    "date_registre": "2015-09-15",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=813618659&per_page=1",
+    "sha256": "907d61f49f161436ef933e786c3aa81f4bb65a7f606c8c81cfd70bbd2277278d"
+   },
+   {
+    "agence": "immobiliere-prestige",
+    "siren": "437613045",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "immobiliere-roseland-nice-ouest",
+    "siren": "422512574",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "immovendu",
+    "siren": "400877866",
+    "statut": "conforme",
+    "date_publiee": "1995-05-02",
+    "date_registre": "1995-05-02",
+    "source_anciennete": "exception_editeur_depot_de_marque",
+    "enseigne_depuis": "2024",
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=400877866&per_page=1",
+    "sha256": "d7f3066399a8c776f03f0d2ae018132859c6301246326cf2d6ee510b80235a57"
+   },
+   {
+    "agence": "l-adresse-cec-cessole-nice-nord",
+    "siren": "350791422",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "l-adresse-cec-gestion",
+    "siren": "350791422",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "l-agence-rivoli",
+    "siren": "798374161",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "l-immobiliere-du-port",
+    "siren": "821286614",
+    "statut": "conforme",
+    "date_publiee": "2016-06-27",
+    "date_registre": "2016-06-27",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=821286614&per_page=1",
+    "sha256": "ccdb5f9fbfaf47ee28e99a5656202ec86730efda6df13166359744db0c2fd089"
+   },
+   {
+    "agence": "la-maison-orea-carre-d-or",
+    "siren": "823781760",
+    "statut": "conforme",
+    "date_publiee": "2016-11-08",
+    "date_registre": "2016-11-08",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=823781760&per_page=1",
+    "sha256": "ea73787df04e3619a964050848fd00d71d51e29dd2c480af6521b53e452598c7"
+   },
+   {
+    "agence": "la-maison-orea-felix-faure",
+    "siren": "823781760",
+    "statut": "conforme",
+    "date_publiee": "2016-11-08",
+    "date_registre": "2016-11-08",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=823781760&per_page=1",
+    "sha256": "ea73787df04e3619a964050848fd00d71d51e29dd2c480af6521b53e452598c7"
+   },
+   {
+    "agence": "la-maison-orea-nice-cimiez-riviera",
+    "siren": "823781760",
+    "statut": "conforme",
+    "date_publiee": "2016-11-08",
+    "date_registre": "2016-11-08",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=823781760&per_page=1",
+    "sha256": "ea73787df04e3619a964050848fd00d71d51e29dd2c480af6521b53e452598c7"
+   },
+   {
+    "agence": "la-maison-orea-nice-nord",
+    "siren": "823781760",
+    "statut": "conforme",
+    "date_publiee": "2016-11-08",
+    "date_registre": "2016-11-08",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=823781760&per_page=1",
+    "sha256": "ea73787df04e3619a964050848fd00d71d51e29dd2c480af6521b53e452598c7"
+   },
+   {
+    "agence": "la-maison-orea-nice-ouest",
+    "siren": "823781760",
+    "statut": "conforme",
+    "date_publiee": "2016-11-08",
+    "date_registre": "2016-11-08",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=823781760&per_page=1",
+    "sha256": "ea73787df04e3619a964050848fd00d71d51e29dd2c480af6521b53e452598c7"
+   },
+   {
+    "agence": "la-maison-orea-nice-port",
+    "siren": "823781760",
+    "statut": "conforme",
+    "date_publiee": "2016-11-08",
+    "date_registre": "2016-11-08",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=823781760&per_page=1",
+    "sha256": "ea73787df04e3619a964050848fd00d71d51e29dd2c480af6521b53e452598c7"
+   },
+   {
+    "agence": "lafayette-transactions",
+    "siren": "478261233",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "lambda-immobilier-bo-marche",
+    "siren": "394928576",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "laugier-properties",
+    "siren": "443739784",
+    "statut": "conforme",
+    "date_publiee": "2002-10-14",
+    "date_registre": "2002-10-14",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=443739784&per_page=1",
+    "sha256": "e802a6bf3a4c6abd5340c5cbd1f7cdc90f471c33a16fcb900e0b14d332eb4c71"
+   },
+   {
+    "agence": "leprince-immobilier",
+    "siren": "801820184",
+    "statut": "conforme",
+    "date_publiee": "2014-03-24",
+    "date_registre": "2014-03-24",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=801820184&per_page=1",
+    "sha256": "1c206a8c4de0e5d23dfe67a4ba4eb74cee016d2c4c8d6d15bed9ebfd68a3b741"
+   },
+   {
+    "agence": "leprince-immobilier-cimiez",
+    "siren": "801820184",
+    "statut": "conforme",
+    "date_publiee": "2014-03-24",
+    "date_registre": "2014-03-24",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=801820184&per_page=1",
+    "sha256": "1c206a8c4de0e5d23dfe67a4ba4eb74cee016d2c4c8d6d15bed9ebfd68a3b741"
+   },
+   {
+    "agence": "les-belles-terres",
+    "siren": "510085798",
+    "statut": "conforme",
+    "date_publiee": "2008-10-01",
+    "date_registre": "2008-10-01",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=510085798&per_page=1",
+    "sha256": "5af4973907530c6c5d0d69e5705c1765a3b5d4a49de3bfb62d85a8713a8db9dd"
+   },
+   {
+    "agence": "m-a-v-developpement-immobilier",
+    "siren": "500769252",
+    "statut": "conforme",
+    "date_publiee": "2007-10-15",
+    "date_registre": "2007-10-15",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=500769252&per_page=1",
+    "sha256": "a9d6b514c5e3f8b2f5afa0c650b41e235d61dc76c243528c15b6ec7ba3670025"
+   },
+   {
+    "agence": "maison-06",
+    "siren": "511186363",
+    "statut": "conforme",
+    "date_publiee": "2009-03-18",
+    "date_registre": "2009-03-18",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=511186363&per_page=1",
+    "sha256": "901b0d47594b083de5bb641f8a660d9723580e26e8cbf1dd6aceb5317a8bee12"
+   },
+   {
+    "agence": "maison-a-nice",
+    "siren": "819687401",
+    "statut": "conforme",
+    "date_publiee": "2016-04-13",
+    "date_registre": "2016-04-13",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=819687401&per_page=1",
+    "sha256": "78839a9bed74ad104403eaf4ee66b390b36e3e2d79e574a9b12aaaa71da31b38"
+   },
+   {
+    "agence": "midem-nice-ouest-immobilier",
+    "siren": "439100934",
+    "statut": "conforme",
+    "date_publiee": "2001-09-01",
+    "date_registre": "2001-09-01",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=439100934&per_page=1",
+    "sha256": "59bcb7b4650c92aad303f19353ab77152e6db3f45b4cce63d9db4782d00bfb21"
+   },
+   {
+    "agence": "miramar-immobilier",
+    "siren": "323113795",
+    "statut": "conforme",
+    "date_publiee": "1981-11-12",
+    "date_registre": "1981-11-12",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=323113795&per_page=1",
+    "sha256": "bbb0f973b3c738b835075d3ffc8726f389697816f0c985fe9e8a99f3384bf456"
+   },
+   {
+    "agence": "mon-reseau-immo",
+    "siren": "539887638",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "nice-carre-d-or",
+    "siren": "832564470",
+    "statut": "conforme",
+    "date_publiee": "2017-11-01",
+    "date_registre": "2017-11-01",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=832564470&per_page=1",
+    "sha256": "f50587d9f0ee329fecc0ea8e28a03633b38d32b0fcfd5bf6fe94f1a04e21deeb"
+   },
+   {
+    "agence": "nice-carre-d-or-immobilier",
+    "siren": "832564470",
+    "statut": "conforme",
+    "date_publiee": "2017-11-01",
+    "date_registre": "2017-11-01",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=832564470&per_page=1",
+    "sha256": "f50587d9f0ee329fecc0ea8e28a03633b38d32b0fcfd5bf6fe94f1a04e21deeb"
+   },
+   {
+    "agence": "nice-nord-immo",
+    "siren": "507939171",
+    "statut": "conforme",
+    "date_publiee": "2008-09-01",
+    "date_registre": "2008-09-01",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=507939171&per_page=1",
+    "sha256": "321e29d0a67fcaa851e09ff99b8e3b57f14b89ee4a23ddf2d7559325ce37da9b"
+   },
+   {
+    "agence": "nice-properties-massena",
+    "siren": "350499877",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "nice-properties-opera",
+    "siren": "350499877",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "nice-properties-promenade",
+    "siren": "350499877",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "norait-immobilier",
+    "siren": "808428783",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "norait-immobilier-rue-cros-de-capeu",
+    "siren": "808428783",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "omaison",
+    "siren": "819687401",
+    "statut": "conforme",
+    "date_publiee": "2016-04-13",
+    "date_registre": "2016-04-13",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=819687401&per_page=1",
+    "sha256": "78839a9bed74ad104403eaf4ee66b390b36e3e2d79e574a9b12aaaa71da31b38"
+   },
+   {
+    "agence": "optimmo",
+    "siren": "431430297",
+    "statut": "conforme",
+    "date_publiee": "2000-05-10",
+    "date_registre": "2000-05-10",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=431430297&per_page=1",
+    "sha256": "12180185487c495a6ee8ed9fe25b1e0ef0010854d5cc1c25717dd49ed55fca0d"
+   },
+   {
+    "agence": "optimmo-arson-agence-immobiliere-a-nice",
+    "siren": "431430297",
+    "statut": "conforme",
+    "date_publiee": "2000-05-10",
+    "date_registre": "2000-05-10",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=431430297&per_page=1",
+    "sha256": "12180185487c495a6ee8ed9fe25b1e0ef0010854d5cc1c25717dd49ed55fca0d"
+   },
+   {
+    "agence": "optimmo-syndic-gestion-nice-ouest",
+    "siren": "431430297",
+    "statut": "conforme",
+    "date_publiee": "2000-05-10",
+    "date_registre": "2000-05-10",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=431430297&per_page=1",
+    "sha256": "12180185487c495a6ee8ed9fe25b1e0ef0010854d5cc1c25717dd49ed55fca0d"
+   },
+   {
+    "agence": "palais-immobilier-agence-de-nice-saint-antoine-ginestiere",
+    "siren": "814646592",
+    "statut": "conforme",
+    "date_publiee": "2015-11-12",
+    "date_registre": "2015-11-12",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=814646592&per_page=1",
+    "sha256": "c662ddb927c184c92007337ad6238c5685be4e80ee902ea5a07844c4e19a8eb0"
+   },
+   {
+    "agence": "palais-immobilier-agence-du-vieux-nice",
+    "siren": "391026531",
+    "statut": "conforme",
+    "date_publiee": "1993-04-15",
+    "date_registre": "1993-04-15",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=391026531&per_page=1",
+    "sha256": "6dfab385abbebb0ae66f44463b3ab8092bdefd373ed8b0d7c93f454ce6cb615c"
+   },
+   {
+    "agence": "palais-immobilier-araucaria",
+    "siren": "814646592",
+    "statut": "conforme",
+    "date_publiee": "2015-11-12",
+    "date_registre": "2015-11-12",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=814646592&per_page=1",
+    "sha256": "c662ddb927c184c92007337ad6238c5685be4e80ee902ea5a07844c4e19a8eb0"
+   },
+   {
+    "agence": "palais-immobilier-liberation",
+    "siren": "391026531",
+    "statut": "conforme",
+    "date_publiee": "1993-04-15",
+    "date_registre": "1993-04-15",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=391026531&per_page=1",
+    "sha256": "6dfab385abbebb0ae66f44463b3ab8092bdefd373ed8b0d7c93f454ce6cb615c"
+   },
+   {
+    "agence": "palais-immobilier-prestige-agence-de-nice-port-mont-boron",
+    "siren": "814646592",
+    "statut": "conforme",
+    "date_publiee": "2015-11-12",
+    "date_registre": "2015-11-12",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=814646592&per_page=1",
+    "sha256": "c662ddb927c184c92007337ad6238c5685be4e80ee902ea5a07844c4e19a8eb0"
+   },
+   {
+    "agence": "postillon-immobilier",
+    "siren": "797669413",
+    "statut": "conforme",
+    "date_publiee": "2013-10-01",
+    "date_registre": "2013-10-01",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=797669413&per_page=1",
+    "sha256": "3dedf0a007865cb0c573fdc7cb8b948660c4573e8ab929d791439a487d0bb705"
+   },
+   {
+    "agence": "postillon-patrimoine",
+    "siren": "797669413",
+    "statut": "conforme",
+    "date_publiee": "2013-10-01",
+    "date_registre": "2013-10-01",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=797669413&per_page=1",
+    "sha256": "3dedf0a007865cb0c573fdc7cb8b948660c4573e8ab929d791439a487d0bb705"
+   },
+   {
+    "agence": "resid-immo",
+    "siren": "399834373",
+    "statut": "conforme",
+    "date_publiee": "1995-02-02",
+    "date_registre": "1995-02-02",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=399834373&per_page=1",
+    "sha256": "ee73e0175f81cc238b1abd71a3da9ee09fa8e5da3608c3e26bb0d18d396ed08b"
+   },
+   {
+    "agence": "sas-reutter-invest",
+    "siren": "984852533",
+    "statut": "conforme",
+    "date_publiee": "2024-01-24",
+    "date_registre": "2024-01-24",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=984852533&per_page=1",
+    "sha256": "64587b3794c75bacb3498e6e2d63919ee875c01b7601a3c33f728c24f2feb330"
+   },
+   {
+    "agence": "sixieme-avenue-nice-liberation",
+    "siren": "803291418",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "sixieme-avenue-nice-port",
+    "siren": "803291418",
+    "statut": "conforme",
+    "date_publiee": "2014-06-27",
+    "date_registre": "2014-06-27",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=803291418&per_page=1",
+    "sha256": "09a02af4cac9ae7e974691a96768f2b0196aff6f3f07e4b942c2e0d5f4b0b4d7"
+   },
+   {
+    "agence": "sixieme-avenue-nice-port-rue-bonaparte",
+    "siren": "803291418",
+    "statut": "conforme",
+    "date_publiee": "2014-06-27",
+    "date_registre": "2014-06-27",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=803291418&per_page=1",
+    "sha256": "09a02af4cac9ae7e974691a96768f2b0196aff6f3f07e4b942c2e0d5f4b0b4d7"
+   },
+   {
+    "agence": "square-habitat-nice",
+    "siren": "449530203",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "square-habitat-nice-republique",
+    "siren": "449530203",
+    "statut": "conforme",
+    "date_publiee": "2003-08-01",
+    "date_registre": "2003-08-01",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=449530203&per_page=1",
+    "sha256": "4ccbfaa920fa250c9a404dd404c40f5aff74c2059eb1170f4aec9fc6cbc98d82"
+   },
+   {
+    "agence": "square-habitat-transaction-nice-gambetta",
+    "siren": "449530203",
+    "statut": "conforme",
+    "date_publiee": "2003-08-01",
+    "date_registre": "2003-08-01",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=449530203&per_page=1",
+    "sha256": "4ccbfaa920fa250c9a404dd404c40f5aff74c2059eb1170f4aec9fc6cbc98d82"
+   },
+   {
+    "agence": "tetra-finance",
+    "siren": "492556436",
+    "statut": "conforme",
+    "date_publiee": "2006-10-26",
+    "date_registre": "2006-10-26",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=492556436&per_page=1",
+    "sha256": "b2272426630af00f3714d30dc0d364d880f7644f5474160d196fcb2bada1ef60"
+   },
+   {
+    "agence": "turner-consultant",
+    "siren": "487971681",
+    "statut": "conforme",
+    "date_publiee": "2006-01-02",
+    "date_registre": "2006-01-02",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=487971681&per_page=1",
+    "sha256": "6323e525574cc87c929727006d13fb467a03382b2fb208e0caf4218ab7045221"
+   },
+   {
+    "agence": "turner-international-real-estate-consulting",
+    "siren": "487971681",
+    "statut": "conforme",
+    "date_publiee": "2006-01-02",
+    "date_registre": "2006-01-02",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=487971681&per_page=1",
+    "sha256": "6323e525574cc87c929727006d13fb467a03382b2fb208e0caf4218ab7045221"
+   },
+   {
+    "agence": "viager-europe-cabinet-daubry",
+    "siren": "414535575",
+    "statut": "conforme",
+    "date_publiee": "1997-11-19",
+    "date_registre": "1997-11-19",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=414535575&per_page=1",
+    "sha256": "ad1bdf6d98c29a1d1877084d49f329ee4aae41eecad94cce53225b9aa17b6803"
+   },
+   {
+    "agence": "vincent-bosse-immobilier",
+    "siren": "823915954",
+    "statut": "conforme",
+    "date_publiee": "2016-11-23",
+    "date_registre": "2016-11-23",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=823915954&per_page=1",
+    "sha256": "7a92796335650ce44d7b4bd4ed001ebc46ca88bda5a036d43133a44b1ab3d2df"
+   },
+   {
+    "agence": "votre-agence-immo",
+    "siren": "507939171",
+    "statut": "conforme",
+    "date_publiee": "2008-09-01",
+    "date_registre": "2008-09-01",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=507939171&per_page=1",
+    "sha256": "321e29d0a67fcaa851e09ff99b8e3b57f14b89ee4a23ddf2d7559325ce37da9b"
+   },
+   {
+    "agence": "votre-agence-immo-nice-est",
+    "siren": "507939171",
+    "statut": "conforme",
+    "date_publiee": "2008-09-01",
+    "date_registre": "2008-09-01",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=507939171&per_page=1",
+    "sha256": "321e29d0a67fcaa851e09ff99b8e3b57f14b89ee4a23ddf2d7559325ce37da9b"
+   },
+   {
+    "agence": "votre-agence-immo-nice-nord",
+    "siren": "507939171",
+    "statut": "conforme",
+    "date_publiee": "2008-09-01",
+    "date_registre": "2008-09-01",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=507939171&per_page=1",
+    "sha256": "321e29d0a67fcaa851e09ff99b8e3b57f14b89ee4a23ddf2d7559325ce37da9b"
+   }
+  ],
+  "counts": {
+   "conforme": 88,
+   "siren_non_publie": 1,
+   "registre_injoignable": 63
+  },
+  "limite": "le registre donne la date de création de la société, pas celle de l’enseigne ; une enseigne récente exploitée par une société ancienne ne peut pas être détectée ainsi"
+ },
+ "baremes_relus": [
+  {
+   "agence": "aagestion",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "0",
+     "max": "67",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "0",
+     "max": "30",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "0",
+     "max": "34",
+     "date_observation": "2026-11-12"
+    }
+   ],
+   "url": "https://www.aagestion.net/docs/honoraire.pdf",
+   "utc": "2026-12-01T10:12:11+00:00",
+   "http": 200,
+   "sha256": "aa6d56a4bfbfeb03d580fc1aa7bb4068169dbca18d80895431260767a3442438",
+   "bytes": 235248,
+   "format": "pdf",
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "…00,00 Euros délivrée par Compagnie Européenne de Garanties et Cautions : CEGC R.C.S NICE : B 399 763 002 – N° SIRET : 399 763 002 000 17 APE : 703 A BARÊME DES HONORAIRES DE GESTION LOCATIVE Tarifs TTC applicables au 01/01/2026 – taux de TVA en vigueur 20% Honoraires de gestion (locations vides) en % des sommes encaissées De 1 à…",
+    "… LOCATIVE Tarifs TTC applicables au 01/01/2026 – taux de TVA en vigueur 20% Honoraires de gestion (locations vides) en % des sommes encaissées De 1 à 2 lots 9% TTC De 3 à 4 lots 8% TTC 5 lots et plus 7% TTC Honoraires de gestion (locations meublées à l’année) en % des sommes encaissées De 1 à 2 lots 10% TTC De 3 à 4 lots …",
+    "… 3 à 4 lots 8% TTC 5 lots et plus 7% TTC Honoraires de gestion (locations meublées à l’année) en % des sommes encaissées De 1 à 2 lots 10% TTC De 3 à 4 lots 9% TTC 5 lots et plus 8% TTC Honoraires de location Honoraires de réalisation des visites, de constitution du dossier locataire et de rédact ion du bail Conformément …"
+   ],
+   "texte_page": ""
+  },
+  {
+   "agence": "abyla-bosse",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème trouvé mais illisible par notre outil : 20 sur 100 (valeur fixe)",
+     "points": "20",
+     "max": "100",
+     "date_observation": "2026-11-17"
+    }
+   ],
+   "url": "https://immobiliere-abc.com/en/legals/fees",
+   "utc": "2026-12-01T10:12:12+00:00",
+   "http": 200,
+   "sha256": "4a501210dbbe4daeca84fb1b379c5905588752704a79de5480155c1fb41afe8f",
+   "bytes": 17859,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [],
+   "texte_page": ""
+  },
+  {
+   "agence": "agence-auguste-immobilier",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "0",
+     "max": "30",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-12"
+    }
+   ],
+   "url": "https://www.agence-auguste.fr/honoraires",
+   "utc": "2026-12-01T10:12:13+00:00",
+   "http": 200,
+   "sha256": "bbac303e5415ad0895fe4b5e8e6980ee486f75a2ef1941f61c743b6858684e1c",
+   "bytes": 97875,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "Honoraires | Auguste Immobilier Se connecter 0 fr en it Menu Fermer Accueil Ventes Estimation NOS BIENS VENDUS Locations Notre agence Agence immobilière à Nice Honoraires…",
+    "… Locations Notre agence Agence immobilière à Nice Honoraires Vente Type de mandat: Tous types de mandat Par exemple pour la vente : En cas d'inter-cabinet, nos honoraires ne dépasseront pas les valeurs exprimées au présent barème ainsi que la valeur indiquée sur la mandat de vente et/ou de recherche consenti par le mandant. Prix…",
+    "…- 150 000 € 8 % 151 000 € - 300 000 € 6 % > 300 000 € 5 % Terrains Type de mandat: Tous types de mandat Par exemple pour la vente : En cas d'inter-cabinet, nos honoraires ne dépasseront pas les valeurs exprimées au présent barème ainsi que la valeur indiquée sur la mandat de vente et/ou de recherche consenti par le mandant. Prix…"
+   ],
+   "texte_page": ""
+  },
+  {
+   "agence": "agence-clemenceau",
+   "page": "site",
+   "points_publies": [],
+   "url": "",
+   "status": "aucune_url_publiee"
+  },
+  {
+   "agence": "agence-immobiliere-bogalet-immobilier-nice",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-17"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-12"
+    }
+   ],
+   "url": "https://www.bogalet-immobilier.com/baremes-et-honoraires/",
+   "utc": "2026-12-01T10:12:14+00:00",
+   "http": 200,
+   "sha256": "0466fa6b5127ced76cc1c4e302666b636cf9f50f76051fd1c4ed5ce845f67501",
+   "bytes": 140473,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "Barèmes et honoraires - Bogalet immobilier Aller au contenu Nous contacter Fr | En Fr | En Nous contacter Fr | En Barèmes et honoraires Montant de la Vente Honoraires TTC De 0 € à 2…",
+    "…e 100 001 € à 500 000 € 6% avec un minimum de 7 500 € De 500 001 € à 2 000 000 € 5% De 2 000 001 € à Au delà 4 % En cas de délégation de mandat, le montant des honoraires applicables reste celui du mandat principal. Accueil Rechercher un bien À propos de nous Nos recommandations Contactez-nous Accueil Rechercher un bien À propos…",
+    "…Stephane: +(33) 07 62 12 80 21 contact@bogalet-immobilier.com Facebook Instagram © 2023 – Bogalet Immobilier – Made by Anthony Profit, kulturecom.fr Barèmes et honoraires – Mentions légales – Conditions générales d’utilisation Manage Cookie Consent Nous utilisons des cookies pour optimiser notre site web et notre service. Foncti…"
+   ],
+   "texte_page": ""
+  },
+  {
+   "agence": "agency-capitol",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "48",
+     "max": "48",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-12"
+    }
+   ],
+   "url": "https://medias.twimmopro.com/agencetwimmonet/969/969/66019b0f531c11f9b20f07f3-bareme.pdf",
+   "utc": "2026-12-01T10:12:17+00:00",
+   "http": 200,
+   "sha256": "93c290d94eda26cf5242404d69007e80f1cfebebc8007d75af06fb561d0eb7a0",
+   "bytes": 292958,
+   "format": "pdf",
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "HONORAIRES AGENCE CAPITOLE Dans le cadre d’une transaction immobilière, une agence percevra une rémunération (aussi appelée commission) basée sur un pourcentage du montan…",
+    "…sée sur un pourcentage du montant de cette transaction. En cas de signature par le vendeur d’un mandat de vente, la commission de l’Agence Capitole sera de 5 % TTC Honoraires forfaitaires concernant : - Les biens en dessous de 150 000 € ….. 7 500 € - Garages ou parkings ….. 3 000 € Cette commission est prévue à la charge …",
+    "…ssous de 150 000 € ….. 7 500 € - Garages ou parkings ….. 3 000 € Cette commission est prévue à la charge du vendeur (sauf accord entre les parties). BAREME DES HONORAIRES VALABLE POUR TOUS LES MANDATS DE VENTE SIGNÉS APRES LE 01/03/24"
+   ],
+   "texte_page": ""
+  },
+  {
+   "agence": "aifel-immobilier",
+   "page": "site",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "0",
+     "max": "67",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "0",
+     "max": "30",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "0",
+     "max": "34",
+     "date_observation": "2026-11-12"
+    }
+   ],
+   "url": "http://www.aifelimmo.com/",
+   "utc": "2026-12-01T10:12:18+00:00",
+   "http": 200,
+   "sha256": "aa8ba3df51b0f89e15daf4d941447a9c8010f1cca99d3296cf38dbf106adced3",
+   "bytes": 14512,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [],
+   "texte_page": ""
+  },
+  {
+   "agence": "antares-conseil-nathalie-mille",
+   "page": "site",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "0",
+     "max": "67",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "0",
+     "max": "30",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "0",
+     "max": "34",
+     "date_observation": "2026-11-12"
+    }
+   ],
+   "url": "http://www.antares-conseil.eu/",
+   "utc": "2026-12-01T10:12:20+00:00",
+   "http": 200,
+   "sha256": "ef246ac64fc195615cca1e588f1d24cb4fdd3c73c10e8915027d89f2dbeb23be",
+   "bytes": 94424,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [],
+   "texte_page": ""
+  },
+  {
+   "agence": "aparte-immobilier",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème trouvé mais illisible par notre outil : 20 sur 100 (valeur fixe)",
+     "points": "20",
+     "max": "100",
+     "date_observation": "2026-11-17"
+    }
+   ],
+   "url": "https://aparte-immobilier.com/en/legals/fees",
+   "utc": "2026-12-01T10:12:22+00:00",
+   "http": 200,
+   "sha256": "381e17a826388c98f12e3943376c20fe567eeba4a4d098f87e8a47586ec64caa",
+   "bytes": 33895,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [],
+   "texte_page": ""
+  },
+  {
+   "agence": "belgravia",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "48",
+     "max": "48",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-12"
+    }
+   ],
+   "url": "https://www.belgravia.fr/honoraires",
+   "utc": "2026-12-01T10:12:23+00:00",
+   "http": 200,
+   "sha256": "343374a685cbd6191738a1e77934ec111b8adf5330cc45f55a5480acb0275bba",
+   "bytes": 120258,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "Honoraires | Belgravia Se connecter 0 fr en es ru Menu Fermer VENTES LOCATIONS GESTION LOCATIVE L'AGENCE Agences immobilières à Nice et Villefranche-sur-Mer Honoraires HO…",
+    "…ATIONS GESTION LOCATIVE L'AGENCE Agences immobilières à Nice et Villefranche-sur-Mer Honoraires HONORAIRES VENTES 2025 Type de mandat: Tous types de mandat Nos honoraires sont à la charge du vendeur, sauf stipulation contraire prévue au mandat Barème des honoraires pour prestation unique : SUR IMMEUBLE D’HABITATION Jusqu’à 50 00…",
+    "…ndat Barème des honoraires pour prestation unique : SUR IMMEUBLE D’HABITATION Jusqu’à 50 000 € Forfait 5 000 € De 50.001 € à 300 000 € Au-delà de 300 001 € 6 % TTC du prix de vente 5% TTC du prix de vente AVIS DE VALEUR A partir de 250 € TTC Si le mandat est un professionnel de l'immobilier (promoteur, marchand de biens) …"
+   ],
+   "texte_page": ""
+  },
+  {
+   "agence": "bellevue-gestion",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème trouvé mais illisible par notre outil : 20 sur 100 (valeur fixe)",
+     "points": "20",
+     "max": "100",
+     "date_observation": "2026-11-17"
+    }
+   ],
+   "url": "https://bellevuegestion.com/fr/fees",
+   "utc": "2026-12-01T10:12:24+00:00",
+   "http": 200,
+   "sha256": "b748bfbf3ea1fee7b2fdff3e28654670e72f46d3b731c76b5da651be8787523e",
+   "bytes": 10292,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "Agence immobilière BELLEVUE GESTION Accueil Accueil QUI SOMMES NOUS Gérance COPROPRIÉTÉ Ventes Locations EXTRANET Contact Nos honoraires Adhérent du BELLEVUE GESTION 34 Boulevard Pierre Sola 06300 Nice France contact@bellevuegestion.com ©2026 BELLEVUE GESTION Mentions légales Honoraires d'agence…"
+   ],
+   "texte_page": ""
+  },
+  {
+   "agence": "cabinet-amandola",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-17"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-12"
+    }
+   ],
+   "url": "https://www.cabinetamandola.fr/docs/honoraires.pdf",
+   "utc": "2026-12-01T10:12:25+00:00",
+   "http": 200,
+   "sha256": "a2e6f2b60c0cd20df4ac3fd3e8c63cb951a4461d2662bf258159d85fcf96291a",
+   "bytes": 99632,
+   "format": "pdf",
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "…NTE-LOCATION : 04-93-80-44-70 Réception syndic sur rendez-vous uniquement. Mail : contact@cabinetamandola.fr TARIFICATION ANNEE 2021 PRESTATIONS TARIFICATIONS TTC (TVA 20 %) SYNDIC HONORAIRES FORFAITAIRES GESTION COURANTE JUSQU’A 10 LOTS DE 11 LOTS A 30 LOTS DE 31 LOTS A 50 LOTS AU DELA DE 50 LOTS PRESTATIONS ANNEXES ET …",
+    "…ES FORFAIT MINIMUM : 2650,00 € 250 €/LOT PRINCIPAL 240 €/LOT PRINCIPAL 220 €/LOT PRINCIPAL SUR DEMANDE ET DEVIS 1- LOCATIONS HABITATION PRISE EN CHARGE DOSSIER HONORAIRES LOCATION HABITATION honoraires afférents à la visite du preneur, à la constitution de son dossier et à la rédaction du bail : commission d’intermédiaire ETAT D…",
+    "…ABITATION honoraires afférents à la visite du preneur, à la constitution de son dossier et à la rédaction du bail : commission d’intermédiaire ETAT DES LIEUX : HONORAIRES DE GESTION (MISSIONS DEFINIES DANS LE MANDAT DE GERANCE) ASSURANCE GARANTIE LOYER PRESTATIONS PARTICULIERES : TARIF VACATION (HEURES OUVRABLES) PROCEDURE CONTE…"
+   ],
+   "texte_page": ""
+  },
+  {
+   "agence": "cabinet-deger",
+   "page": "site",
+   "points_publies": [],
+   "url": "",
+   "status": "aucune_url_publiee"
+  },
+  {
+   "agence": "cabinet-reynier",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-26"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-26"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "48",
+     "max": "48",
+     "date_observation": "2026-11-26"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-26"
+    }
+   ],
+   "url": "https://www.cabinet-reynier.com/fr/mentions-legales/honoraires",
+   "utc": "2026-12-01T10:12:26+00:00",
+   "http": 200,
+   "sha256": "8262bb5c3fd615ba90e793262aef056745c91769de82dfd96b1cd7a5c40d096b",
+   "bytes": 12616,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "…ion Expertise Estimation Notre agence Contactez-nous Accueil Acheter Louer Gestion Notre agence Contactez-nous ©2026 Cabinet Reynier Mentions légales Médiation Honoraires d'agence Changer ses préférences cookies Design by Apimo™ Ce site est protégé par reCAPTCHA et les règles de confidentialité et les conditions d'utilisation de…"
+   ],
+   "texte_page": ""
+  },
+  {
+   "agence": "century-21-lafage-horeca-commerces",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "48",
+     "max": "48",
+     "date_observation": "2026-11-17"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-12"
+    }
+   ],
+   "url": "https://www.lafage-horeca-commerces.com/fr/honoraires.cfm",
+   "utc": "2026-12-01T10:12:26+00:00",
+   "http": 200,
+   "sha256": "94c962e4e49946fe2c24213916ea7e6c9bc8ce655feb80243e42743609e9cb18",
+   "bytes": 21710,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "LAFAGE HORECA COMMERCES NICE, Spécialiste de la vente et location de commerces, locaux et bureaux Honoraires Nous contacter : 04 92 04 06 00 | Email : lafage@casaland.com Ma selection Toggle navigation Nos offres Vendre son commerce A la une Agence Transactions réalis…",
+    "…: 04 92 04 06 00 | Email : lafage@casaland.com Ma selection Toggle navigation Nos offres Vendre son commerce A la une Agence Transactions réalisées Partenaires Honoraires Contactez nous HABITATION Honoraires Honoraires transactions NOS HONORAIRES TRANSACTIONS SUR CESSION MURS COMMERCIAUX, DROIT AU BAIL ET FONDS DE COMMERCE La ré…",
+    "…S COMMERCIAUX, DROIT AU BAIL ET FONDS DE COMMERCE La rémunération du mandataire sera conforme aux barèmes officiels de l’agence, exprimés ci-après en référence TTC du prix de cession. Cette rémunération sera calculée par Tranches Cumulables du barème fixé, payable comptant par le mandant en cas d’acquisition. Inférieur à …"
+   ],
+   "texte_page": ""
+  },
+  {
+   "agence": "century-21-lafage-promenade",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-12"
+    }
+   ],
+   "url": "https://www.french-riviera-property.com/en/honoraires.cfm",
+   "utc": "2026-12-01T10:12:27+00:00",
+   "status": "echec",
+   "error": "HTTPError"
+  },
+  {
+   "agence": "cimiez-immobilier",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "48",
+     "max": "48",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-12"
+    }
+   ],
+   "url": "https://cimiez-immobilier.fr/55-nos-honoraires.htm",
+   "utc": "2026-12-01T10:12:27+00:00",
+   "http": 200,
+   "sha256": "3bae3bd637e9510eba4adbee64432beef9040890da508f51be8f945d76c69923",
+   "bytes": 14367,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "…mmobilier Vente Studio • Nice Cimiez Vente 2 Pièces • Nice Cimiez Vente 3 Pièces • Nice Cimiez Vente 4 Pièces et + • Nice Cimiez Vente Maison • Nice Cimiez NOS HONORAIRES Mentions Légales Protection des Données Copyright Gullyweb 2026"
+   ],
+   "texte_page": ""
+  },
+  {
+   "agence": "cot-ouest-immobilier-napoleon-iii",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "48",
+     "max": "48",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-12"
+    }
+   ],
+   "url": "https://medias.twimmopro.com/agencetwimmonet/308/308/6adf0ebe48154e6bff007825-bareme.pdf",
+   "utc": "2026-12-01T10:12:28+00:00",
+   "http": 200,
+   "sha256": "a83f1b082d24f9db0a00f80c75f9c88d013f7a25af6f51a26eb5fa6ad227f8de",
+   "bytes": 414490,
+   "format": "pdf",
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "Le 23 octobre 2026 HONORAIRES DE TRANSACTION Les honoraires sont la charge du vendeur, sauf stipulation contraire prévue au mandat, et sont calculés sur le prix de mise en vente du bien. Va…",
+    "…ation contraire prévue au mandat, et sont calculés sur le prix de mise en vente du bien. Valeur d’immeuble à usage d’habitation, Commercial et/ou professionnel Honoraires T.T.C Appartements, Maisons : De 0 à 79.999 € Forfait 6.000 € De 80.000€ à 199.999 € 7 % A partir de 200.000 € 6 % Locaux commerciaux et/ou professionnels Murs…",
+    "… Bâtis 10 % Parkings, Box, Garages Forfait 4.000 € Avis de valeur hors mise en vente (forfait) Rappel : un avis de valeur ne constitue pas une expertise. 360 € T.T.C HONORAIRES DE LOCATION (Les honoraires facturés au locataire respectent les plafonds prévus par la loi ALUR et le décret n°2014-890 du 1er août 2014) Prestatio…"
+   ],
+   "texte_page": ""
+  },
+  {
+   "agence": "cote-sea-immobilier",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème trouvé mais illisible par notre outil : 20 sur 100 (valeur fixe)",
+     "points": "20",
+     "max": "100",
+     "date_observation": "2026-11-17"
+    }
+   ],
+   "url": "https://cotesea.com/fr/mentions-legales/honoraires",
+   "utc": "2026-12-01T10:12:29+00:00",
+   "http": 200,
+   "sha256": "6d066ff4f36dfae01c5dfa4840a7bd65ec37acf91e8f872b7efd73dcb9624a89",
+   "bytes": 6512,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "Agence immobilière Cote Sea Immobilier Nos honoraires ©2026 Cote Sea Immobilier Mentions légales Honoraires d'agence Changer ses préférences cookies Design by Apimo™ Ce site est protégé par reCAPTCHA et les règles…"
+   ],
+   "texte_page": ""
+  },
+  {
+   "agence": "de-portu-immobilier",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-17"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-12"
+    }
+   ],
+   "url": "https://www.af-de-portu.com/bareme.pdf",
+   "utc": "2026-12-01T10:12:30+00:00",
+   "http": 200,
+   "sha256": "7043ba7233495a02f00fc05d6812622ca7f57af47e87213afa5320c999ae55cd",
+   "bytes": 92035,
+   "format": "pdf",
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "TARIF DES HONORAIRES PRINCIPAUX SYNDIC - ADMINISTRATION DE BIENS - TRANSACTION I - GERANCE DE TOUS LOCAUX Appartements – locaux commerciaux ou professionnels – viagers etc… 6 % H.T…",
+    "… I - GERANCE DE TOUS LOCAUX Appartements – locaux commerciaux ou professionnels – viagers etc… 6 % H.T. II - SYNDIC DE COPROPRIETE Pour la gestion courante les honoraires annuels sont fixés à : 200 € H.T. PAR LOT PRINCIPAL Merci de nous consulter pour une proposition personnalisée, ce tarif peut être ajusté en fonction de la cop…",
+    "…partements – villas – propriétés – cession de parts dans les sociétés immobilières – viagers (sur valeur vénale et globale de l’immeuble) Jusqu’à 50 000 - 10 % T.T.C. De 50 001 à 200 000 € - 7 % T.T.C. Au delà de 200 000 € - 6 % T.T.C. IV - VENTE D’IMMEUBLE A USAGE COMMERCIAL OU INDUSTRIEL TERRAINS FONDS DE COMMERCE Cession…"
+   ],
+   "texte_page": ""
+  },
+  {
+   "agence": "engel-volkers-nice",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "48",
+     "max": "48",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-12"
+    }
+   ],
+   "url": "https://a.storyblok.com/f/209096/x/5e17e1bd4f/bareme-honoraires-cote-d-azur.pdf",
+   "utc": "2026-12-01T10:12:31+00:00",
+   "http": 200,
+   "sha256": "1e03981760125a291db0fe4153f29684fcc3a2c14dbe3944b34ebde20d6ce933",
+   "bytes": 98538,
+   "format": "pdf",
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "HONORAIRES - BARÈME Côte d’Azur - IMMOBILIER RÉSIDENTIEL - VENTE - Plus de 200 001€ 6% TTC du prix de vente Jusqu’à 200 000€ 10% TTC du prix de vente (minimum forfait 10 …",
+    "…RÈME Côte d’Azur - IMMOBILIER RÉSIDENTIEL - VENTE - Plus de 200 001€ 6% TTC du prix de vente Jusqu’à 200 000€ 10% TTC du prix de vente (minimum forfait 10 000€ TTC) Garage et terrain 10% TTC du prix de vente (minimum forfait 5 000€ TTC) Cave Forfait 3 000€ TTC Les honoraires représentent les pourcentages et prix applicabl…",
+    "…C du prix de vente (minimum forfait 5 000€ TTC) Cave Forfait 3 000€ TTC Les honoraires représentent les pourcentages et prix applicables à nos prestations. Les honoraires sont à la charge du vendeur, sauf dispositions contraires au mandat confié à l'agence, incluant la TVA à 20%. - LOCATION - Montant HT Montant TTC A la charge P…"
+   ],
+   "texte_page": ""
+  },
+  {
+   "agence": "etude-lotte-gallo",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-17"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-12"
+    }
+   ],
+   "url": "https://etudelotte.com/en/legals/fees",
+   "utc": "2026-12-01T10:12:32+00:00",
+   "http": 200,
+   "sha256": "6d50e49329c33ca6972f420257e96e63a0b1d51c8469bdce2908d6d9f8ef4d37",
+   "bytes": 26821,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "…TE Selection Mrs. Ms. Mr. Sale Rental Apartment House Business Garage/Parking Send e-mail alert Home Sales Rentals Sell Our agencies Contact us Télécharger nos honoraires Home Sales Rentals Sell Our agencies Contact us Facebook Instagram Youtube Linkedin TikTok ©2026 ETUDE LOTTE Legal notice Agency fees Change cookies settings D…"
+   ],
+   "texte_page": ""
+  },
+  {
+   "agence": "gairaut-immobilier-nice-nord",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "48",
+     "max": "48",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-12"
+    }
+   ],
+   "url": "https://www.gairautimmobilier.com/nos-tarifs.html",
+   "utc": "2026-12-01T10:12:32+00:00",
+   "http": 200,
+   "sha256": "ed7f3c18d1b5cb6f12c3d70a9260cd366ac8a0e1cac6a378b8148d44dacdfbb7",
+   "bytes": 26628,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "… des tarifs Arrêté du 29 juin 1990 / Loi ALUR / Arrêté du 26 janvier 2022 Tarifs maximums applicables aux mandats de vente à partir du 01.02.2025 (rémunération à la charge du vendeur) ou aux mandats de recherche (rémunération à la charge de l'acquéreur). Formule « Simplicité » Formule « Confiance » Formule « Sérénité » MANDAT SIM…",
+    "…unération à la charge de l'acquéreur). Formule « Simplicité » Formule « Confiance » Formule « Sérénité » MANDAT SIMPLE MANDAT SEMI-EXCLUSIF MANDAT EXCLUSIF 6 % TTC maximum sur le prix public O sans exclusivité, il vous permet de confier l'affaire à plusieurs professionnels, tout en gardant la possibilité d'effectuer vous-…",
+    "…nt la possibilité d'effectuer vous-même la recherche d'un acheteur. La rémunération ne sera due qu'à l'agent immobilier ayant réussi à réaliser la vente. 5,5 % TTC maximum sur le prix public O vous donnez un mandat à un professionnel de l'immobilier tout en vous gardant la possibilité de vendre votre bien par vous-même. V…"
+   ],
+   "texte_page": ""
+  },
+  {
+   "agence": "gestion-cassini",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur) (gel de l'éditeur : phrase ajoutée après la lecture du 12/11/2026, comptée à la lecture de janvier 2027)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-18"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-12"
+    }
+   ],
+   "url": "https://www.gestioncassini.com/fr/mentions-legales/honoraires",
+   "utc": "2026-12-01T10:12:33+00:00",
+   "http": 200,
+   "sha256": "12877225a5f859e46eec5eebd73bcd29b935dc161a203d8b605ff182965a53b4",
+   "bytes": 168374,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "Honoraires immobiliers à Nice | Gestion Cassini Biens à louer Bien à vendre Qui est Gestion Cassini ? Nos solutions Faire gérer Louer Vendre Acheter Estimer mon bien Assu…",
+    "… Contactez-nous Blog Estimation gratuite 12 rue François Guisol — Port Nicéa, 06300 Nice 04 93 26 17 18 contact@gestioncassini.com Accueil / Mentions légales / Honoraires ★★★★★ 4,7/5 · 273 avis vérifiés · Opinion System Honoraires TVA incluse au taux de 20 % Transaction Mandat de vente Locaux à usage d’habitation ou professionne…",
+    "… · Opinion System Honoraires TVA incluse au taux de 20 % Transaction Mandat de vente Locaux à usage d’habitation ou professionnel sur le prix net vendeur 1 6 % TTC Garages et parkings sur le prix net vendeur 2 10 % TTC Terrains à bâtir sur le prix net vendeur 1 10 % TTC Locaux commerciaux sur le prix net vendeur 1 (murs) …"
+   ],
+   "texte_page": ""
+  },
+  {
+   "agence": "giletta-immobilier",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "48",
+     "max": "48",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-12"
+    }
+   ],
+   "url": "https://www.giletta-properties.com/honoraires",
+   "utc": "2026-12-01T10:12:35+00:00",
+   "http": 200,
+   "sha256": "01a1d89a8d75d16e39fe500f24c8f8b3a7169b7a5b67be4776e4968351675d1f",
+   "bytes": 129798,
+   "status": "lu",
+   "text_truncated": true,
+   "citations": [
+    "Honoraires | Giletta Immobilier Espace propriétaire fr 0 Fermer Location meublé etudiant Location meublé Location vide Location parking/garage Vente Gestion locative Se c…",
+    "… Location meublé Location vide Location parking/garage Vente Gestion locative Se connecter Espace propriétaire Extranet propriétaire / locataire Rechercher Nos honoraires Agence immobilière Nice Honoraires Honoraires à charge VENDEUR sauf stipulation contraire au mandat Type de mandat: Tous types de mandat Honoraires au 06/05/20…",
+    "…DEX 9 TVA INTRACOMMUNAUTAIRE FR91432482933 MEDIATION ANM association Nationale des médiateurs ANM Conso 62 rue Tiquetonne 75002 PARIS contact@anm-conso.com NOS HONORAIRES : VENTE ET LOCATION BAREME HONORAIRES VENTE HONORAIRES à charge VENDEUR sauf stipulation contraire au Mandat PRESTATIONS PRESTATIONS Appartements HONORAIRES TT…"
+   ],
+   "texte_page": ""
+  },
+  {
+   "agence": "groupe-nice-transactions",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "48",
+     "max": "48",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-12"
+    }
+   ],
+   "url": "https://arthurimmo-files-production.s3.fr-par.scw.cloud/public/yFGtFdwRshSfSewhCWv1YMNuBPaGVrabozShH6Bo.pdf",
+   "utc": "2026-12-01T10:12:36+00:00",
+   "http": 200,
+   "sha256": "c78e41ca421a4ea96c29e2fa19e53c9f0c0a8d42b15a22b3ec36aee63658a9a6",
+   "bytes": 282536,
+   "format": "pdf",
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "TTC 40 000 € 9% TTC 40 001 € et 70 000 € 8% TTC 70 001 € et 100 000 € 3 € TTC / m² A la charge du locataire et A la charge du bailleur 7% TTC 100 001 € et 149 000 …",
+    "… € 9% TTC 40 001 € et 70 000 € 8% TTC 70 001 € et 100 000 € 3 € TTC / m² A la charge du locataire et A la charge du bailleur 7% TTC 100 001 € et 149 000 € 10 € TTC / m² A la charge du locataire et A la charge du bailleur 6% TTC 149 001 € 200 € TTC A la charge du bailleur Avec assurance Sans assurance 10,5% TTC mensuel** 9…",
+    "… m² A la charge du locataire et A la charge du bailleur 6% TTC 149 001 € 200 € TTC A la charge du bailleur Avec assurance Sans assurance 10,5% TTC mensuel** 9% TTC mensuel nice-nord@groupenicetransactions.fr 06300 Nice Tél: 04.83.66.16.40 nice-est@groupenicetransactions.fr Honoraires transactions à la charge du vendeur* 3…"
+   ],
+   "texte_page": ""
+  },
+  {
+   "agence": "home-gestion-service",
+   "page": "site",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "0",
+     "max": "67",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "0",
+     "max": "30",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "0",
+     "max": "34",
+     "date_observation": "2026-11-12"
+    }
+   ],
+   "url": "https://homegestionservice.fr/",
+   "utc": "2026-12-01T10:12:38+00:00",
+   "http": 200,
+   "sha256": "0985a28dd8582561fb0acad894c372e3515b1454f30dfa6a046abc23e442ae9f",
+   "bytes": 373375,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "…hésitez plus. Contactez-nous Prénom & Nom Email Message 3 + 7 = Envoyer  04 93 62 84 34  info@homegestionservice.fr  27, Ave Maréchal FOCH 06000 NICE Copyright Tineesi | Mentions Légales | Politique de confidentialité Translate » Nous utilisons des cookies pour vous garantir la meilleure expérience sur notre site web.…"
+   ],
+   "texte_page": ""
+  },
+  {
+   "agence": "home-on-riviera",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "0",
+     "max": "30",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-17"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-12"
+    }
+   ],
+   "url": "https://homeonriviera.com/en/legals/fees",
+   "utc": "2026-12-01T10:12:39+00:00",
+   "http": 200,
+   "sha256": "1259de1207511ddbcb39428aee7be50796e2e283c1b44a601e3d9557c584c9fb",
+   "bytes": 16155,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [],
+   "texte_page": ""
+  },
+  {
+   "agence": "immobiliere-prestige",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-17"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "0",
+     "max": "30",
+     "date_observation": "2026-11-17"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "48",
+     "max": "48",
+     "date_observation": "2026-11-17"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-17"
+    }
+   ],
+   "url": "https://www.immobiliereprestige.com/fr/mentions-legales/honoraires",
+   "utc": "2026-12-01T10:12:40+00:00",
+   "http": 200,
+   "sha256": "85c8acf76869801beea8d8addc082702feb0561c75df1b6e25a321929c599a55",
+   "bytes": 10321,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "Agence immobilière IMMOBILIERE PRESTIGE fr français English Accueil Vente Location Biens vendus récemment Gestion Contactez-nous Honoraires Accueil Vente Location À propos Gestion ©2026 IMMOBILIERE PRESTIGE Mentions légales Honoraires d'agence Changer ses préférences cookies Design by Apimo™ Ce sit…"
+   ],
+   "texte_page": ""
+  },
+  {
+   "agence": "immobiliere-roseland-nice-ouest",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "0",
+     "max": "67",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "0",
+     "max": "30",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "0",
+     "max": "34",
+     "date_observation": "2026-11-12"
+    }
+   ],
+   "url": "https://www.immobiliereroseland.fr/i/redac/honoraires",
+   "utc": "2026-12-01T10:12:40+00:00",
+   "http": 200,
+   "sha256": "f2fa5820f4c32fdcb9866d549a4dfe8776c02231c0d1fff9e7fc566a1e964d67",
+   "bytes": 57469,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "Agence Nice Ouest fr 0 Accueil Ventes Locations Gestion Notre agence Estimation Assurance Accueil Nos Honoraires Nos honoraires Locaux commerciaux et fonds Type de mandat: Tous types de mandat Minimum de perception : 3000 € TTC Prix de vente Valeur 152 000 € 10 % > 152 00…",
+    "…nimum de perception : 3000 € TTC Prix de vente Valeur 152 000 € 10 % > 152 000 € 6 % Terrains Type de mandat: Tous types de mandat Minimum de perception 3000 € TTC Prix de vente Valeur > 10 % Locaux commerciaux et fonds Type de mandat: Tous types de mandat Minimum de perception 3000 € TTC Taux : 8 % TTC Prix de vente Vale…",
+    "…0 % Locaux commerciaux et fonds Type de mandat: Tous types de mandat Minimum de perception 3000 € TTC Taux : 8 % TTC Prix de vente Valeur > 8 % Vide et meublée Honoraires de location bailleur : 13€ ttc du m² Honoraires à la charge du locataire : honoraires de visite, constitution du dossier et rédaction du bail : 10 € TTC / m2 H…"
+   ],
+   "texte_page": ""
+  },
+  {
+   "agence": "immovendu",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur) (gel de l'éditeur : phrase ajoutée après la lecture du 12/11/2026, comptée à la lecture de janvier 2027)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-18"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-12"
+    }
+   ],
+   "url": "https://www.immo-vendu.fr/honoraires/",
+   "utc": "2026-12-01T10:12:41+00:00",
+   "http": 200,
+   "sha256": "aa68a7a7cbb05cdb05d0f88f764a8defd91d37da34072138feb46bd706a1dfd4",
+   "bytes": 122151,
+   "status": "lu",
+   "text_truncated": true,
+   "citations": [
+    "ImmoVendu | Les honoraires de l'agence immobilière à Nice Aller au contenu Vendre mon bien Acheter un bien Vendre mon bien Acheter un bien Acheter Vendre Acheter Vendre Enregistrer ma re…",
+    "…sommes nous ? Nos biens vendus Nos témoignages Notre blog Nous contacter Notre équipe vous attend pour faire de votre projet immobilier une réussite. ImmoVendu Honoraires Nos honoraires TVA incluse au taux de 20% ! Transactions Locaux à usage d'habitation ou professionnel sur le prix NET VENDEUR* 6% TTC Garages et parkings sur l…",
+    "…use au taux de 20% ! Transactions Locaux à usage d'habitation ou professionnel sur le prix NET VENDEUR* 6% TTC Garages et parkings sur le prix NET VENDEUR** 6% TTC Terrains à bâtir sur le prix NET VENDEUR* 10% TTC Locaux commerciaux sur le prix NET VENDEUR* (Mur) 10% TTC Avis de valeur VENALE 150 € TTC Rapports d'EXPERTIS…"
+   ],
+   "texte_page": ""
+  },
+  {
+   "agence": "l-agence-rivoli",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-17"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-12"
+    }
+   ],
+   "url": "https://www.lagencerivoli.fr/media/images/upload/Honoraires-2023.pdf",
+   "utc": "2026-12-01T10:12:44+00:00",
+   "status": "echec",
+   "error": "URLError"
+  },
+  {
+   "agence": "m-a-v-developpement-immobilier",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "48",
+     "max": "48",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-12"
+    }
+   ],
+   "url": "https://mav-developpement-immobilier.fr/fr/honoraires-agence-immobiliere",
+   "utc": "2026-12-01T10:12:47+00:00",
+   "http": 200,
+   "sha256": "c5ab86ea4d820b3d433ec4db82d785e3b1132df707655f0da2242bf39dae0afe",
+   "bytes": 32174,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "Honoraires de votre agence immobilière - M.A.V Développement Immobilier Sélection Madame Mademoiselle Monsieur Vente Appartement Maison Envoyer Alerte e-mail Facebook Ins…",
+    "…il Ventes 30EME AVENUE Biens vendus Notre agence Nos services Estimation Valorisation VISIBILITE OPTIMALE Rénovation Avis Clients Actualités Contactez-nous Nos honoraires : transparence et clarté pour vos projets immobiliers Navigation Accueil Notre agence Contactez-nous Contactez-nous M.A.V. Développement Immobilier 3 rue Eugèn…",
+    "…e +33 6 12 77 13 45 contact@mav-immobilier.fr Langues Suivez-nous Facebook Instagram Youtube My Business ©2026 M.A.V. Développement Immobilier Mentions légales Honoraires d'agence Changer ses préférences cookies Design by Apimo™ Ce site est protégé par reCAPTCHA et les règles de confidentialité et les conditions d'utilisation de…"
+   ],
+   "texte_page": ""
+  },
+  {
+   "agence": "midem-nice-ouest-immobilier",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "0",
+     "max": "30",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "48",
+     "max": "48",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-12"
+    }
+   ],
+   "url": "https://www.midem-immobilier.fr/honoraires",
+   "utc": "2026-12-01T10:12:47+00:00",
+   "http": 200,
+   "sha256": "64bba04f1e6bafeaf2bf4cdde8bc1780bde43b8a8d5c8fbf21d7e1d9abfb4411",
+   "bytes": 186744,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "Honoraires | Midem Immobilier Se connecter Espace Bailleur / Locataire Espace Propriétaire 0 fr Menu Accueil Vente Location Gestion Estimation Alerte e-mail Notre agence …",
+    "…NUMBERANNONCES% annonces\"> Voir les 42 annonces Réinitialiser Faites estimer votre bien par un professionnel Estimer votre bien Agence Immobilière à Nice Ouest Honoraires HONORAIRES sur VENTES Type de mandat: Tous types de mandat Nos honoraires inclus dans les annonces à la charge du VENDEUR (sauf indication contraire) ne dépass…",
+    "…valeurs exprimées au présent barème ainsi que la valeur indiquée sur le mandat de vente et/ou de recherche consenti par le mandant. En cas d'inter-agences, nos honoraires seront partagés et le cas échéant basés sur les honoraires consentis par le mandant sur délégation de mandat signée par le confrère. Prix de vente Valeur 50 00…"
+   ],
+   "texte_page": ""
+  },
+  {
+   "agence": "miramar-immobilier",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "48",
+     "max": "48",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-12"
+    }
+   ],
+   "url": "https://miramarimmo.com/honoraires-dagence/",
+   "utc": "2026-12-01T10:12:48+00:00",
+   "http": 200,
+   "sha256": "f3c143cb9add0f93d83d68838f76c397b0962465acd4b0579f7859f1919b700f",
+   "bytes": 69565,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "Honoraires d'agence - MIRAMAR REAL ESTATE Aller au contenu Acheter Vendre Estimation ESTIMER MON BIEN Accueil Acheter Locations Vendre Estimation Propriétés vendues Notre…",
+    "…timation Propriétés vendues Notre agence Nos secteurs Contact Private office Instagram Miramar real estate 7/13 Bd Franck Pilatte, 06300 Nice +33 4 93 56 66 05 HONORAIRES D’AGENCE Conformément à l’arrêté du 10 janvier 2017 relatif à l’information des consommateurs par les professionnels intervenant dans une transaction immobiliè…",
+    "…r 2017 relatif à l’information des consommateurs par les professionnels intervenant dans une transaction immobilière, nous vous informons que l’ensemble de nos honoraires sont à la charge du vendeur , sauf mention contraire précisée dans l’annonce. Ils sont calculés en pourcentage du prix de vente et comprennent l’ensemble des p…"
+   ],
+   "texte_page": ""
+  },
+  {
+   "agence": "mon-reseau-immo",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "48",
+     "max": "48",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-12"
+    }
+   ],
+   "url": "https://assets.adaptimmo.com/bareme/06007/bareme.pdf",
+   "utc": "2026-12-01T10:12:51+00:00",
+   "http": 200,
+   "sha256": "84ac399cc4eb0d6ebc66796e9a413e9f67a9240f889ff98f410606eb7d732b7e",
+   "bytes": 121063,
+   "format": "pdf",
+   "status": "contenu_insuffisant (page dynamique ?)"
+  },
+  {
+   "agence": "nice-carre-d-or-immobilier",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-17"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-17"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "48",
+     "max": "48",
+     "date_observation": "2026-11-17"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-17"
+    }
+   ],
+   "url": "https://api.apimo.pro/document_agency/13004?secret=f0fe601105",
+   "utc": "2026-12-01T10:12:52+00:00",
+   "http": 200,
+   "sha256": "48439ded90d842eb6434d6157ab8a121d35e233f6b1fdb183478a13beff684fe",
+   "bytes": 189948,
+   "format": "pdf",
+   "status": "contenu_insuffisant (page dynamique ?)"
+  },
+  {
+   "agence": "resid-immo",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "0",
+     "max": "30",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-17"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-12"
+    }
+   ],
+   "url": "https://www.residimmo.fr/honoraires",
+   "utc": "2026-12-01T10:12:54+00:00",
+   "http": 200,
+   "sha256": "7dc8f1ff49743937b68f9223923041cda99cf4a060e0c5ed61781358e5e08d25",
+   "bytes": 196433,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "Honoraires | Resid' Immo Espace propriétaire 0 fr Menu Accueil ACHETER Retour Residentiel Professionnel NOS TERRAINS LOUER Retour Residentiel Professionnel VENDRE GESTION…",
+    "…iltrer %NUMBERANNONCES% annonces\"> Voir les 25 annonces Réinitialiser Faites estimer votre bien par un professionnel Estimer votre bien Agence immobilière Nice Honoraires Villas - Appartements - Maison de village Type de mandat: Tous types de mandat Par exemple pour la vente : En cas d'inter-cabinet, nos honoraires ne dépasseron…",
+    "…eurs exprimées au présent barème ainsi que la valeur indiquée sur la mandat de vente et/ou de recherche consenti par le mandant. Par exemple pour la location : Honoraires à la charge du locataire : Honoraires de visite du preneur, constitution de son dossier et rédaction du bail : 8 €TTC du m2 en hors zone tendu et 10 € TTC du m…"
+   ],
+   "texte_page": ""
+  },
+  {
+   "agence": "sas-reutter-invest",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-17"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-12"
+    }
+   ],
+   "url": "https://api.apimo.pro/document_agency/23520?secret=5ebee85e4f",
+   "utc": "2026-12-01T10:12:55+00:00",
+   "http": 200,
+   "sha256": "dffa543ffd6aa2370868d2f631d51881c113156084c042443484e1f481b84ee2",
+   "bytes": 92526,
+   "format": "pdf",
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "HONORAIRES DE GESTION Pour la gestion courante de votre bien (meublé / nu / stationnement / locaux commerciaux et bureaux professionnels), le montant des honoraires s’élè…",
+    "…onnels), le montant des honoraires s’élève à 7 % H.T sur l’ensemble des encaissements. • Assurance Garantie des Loyers Impayés o Taux cotisation assurance : 3% TTC o Natures garanties : Loyer impayés / Dégradation immobilière / Départ prématuré • Représentation aux assemblées générales o Heures ouvrables : 50 € H.T o Hors…",
+    "…impayés / Dégradation immobilière / Départ prématuré • Représentation aux assemblées générales o Heures ouvrables : 50 € H.T o Hors heures ouvrables : 70 € H.T HONORAIRES DE LOCATION Pour tout local à usage d’habitation (vides ou meublés) : • Locataire : o Honoraires de visite, constitution du dossier, et rédaction du bail : 10 …"
+   ],
+   "texte_page": ""
+  },
+  {
+   "agence": "tetra-finance",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "48",
+     "max": "48",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-12"
+    }
+   ],
+   "url": "https://www.tetrafinance.com/mentions-legales/#nos-tarifs",
+   "utc": "2026-12-01T10:12:57+00:00",
+   "http": 200,
+   "sha256": "7412eb78f419c6ef63178e7231180595fb25eff0b6f12f6178a0adb3a670d62e",
+   "bytes": 183046,
+   "status": "lu",
+   "text_truncated": true,
+   "citations": [
+    "…traite Individuel (PERIN) Plan d’Epargne Retraite d’Entreprise Collectif (PERECO) Immobilier PÔLE IMMOBILIER Nos biens à la vente Faîtes estimer votre bien Nos honoraires immobiliers ACTUALITÉS CONTACT +33 (0) 4 93 81 24 15 Contactez-nous Cabinet de conseil en gestion de patrimoine ACCUEIL QUI SOMMES-NOUS ? Qui sommes-nous ? Nos…",
+    "…traite Individuel (PERIN) Plan d’Epargne Retraite d’Entreprise Collectif (PERECO) Immobilier PÔLE IMMOBILIER Nos biens à la vente Faîtes estimer votre bien Nos honoraires immobiliers ACTUALITÉS CONTACT Mentions légales TETRA FINANCE SARL au capital de 40 000 € 492 556 436 RCS Nice Siège social : 10 rue Delille 06000 Nice Tél : +…",
+    "…rmatique et Libertés ne sont pas respectés, vous pouvez adresser une réclamation en ligne à la CNIL ou par courrier postal. Nos tarifs Type de transaction Prix Honoraires TTC Vente > 0 € 6,00 % À la charge du vendeur sauf convention contraire précisée dans le mandat. Ces taux s’entendent TVA comprise. Ils comprennent les prestat…"
+   ],
+   "texte_page": ""
+  },
+  {
+   "agence": "viager-europe-cabinet-daubry",
+   "page": "site",
+   "points_publies": [],
+   "url": "",
+   "status": "aucune_url_publiee"
+  },
+  {
+   "agence": "vincent-bosse-immobilier",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-12"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-17"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-12"
+    }
+   ],
+   "url": "https://vbimmo.fr/uploads/websites/1967/GRILLE%20TARIFAIRE%20AGENCE.pdf",
+   "utc": "2026-12-01T10:12:59+00:00",
+   "http": 200,
+   "sha256": "8dc92facf0afdd0c1828e2ea39eb0e639d10dd8421eb3988e3ab4a6309fd5c23",
+   "bytes": 174805,
+   "format": "pdf",
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "GRILLE TARIFAIRE AGENCE TRANSACTIONS IMMOBILIERES : Pourcentages et honoraires TTC De 1 à 35.000€ 3000€ De 35001 à 150.000€ 6% Au-dessus de 150.000€ 5% EXPERTISES IMMOBILIERES : APPARTEMENT TYPE 1 et 2 PIECES 300€ 3 ET 4 PIECES 400€ 5 PIE…",
+    "…IONS VIDES ET MEUBLEES Incluant la recherche du locataire, constitution du dossier, vérification solvabilité, rédaction du bail et de l’état des lieux d’entrée A la charge du locataire 10€ par m² + 3€ par m² pour l’état des lieux A la charge du propriétaire 13€ par m² + 70€ d’honoraires commercialisation FRAIS DE GESTION PROPRIAT…",
+    "…r l’état des lieux A la charge du propriétaire 13€ par m² + 70€ d’honoraires commercialisation FRAIS DE GESTION PROPRIATAIRES ET GARANTIE DES LOYERS IMPAYES 8% TTC DU MONTANT DES SOMMES ENCAISSEES POUR LE MANDANT GLI 2,7% TTC DU MONTANT DU LOYER CHARGES COMPRISES (Contrat MMA – Loyers impayés, Frais de contentieux et proc…"
+   ],
+   "texte_page": ""
+  }
+ ],
+ "echantillon": {
+  "status": "tire",
+  "planned": {
+   "utc": "2026-12-01T06:00:00+00:00",
+   "drand_round": 34433812,
+   "rule": "premier mardi 06:00 UTC après la date du relevé"
+  },
+  "committed_snapshot": "2026-11-29",
+  "commitment": "https://github.com/thomasgestioncassini/nice-agencies-open-audit/actions/runs/46369304387",
+  "bls_reverified": true,
+  "seed": "c3b47dddcc85b5caeda114da0d3be1c979f73a776ed6e1e292c755a10097990f",
+  "rule_version": "1.0",
+  "agencies": {
+   "aagestion": "tirage_aleatoire",
+   "abyla-bosse": "tirage_aleatoire",
+   "agence-auguste-immobilier": "tirage_aleatoire",
+   "agence-clemenceau": "tirage_aleatoire",
+   "agence-du-port": "anciennete_comparable",
+   "agence-immo2nice": "anciennete_comparable",
+   "agence-immobiliere-bogalet-immobilier-nice": "tirage_aleatoire",
+   "agence-immobiliere-century-21-a-cimiez-lafage": "anciennete_comparable",
+   "agence-immobiliere-century-21-maison-de-l-immobilier": "anciennete_comparable",
+   "agence-immobiliere-nice-citya-baie-des-anges": "anciennete_comparable",
+   "agence-nice-gambetta": "anciennete_comparable",
+   "agence-privilege": "anciennete_comparable",
+   "agence-privilege-2": "anciennete_comparable",
+   "agence-winter-immobilier": "anciennete_comparable",
+   "agence-winter-immobilier-gioffredo": "anciennete_comparable",
+   "agency-capitol": "voisine_de_immovendu",
+   "agency-fabron": "anciennete_comparable",
+   "agit": "anciennete_comparable",
+   "aifel-immobilier": "tirage_aleatoire",
+   "akorimmo-nice-centre": "anciennete_comparable",
+   "akorimmo-nice-nord": "anciennete_comparable",
+   "ang-immobilier": "anciennete_comparable",
+   "antares-conseil-nathalie-mille": "tirage_aleatoire",
+   "aparte-immobilier": "voisine_de_gestion-cassini",
+   "arthurimmo": "anciennete_comparable",
+   "arthurimmo-com-lmi-la-maison-immobiliere": "anciennete_comparable",
+   "ashley-parker-agence-carre-d-or": "anciennete_comparable",
+   "ashley-parker-agence-cimiez": "anciennete_comparable",
+   "ashley-parker-agence-le-port": "anciennete_comparable",
+   "ashley-parker-agence-mont-boron": "anciennete_comparable",
+   "belgravia": "tirage_aleatoire",
+   "bellevue-gestion": "tirage_aleatoire",
+   "blue-residences": "anciennete_comparable",
+   "bomarche": "anciennete_comparable",
+   "borne-et-delaunay-valperga": "anciennete_comparable",
+   "cabinet-agir-gestion-locative-et-transaction-immobiliere": "anciennete_comparable",
+   "cabinet-amandola": "tirage_aleatoire",
+   "cabinet-assalit-syndic": "anciennete_comparable",
+   "cabinet-borne-et-delaunay": "anciennete_comparable",
+   "cabinet-cordier": "anciennete_comparable",
+   "cabinet-cordier-bd-virgile-barel": "anciennete_comparable",
+   "cabinet-deger": "tirage_aleatoire",
+   "cabinet-merengone-associes": "anciennete_comparable",
+   "cabinet-rasori": "anciennete_comparable",
+   "cabinet-reynier": "tirage_aleatoire",
+   "cabinet-vogue": "anciennete_comparable",
+   "cabinet-vogue-bd-victor-hugo": "anciennete_comparable",
+   "century-21-gilles-bosse-immobilier": "anciennete_comparable",
+   "century-21-gilles-bosse-immobilier-pessicart": "anciennete_comparable",
+   "century-21-lafage-horeca-commerces": "tirage_aleatoire",
+   "century-21-lafage-promenade": "voisine_de_gestion-cassini",
+   "century-21-lafage-transactions": "anciennete_comparable",
+   "century-21-lafage-transactions-nice-bonaparte": "anciennete_comparable",
+   "century-21-lafage-transactions-nice-mont-boron": "anciennete_comparable",
+   "cimiez-immobilier": "voisine_de_immovendu",
+   "cimiez-residences-boulevard-de-cimiez": "anciennete_comparable",
+   "cimiez-residences-cap-de-croix": "anciennete_comparable",
+   "citya-dalbera-gestion": "anciennete_comparable",
+   "confiance-immobiliere": "anciennete_comparable",
+   "confiance-immobiliere-av-de-la-californie": "anciennete_comparable",
+   "cot-ouest-immobilier-napoleon-iii": "voisine_de_immovendu",
+   "cot-ouest-immobilier-nice-la-lanterne": "anciennete_comparable",
+   "cot-ouest-real-nice": "anciennete_comparable",
+   "cote-riviera-agence-massena": "anciennete_comparable",
+   "cote-sea-immobilier": "tirage_aleatoire",
+   "cp-immo-massena": "anciennete_comparable",
+   "de-portu-immobilier": "tirage_aleatoire",
+   "easy-property-fabron": "anciennete_comparable",
+   "engel-volkers-nice": "tirage_aleatoire",
+   "etude-lotte-gallo": "voisine_de_gestion-cassini",
+   "fit-immobilier": "anciennete_comparable",
+   "fit-immobilier-port": "anciennete_comparable",
+   "foncia-nice-est": "anciennete_comparable",
+   "foncia-nice-ouest": "anciennete_comparable",
+   "foncia-transaction-riviera-nice-massena": "anciennete_comparable",
+   "france-properties-real-estate": "anciennete_comparable",
+   "french-riviera-property": "anciennete_comparable",
+   "gairaut-immobilier-nice-nord": "voisine_de_immovendu",
+   "gecko-immobilier-nice-centre": "anciennete_comparable",
+   "gecko-immobilier-nice-port": "anciennete_comparable",
+   "gestion-cassini": "editeur",
+   "giletta-immobilier": "voisine_de_immovendu",
+   "grand-bleu-estate": "anciennete_comparable",
+   "groupe-nice-transactions": "voisine_de_immovendu",
+   "groupe-nice-transactions-est": "anciennete_comparable",
+   "gubernatis-immobilier-agence-immobiliere-vente-appartement-maison-vill": "anciennete_comparable",
+   "home-gestion-service": "tirage_aleatoire",
+   "home-on-riviera": "tirage_aleatoire",
+   "ici-info-conseil-immobilier": "anciennete_comparable",
+   "immo-cp-musiciens-rue-verdi": "anciennete_comparable",
+   "immo-gestion": "anciennete_comparable",
+   "immobilier2nice-maison2nice-gestion2nice": "anciennete_comparable",
+   "immobiliere-prestige": "voisine_de_gestion-cassini",
+   "immobiliere-roseland-nice-ouest": "tirage_aleatoire",
+   "immovendu": "editeur",
+   "l-adresse-cec-cessole-nice-nord": "anciennete_comparable",
+   "l-adresse-cec-gestion": "anciennete_comparable",
+   "l-agence-rivoli": "voisine_de_gestion-cassini",
+   "l-immobiliere-du-port": "anciennete_comparable",
+   "la-maison-orea-carre-d-or": "anciennete_comparable",
+   "la-maison-orea-felix-faure": "anciennete_comparable",
+   "la-maison-orea-nice-cimiez-riviera": "anciennete_comparable",
+   "la-maison-orea-nice-nord": "anciennete_comparable",
+   "la-maison-orea-nice-ouest": "anciennete_comparable",
+   "la-maison-orea-nice-port": "anciennete_comparable",
+   "lafayette-transactions": "anciennete_comparable",
+   "lambda-immobilier-bo-marche": "anciennete_comparable",
+   "laugier-properties": "anciennete_comparable",
+   "leprince-immobilier": "anciennete_comparable",
+   "leprince-immobilier-cimiez": "anciennete_comparable",
+   "les-belles-terres": "anciennete_comparable",
+   "m-a-v-developpement-immobilier": "voisine_de_immovendu",
+   "maison-06": "anciennete_comparable",
+   "maison-a-nice": "anciennete_comparable",
+   "midem-nice-ouest-immobilier": "voisine_de_immovendu",
+   "miramar-immobilier": "voisine_de_immovendu",
+   "mon-reseau-immo": "voisine_de_gestion-cassini",
+   "nice-carre-d-or": "anciennete_comparable",
+   "nice-carre-d-or-immobilier": "voisine_de_gestion-cassini",
+   "nice-nord-immo": "anciennete_comparable",
+   "nice-properties-massena": "anciennete_comparable",
+   "nice-properties-opera": "anciennete_comparable",
+   "nice-properties-promenade": "anciennete_comparable",
+   "norait-immobilier": "anciennete_comparable",
+   "norait-immobilier-rue-cros-de-capeu": "anciennete_comparable",
+   "omaison": "anciennete_comparable",
+   "optimmo": "anciennete_comparable",
+   "optimmo-arson-agence-immobiliere-a-nice": "anciennete_comparable",
+   "optimmo-syndic-gestion-nice-ouest": "anciennete_comparable",
+   "palais-immobilier-agence-de-nice-saint-antoine-ginestiere": "anciennete_comparable",
+   "palais-immobilier-agence-du-vieux-nice": "anciennete_comparable",
+   "palais-immobilier-araucaria": "anciennete_comparable",
+   "palais-immobilier-liberation": "anciennete_comparable",
+   "palais-immobilier-prestige-agence-de-nice-port-mont-boron": "anciennete_comparable",
+   "postillon-immobilier": "anciennete_comparable",
+   "postillon-patrimoine": "anciennete_comparable",
+   "resid-immo": "voisine_de_gestion-cassini",
+   "sas-reutter-invest": "voisine_de_gestion-cassini",
+   "sixieme-avenue-nice-liberation": "anciennete_comparable",
+   "sixieme-avenue-nice-port": "anciennete_comparable",
+   "sixieme-avenue-nice-port-rue-bonaparte": "anciennete_comparable",
+   "square-habitat-nice": "anciennete_comparable",
+   "square-habitat-nice-republique": "anciennete_comparable",
+   "square-habitat-transaction-nice-gambetta": "anciennete_comparable",
+   "tetra-finance": "voisine_de_immovendu",
+   "turner-consultant": "anciennete_comparable",
+   "turner-international-real-estate-consulting": "anciennete_comparable",
+   "viager-europe-cabinet-daubry": "tirage_aleatoire",
+   "vincent-bosse-immobilier": "voisine_de_gestion-cassini",
+   "votre-agence-immo": "anciennete_comparable",
+   "votre-agence-immo-nice-est": "anciennete_comparable",
+   "votre-agence-immo-nice-nord": "anciennete_comparable"
+  },
+  "drand": {
+   "round": 34433812,
+   "url": "https://api.drand.sh/52db9ba70e0cc0f6eaf7803dd07447a1f5477735fd3f661792ba94600c84e971/public/34433812"
+  },
+  "bls_signature_verified_at_draw": true
+ },
+ "comparateur_gestion": {
+  "site": "https://meilleures-agences-immo-cotedazur.fr/gestion-locative-nice/",
+  "methode": {
+   "version": "G1.2 (comparateur gestion locative, publié le 18/11/2026)",
+   "poids": {
+    "avis": 43,
+    "serv": 16,
+    "hono": 17,
+    "conf": 11,
+    "info": 8,
+    "anc": 5
+   },
+   "texte_public": "https://meilleures-agences-immo-cotedazur.fr/methode/gestion-locative/",
+   "seuils_groupe_evaluee": {
+    "avis": 15,
+    "semestres": 3
+   }
+  },
+  "recalcul_deterministe": {
+   "status": "conforme",
+   "examined": 357,
+   "divergent": [],
+   "m_ref": 4.535,
+   "m_ref_publie": 4.535,
+   "groups": {
+    "évaluée": 16,
+    "peu évaluée": 164,
+    "données insuffisantes": 177
+   }
+  },
+  "agences_evaluees": [
+   {
+    "nom": "La Chouette Agence Immobilière",
+    "editeur": "non",
+    "groupe_publie": "évaluée",
+    "rang_publie": "1",
+    "rang_indicatif_publie": "",
+    "note_publiee": "85.27",
+    "avis": "82.2",
+    "service": "90.0",
+    "transparence": "100.0",
+    "mentions_legales": "100.0",
+    "information": "75.0",
+    "anciennete": "30.4",
+    "avis_comptes_publies": "36.00",
+    "semestres_actifs_publies": "4"
+   },
+   {
+    "nom": "Immobilière Niçoise",
+    "editeur": "non",
+    "groupe_publie": "évaluée",
+    "rang_publie": "2",
+    "rang_indicatif_publie": "",
+    "note_publiee": "83.83",
+    "avis": "82.1",
+    "service": "90.0",
+    "transparence": "100.0",
+    "mentions_legales": "81.8",
+    "information": "75.0",
+    "anciennete": "42.5",
+    "avis_comptes_publies": "60.00",
+    "semestres_actifs_publies": "4"
+   },
+   {
+    "nom": "Gestion Immobilière Tissinié",
+    "editeur": "non",
+    "groupe_publie": "évaluée",
+    "rang_publie": "3",
+    "rang_indicatif_publie": "",
+    "note_publiee": "78.49",
+    "avis": "76.2",
+    "service": "75.8",
+    "transparence": "80.0",
+    "mentions_legales": "63.6",
+    "information": "100.0",
+    "anciennete": "100.0",
+    "avis_comptes_publies": "44.00",
+    "semestres_actifs_publies": "3"
+   },
+   {
+    "nom": "CL IMMO GESTION",
+    "editeur": "non",
+    "groupe_publie": "évaluée",
+    "rang_publie": "4",
+    "rang_indicatif_publie": "",
+    "note_publiee": "78.42",
+    "avis": "76.2",
+    "service": "54.1",
+    "transparence": "100.0",
+    "mentions_legales": "100.0",
+    "information": "50.0",
+    "anciennete": "100.0",
+    "avis_comptes_publies": "37.00",
+    "semestres_actifs_publies": "4"
+   },
+   {
+    "nom": "Gestion Cassini",
+    "editeur": "oui",
+    "groupe_publie": "évaluée",
+    "rang_publie": "5",
+    "rang_indicatif_publie": "",
+    "note_publiee": "77.88",
+    "avis": "83.4",
+    "service": "69.5",
+    "transparence": "70.0",
+    "mentions_legales": "54.5",
+    "information": "100.0",
+    "anciennete": "100.0",
+    "avis_comptes_publies": "147.00",
+    "semestres_actifs_publies": "4"
+   },
+   {
+    "nom": "Immobilière Roseland Nice Ouest",
+    "editeur": "non",
+    "groupe_publie": "évaluée",
+    "rang_publie": "6",
+    "rang_indicatif_publie": "",
+    "note_publiee": "76.81",
+    "avis": "83.1",
+    "service": "79.2",
+    "transparence": "70.0",
+    "mentions_legales": "68.2",
+    "information": "50.0",
+    "anciennete": "100.0",
+    "avis_comptes_publies": "50.00",
+    "semestres_actifs_publies": "4"
+   },
+   {
+    "nom": "Agence Privilège",
+    "editeur": "non",
+    "groupe_publie": "évaluée",
+    "rang_publie": "7",
+    "rang_indicatif_publie": "",
+    "note_publiee": "76.18",
+    "avis": "94.3",
+    "service": "90.0",
+    "transparence": "50.0",
+    "mentions_legales": "45.5",
+    "information": "50.0",
+    "anciennete": "74.6",
+    "avis_comptes_publies": "91.00",
+    "semestres_actifs_publies": "6"
+   },
+   {
+    "nom": "SAFI Méditerranée",
+    "editeur": "non",
+    "groupe_publie": "évaluée",
+    "rang_publie": "8",
+    "rang_indicatif_publie": "",
+    "note_publiee": "74.06",
+    "avis": "74.5",
+    "service": "75.1",
+    "transparence": "100.0",
+    "mentions_legales": "36.4",
+    "information": "50.0",
+    "anciennete": "100.0",
+    "avis_comptes_publies": "27.00",
+    "semestres_actifs_publies": "3"
+   },
+   {
+    "nom": "BARBERA IMMOBILIER",
+    "editeur": "non",
+    "groupe_publie": "évaluée",
+    "rang_publie": "9",
+    "rang_indicatif_publie": "",
+    "note_publiee": "73.98",
+    "avis": "79.7",
+    "service": "70.7",
+    "transparence": "70.0",
+    "mentions_legales": "68.2",
+    "information": "50.0",
+    "anciennete": "100.0",
+    "avis_comptes_publies": "18.00",
+    "semestres_actifs_publies": "5"
+   },
+   {
+    "nom": "Carletta Immobilier",
+    "editeur": "non",
+    "groupe_publie": "évaluée",
+    "rang_publie": "10",
+    "rang_indicatif_publie": "",
+    "note_publiee": "73.23",
+    "avis": "83.0",
+    "service": "90.0",
+    "transparence": "55.0",
+    "mentions_legales": "45.5",
+    "information": "50.0",
+    "anciennete": "95.8",
+    "avis_comptes_publies": "22.00",
+    "semestres_actifs_publies": "5"
+   },
+   {
+    "nom": "Groupe Marshall",
+    "editeur": "non",
+    "groupe_publie": "évaluée",
+    "rang_publie": "11",
+    "rang_indicatif_publie": "",
+    "note_publiee": "73.07",
+    "avis": "75.4",
+    "service": "72.8",
+    "transparence": "100.0",
+    "mentions_legales": "27.3",
+    "information": "50.0",
+    "anciennete": "100.0",
+    "avis_comptes_publies": "28.00",
+    "semestres_actifs_publies": "3"
+   },
+   {
+    "nom": "Agence Winter Immobilier",
+    "editeur": "non",
+    "groupe_publie": "évaluée",
+    "rang_publie": "12",
+    "rang_indicatif_publie": "",
+    "note_publiee": "71.44",
+    "avis": "81.5",
+    "service": "90.0",
+    "transparence": "50.0",
+    "mentions_legales": "22.7",
+    "information": "75.0",
+    "anciennete": "100.0",
+    "avis_comptes_publies": "17.00",
+    "semestres_actifs_publies": "5"
+   },
+   {
+    "nom": "FONCIA | Agence Immobilière | Gestion Locative-Syndic-Location-Location Vacances| Nice | Rue de France",
+    "editeur": "non",
+    "groupe_publie": "évaluée",
+    "rang_publie": "13",
+    "rang_indicatif_publie": "",
+    "note_publiee": "61.53",
+    "avis": "52.6",
+    "service": "33.8",
+    "transparence": "100.0",
+    "mentions_legales": "68.2",
+    "information": "50.0",
+    "anciennete": "100.0",
+    "avis_comptes_publies": "33.00",
+    "semestres_actifs_publies": "6"
+   },
+   {
+    "nom": "Citya Dalbera Gestion",
+    "editeur": "non",
+    "groupe_publie": "évaluée",
+    "rang_publie": "14",
+    "rang_indicatif_publie": "",
+    "note_publiee": "59.02",
+    "avis": "76.3",
+    "service": "50.1",
+    "transparence": "10.0",
+    "mentions_legales": "50.0",
+    "information": "75.0",
+    "anciennete": "100.0",
+    "avis_comptes_publies": "281.00",
+    "semestres_actifs_publies": "6"
+   },
+   {
+    "nom": "Square Habitat Nice",
+    "editeur": "non",
+    "groupe_publie": "évaluée",
+    "rang_publie": "15",
+    "rang_indicatif_publie": "",
+    "note_publiee": "52.26",
+    "avis": "70.2",
+    "service": "31.4",
+    "transparence": "0.0",
+    "mentions_legales": "55.0",
+    "information": "75.0",
+    "anciennete": "100.0",
+    "avis_comptes_publies": "41.00",
+    "semestres_actifs_publies": "5"
+   },
+   {
+    "nom": "Agence Immobilière Nice - Citya Baie des Anges",
+    "editeur": "non",
+    "groupe_publie": "évaluée",
+    "rang_publie": "16",
+    "rang_indicatif_publie": "",
+    "note_publiee": "50.61",
+    "avis": "67.2",
+    "service": "28.2",
+    "transparence": "10.0",
+    "mentions_legales": "40.9",
+    "information": "75.0",
+    "anciennete": "100.0",
+    "avis_comptes_publies": "195.00",
+    "semestres_actifs_publies": "6"
+   }
+  ],
+  "agences_peu_evaluees_premieres": [
+   {
+    "nom": "MIDEM NICE OUEST IMMOBILIER",
+    "editeur": "non",
+    "groupe_publie": "peu évaluée",
+    "rang_publie": "",
+    "rang_indicatif_publie": "1",
+    "note_publiee": "83.67",
+    "avis": "79.7",
+    "service": "90.0",
+    "transparence": "100.0",
+    "mentions_legales": "81.8",
+    "information": "50.0",
+    "anciennete": "100.0",
+    "avis_comptes_publies": "10.00",
+    "semestres_actifs_publies": "2"
+   },
+   {
+    "nom": "Snc Agence du port",
+    "editeur": "non",
+    "groupe_publie": "peu évaluée",
+    "rang_publie": "",
+    "rang_indicatif_publie": "2",
+    "note_publiee": "79.41",
+    "avis": "77.3",
+    "service": "60.0",
+    "transparence": "100.0",
+    "mentions_legales": "70.0",
+    "information": "100.0",
+    "anciennete": "77.5",
+    "avis_comptes_publies": "7.00",
+    "semestres_actifs_publies": "5"
+   },
+   {
+    "nom": "Groupe Nice Transactions",
+    "editeur": "non",
+    "groupe_publie": "peu évaluée",
+    "rang_publie": "",
+    "rang_indicatif_publie": "3",
+    "note_publiee": "78.85",
+    "avis": "68.5",
+    "service": "90.0",
+    "transparence": "100.0",
+    "mentions_legales": "81.8",
+    "information": "50.0",
+    "anciennete": "100.0",
+    "avis_comptes_publies": "15.00",
+    "semestres_actifs_publies": "1"
+   },
+   {
+    "nom": "Laforêt Nice Madeleine",
+    "editeur": "non",
+    "groupe_publie": "peu évaluée",
+    "rang_publie": "",
+    "rang_indicatif_publie": "4",
+    "note_publiee": "78.31",
+    "avis": "73.5",
+    "service": "60.0",
+    "transparence": "100.0",
+    "mentions_legales": "100.0",
+    "information": "100.0",
+    "anciennete": "22.1",
+    "avis_comptes_publies": "2.00",
+    "semestres_actifs_publies": "2"
+   },
+   {
+    "nom": "Laforêt Nice Fabron",
+    "editeur": "non",
+    "groupe_publie": "peu évaluée",
+    "rang_publie": "",
+    "rang_indicatif_publie": "5",
+    "note_publiee": "76.31",
+    "avis": "70.0",
+    "service": "60.0",
+    "transparence": "100.0",
+    "mentions_legales": "100.0",
+    "information": "100.0",
+    "anciennete": "12.1",
+    "avis_comptes_publies": "3.00",
+    "semestres_actifs_publies": "2"
+   },
+   {
+    "nom": "Laforêt Nice Centre",
+    "editeur": "non",
+    "groupe_publie": "peu évaluée",
+    "rang_publie": "",
+    "rang_indicatif_publie": "6",
+    "note_publiee": "75.93",
+    "avis": "76.9",
+    "service": "90.0",
+    "transparence": "50.0",
+    "mentions_legales": "68.2",
+    "information": "100.0",
+    "anciennete": "89.2",
+    "avis_comptes_publies": "11.00",
+    "semestres_actifs_publies": "3"
+   },
+   {
+    "nom": "Immobilier2nice Maison2nice Gestion2nice",
+    "editeur": "non",
+    "groupe_publie": "peu évaluée",
+    "rang_publie": "",
+    "rang_indicatif_publie": "7",
+    "note_publiee": "75.93",
+    "avis": "74.5",
+    "service": "60.0",
+    "transparence": "100.0",
+    "mentions_legales": "77.3",
+    "information": "75.0",
+    "anciennete": "55.8",
+    "avis_comptes_publies": "5.00",
+    "semestres_actifs_publies": "4"
+   },
+   {
+    "nom": "L'ADRESSE CEC GESTION",
+    "editeur": "non",
+    "groupe_publie": "peu évaluée",
+    "rang_publie": "",
+    "rang_indicatif_publie": "8",
+    "note_publiee": "75.59",
+    "avis": "63.3",
+    "service": "58.6",
+    "transparence": "100.0",
+    "mentions_legales": "81.8",
+    "information": "100.0",
+    "anciennete": "100.0",
+    "avis_comptes_publies": "5.00",
+    "semestres_actifs_publies": "2"
+   },
+   {
+    "nom": "TERRAZZO IMMO",
+    "editeur": "non",
+    "groupe_publie": "peu évaluée",
+    "rang_publie": "",
+    "rang_indicatif_publie": "9",
+    "note_publiee": "75.27",
+    "avis": "65.8",
+    "service": "60.0",
+    "transparence": "100.0",
+    "mentions_legales": "100.0",
+    "information": "100.0",
+    "anciennete": "27.5",
+    "avis_comptes_publies": "2.00",
+    "semestres_actifs_publies": "1"
+   },
+   {
+    "nom": "BY GESTION",
+    "editeur": "non",
+    "groupe_publie": "peu évaluée",
+    "rang_publie": "",
+    "rang_indicatif_publie": "10",
+    "note_publiee": "74.12",
+    "avis": "73.5",
+    "service": "60.0",
+    "transparence": "85.0",
+    "mentions_legales": "86.4",
+    "information": "100.0",
+    "anciennete": "19.2",
+    "avis_comptes_publies": "2.00",
+    "semestres_actifs_publies": "2"
+   },
+   {
+    "nom": "Immobilière Prestige",
+    "editeur": "non",
+    "groupe_publie": "peu évaluée",
+    "rang_publie": "",
+    "rang_indicatif_publie": "11",
+    "note_publiee": "73.87",
+    "avis": "66.9",
+    "service": "60.0",
+    "transparence": "100.0",
+    "mentions_legales": "68.2",
+    "information": "75.0",
+    "anciennete": "100.0",
+    "avis_comptes_publies": "3.00",
+    "semestres_actifs_publies": "1"
+   },
+   {
+    "nom": "Orpi Immobilière GTI Nice",
+    "editeur": "non",
+    "groupe_publie": "peu évaluée",
+    "rang_publie": "",
+    "rang_indicatif_publie": "12",
+    "note_publiee": "73.74",
+    "avis": "73.8",
+    "service": "60.0",
+    "transparence": "70.0",
+    "mentions_legales": "68.2",
+    "information": "100.0",
+    "anciennete": "100.0",
+    "avis_comptes_publies": "9.00",
+    "semestres_actifs_publies": "3"
+   },
+   {
+    "nom": "Marchal Immobilier",
+    "editeur": "non",
+    "groupe_publie": "peu évaluée",
+    "rang_publie": "",
+    "rang_indicatif_publie": "13",
+    "note_publiee": "73.64",
+    "avis": "65.5",
+    "service": "65.5",
+    "transparence": "100.0",
+    "mentions_legales": "81.8",
+    "information": "50.0",
+    "anciennete": "100.0",
+    "avis_comptes_publies": "13.00",
+    "semestres_actifs_publies": "1"
+   },
+   {
+    "nom": "Elitimo, agence immobilière Nice",
+    "editeur": "non",
+    "groupe_publie": "peu évaluée",
+    "rang_publie": "",
+    "rang_indicatif_publie": "14",
+    "note_publiee": "72.76",
+    "avis": "68.6",
+    "service": "60.0",
+    "transparence": "85.0",
+    "mentions_legales": "81.8",
+    "information": "75.0",
+    "anciennete": "84.2",
+    "avis_comptes_publies": "5.00",
+    "semestres_actifs_publies": "1"
+   },
+   {
+    "nom": "Immobilière Grand Metropole",
+    "editeur": "non",
+    "groupe_publie": "peu évaluée",
+    "rang_publie": "",
+    "rang_indicatif_publie": "15",
+    "note_publiee": "72.48",
+    "avis": "76.1",
+    "service": "90.0",
+    "transparence": "70.0",
+    "mentions_legales": "59.1",
+    "information": "75.0",
+    "anciennete": "19.2",
+    "avis_comptes_publies": "10.00",
+    "semestres_actifs_publies": "4"
+   },
+   {
+    "nom": "Cabinet EXPERTA",
+    "editeur": "non",
+    "groupe_publie": "peu évaluée",
+    "rang_publie": "",
+    "rang_indicatif_publie": "16",
+    "note_publiee": "72.10",
+    "avis": "65.7",
+    "service": "60.0",
+    "transparence": "85.0",
+    "mentions_legales": "80.0",
+    "information": "75.0",
+    "anciennete": "100.0",
+    "avis_comptes_publies": "2.00",
+    "semestres_actifs_publies": "1"
+   },
+   {
+    "nom": "SAS REUTTER INVEST",
+    "editeur": "non",
+    "groupe_publie": "peu évaluée",
+    "rang_publie": "",
+    "rang_indicatif_publie": "17",
+    "note_publiee": "71.36",
+    "avis": "73.5",
+    "service": "60.0",
+    "transparence": "85.0",
+    "mentions_legales": "63.6",
+    "information": "100.0",
+    "anciennete": "14.2",
+    "avis_comptes_publies": "2.00",
+    "semestres_actifs_publies": "2"
+   },
+   {
+    "nom": "OPTIMMO",
+    "editeur": "non",
+    "groupe_publie": "peu évaluée",
+    "rang_publie": "",
+    "rang_indicatif_publie": "18",
+    "note_publiee": "71.27",
+    "avis": "58.6",
+    "service": "56.7",
+    "transparence": "100.0",
+    "mentions_legales": "81.8",
+    "information": "75.0",
+    "anciennete": "100.0",
+    "avis_comptes_publies": "4.00",
+    "semestres_actifs_publies": "1"
+   },
+   {
+    "nom": "OPTIMMO Arson - Agence immobilière à Nice",
+    "editeur": "non",
+    "groupe_publie": "peu évaluée",
+    "rang_publie": "",
+    "rang_indicatif_publie": "19",
+    "note_publiee": "70.72",
+    "avis": "56.1",
+    "service": "60.0",
+    "transparence": "100.0",
+    "mentions_legales": "81.8",
+    "information": "75.0",
+    "anciennete": "100.0",
+    "avis_comptes_publies": "1.00",
+    "semestres_actifs_publies": "0"
+   },
+   {
+    "nom": "Cabinet Rasori",
+    "editeur": "non",
+    "groupe_publie": "peu évaluée",
+    "rang_publie": "",
+    "rang_indicatif_publie": "20",
+    "note_publiee": "70.68",
+    "avis": "56.0",
+    "service": "60.0",
+    "transparence": "100.0",
+    "mentions_legales": "81.8",
+    "information": "75.0",
+    "anciennete": "100.0",
+    "avis_comptes_publies": "1.00",
+    "semestres_actifs_publies": "0"
+   }
+  ],
+  "agences_editeur": [
+   {
+    "nom": "Gestion Cassini",
+    "editeur": "oui",
+    "groupe_publie": "évaluée",
+    "rang_publie": "5",
+    "rang_indicatif_publie": "",
+    "note_publiee": "77.88",
+    "avis": "83.4",
+    "service": "69.5",
+    "transparence": "70.0",
+    "mentions_legales": "54.5",
+    "information": "100.0",
+    "anciennete": "100.0",
+    "avis_comptes_publies": "147.00",
+    "semestres_actifs_publies": "4"
+   }
+  ],
+  "limites": "Qualification des avis (bailleur ou non), dédoublonnage et lecture des sites repris tels que le site les publie ; textes des avis non publiés."
+ }
+}

@@ -2,10 +2,16 @@
 
 Tous les rapports du dépôt, du plus récent au plus ancien, y compris les rapports incomplets, en échec et les tests. Recalculé à chaque exécution ; les rapports eux-mêmes sont dans `reports/`. Ce registre n’est pas une certification du classement (docs/portee-et-limites.md).
 
-164 rapports, dont 7 audits des deux IA et 32 avec attestation Sigstore.
+170 rapports, dont 13 audits des deux IA et 38 avec attestation Sigstore.
 
 | Rapport | Ville | Type | Relevé | Méthode | Calculs | Doublons | Gestion locative | Audit IA | Attestation |
 |---|---|---|---|---|---|---|---|---|---|
+| [grasse_2026-11-29_20261201T104106Z](reports/grasse_2026-11-29_20261201T104106Z/) | Grasse | audit des deux IA | 2026-11-29 | v6 du 18/11/2026 | conforme | non vérifié | — | complet | exécution 46623784702 |
+| [menton_2026-11-29_20261201T103449Z](reports/menton_2026-11-29_20261201T103449Z/) | Menton | audit des deux IA | 2026-11-29 | v6 du 18/11/2026 | conforme | non vérifié | — | complet | exécution 46623784702 |
+| [cagnes-sur-mer_2026-11-29_20261201T102905Z](reports/cagnes-sur-mer_2026-11-29_20261201T102905Z/) | Cagnes-sur-Mer | audit des deux IA | 2026-11-29 | v6 du 18/11/2026 | conforme | non vérifié | — | complet | exécution 46623784702 |
+| [antibes_2026-11-29_20261201T102317Z](reports/antibes_2026-11-29_20261201T102317Z/) | Antibes | audit des deux IA | 2026-11-29 | v6 du 18/11/2026 | conforme | non vérifié | — | complet | exécution 46623784702 |
+| [cannes_2026-11-29_20261201T101719Z](reports/cannes_2026-11-29_20261201T101719Z/) | Cannes | audit des deux IA | 2026-11-29 | v6 du 18/11/2026 | conforme | non vérifié | — | complet | exécution 46623784702 |
+| [2026-11-29_20261201T101030Z](reports/2026-11-29_20261201T101030Z/) | Nice | audit des deux IA | 2026-11-29 | v6 du 18/11/2026 | conforme | ÉCARTS | conforme | complet | exécution 46623784702 |
 | [grasse_2026-11-29_20261130T065139Z](reports/grasse_2026-11-29_20261130T065139Z/) | Grasse | recalcul | 2026-11-29 | v6 du 18/11/2026 | conforme | non vérifié | — | — | exécution 46369304387 |
 | [menton_2026-11-29_20261130T065138Z](reports/menton_2026-11-29_20261130T065138Z/) | Menton | recalcul | 2026-11-29 | v6 du 18/11/2026 | conforme | non vérifié | — | — | exécution 46369304387 |
 | [cagnes-sur-mer_2026-11-29_20261130T065136Z](reports/cagnes-sur-mer_2026-11-29_20261130T065136Z/) | Cagnes-sur-Mer | recalcul | 2026-11-29 | v6 du 18/11/2026 | conforme | non vérifié | — | — | exécution 46369304387 |

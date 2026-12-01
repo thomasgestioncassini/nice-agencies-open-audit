@@ -1,0 +1,1925 @@
+{
+ "classement": {
+  "site": "https://meilleures-agences-immo-cotedazur.fr/menton/",
+  "ville": "Menton",
+  "date_releve": "2026-11-29",
+  "methode": {
+   "version": "v6 du 18/11/2026 (19 critères, poids par critère ; trois statuts Google pour la réponse aux avis négatifs ; niveau des honoraires, confidentialité, HTTPS et estimation en ligne non notés)",
+   "poids": {
+    "avis": 43.6,
+    "serv": 19.9,
+    "hono": 17.9,
+    "conf": 10.1,
+    "info": 4.7,
+    "anc": 3.8
+   },
+   "nombre_criteres": {
+    "avis": 3,
+    "serv": 2,
+    "hono": 4,
+    "conf": 6,
+    "info": 3,
+    "anc": 1
+   },
+   "texte_public": "https://meilleure-agence-nice.fr/methode/details/"
+  },
+  "agences_classees": 92,
+  "editeur": "SARL GESTION CASSINI",
+  "agences_editeur": [
+   "gestion-cassini",
+   "immovendu"
+  ]
+ },
+ "resultats_deterministes": {
+  "statuts": {
+   "calculs_reproduction": "conforme",
+   "texte_documentation": "complete",
+   "texte_coherence": "aucune_contradiction_repertoriee",
+   "texte_historique": "aucun_ecart_anterieur",
+   "donnees_primaires": "non_verifiees",
+   "biais": "non_evalue",
+   "dedoublonnage": "non_verifie"
+  },
+  "recalcul": {
+   "examined": 92,
+   "notes": {
+    "conforme": 92,
+    "divergente": 0,
+    "frontiere_arrondi": 0
+   },
+   "ranks_divergent": 0,
+   "m_ref": 4.47
+  },
+  "controles": [
+   {
+    "code": "V-12a",
+    "severity": "info",
+    "message": "toutes les plateformes relevées en entier dont le nombre d’avis relevés diffère, même d’un avis, du nombre affiché (les deux nombres viennent des exports du site)",
+    "agencies": [],
+    "count": 0,
+    "detail": {},
+    "sans_agregat": []
+   },
+   {
+    "code": "V-12",
+    "severity": "info",
+    "message": "nombre d’avis relevés un par un cohérent avec le nombre affiché par la plateforme pour les 91 plateformes relevées en entier (écart toléré : 10 % ou 2 avis)",
+    "agencies": [],
+    "count": 0
+   },
+   {
+    "code": "V-6",
+    "severity": "info",
+    "message": "avis déclarés doublons par le site (non vérifiable à partir des exports : les textes ne sont pas publiés)",
+    "agencies": [],
+    "count": 0,
+    "publisher_counts": {
+     "gestion-cassini": 0,
+     "immovendu": 0
+    }
+   },
+   {
+    "code": "V-7",
+    "severity": "mineur",
+    "message": "avis déclarés partagés entre k agences, mais présents sur un autre nombre de fiches dans l’export (le partage est détecté sur le texte, que l’export ne contient pas)",
+    "agencies": [
+     "immobiltrend-group-real-estate",
+     "limandat-real-estate-cap-martin"
+    ],
+    "count": 3
+   },
+   {
+    "code": "V-10",
+    "severity": "info",
+    "message": "agences exploitées par une même société (même SIREN) : même date d’ancienneté",
+    "agencies": [
+     "agence-edouard-vii-gestion-locative",
+     "agence-edouard-vii-roquebrune-cap-martin",
+     "agence-giotto-menton-immobilier-et-nautique",
+     "agence-immobiliere-century-21-moliere-menton",
+     "agence-immobiliere-century-21-moliere-roquebrune-cap-martin",
+     "agence-immobiliere-edouard-vii-menton",
+     "agence-immobiliere-laforet-menton",
+     "agence-immobiliere-laforet-menton-pieta",
+     "agence-les-palmiers",
+     "agence-pinci",
+     "ap-riviera-properties",
+     "cap-brune",
+     "destination-riviera",
+     "giotto-immobilier-menton-centre",
+     "l-so-immobilier-cote-dazur",
+     "l-so-immobilier-transactions-cote-d-azur",
+     "locationgestion",
+     "menton-riviera",
+     "orpi-victoria-transac-estate",
+     "societe-de-gestion-immobiliere-de-menton",
+     "sogim-p-martin",
+     "top-loisirs",
+     "victoria-transac-immobilier-roquebrune-cap-martin"
+    ],
+    "count": 10,
+    "groups": {
+     "435117460": [
+      "agence-immobiliere-laforet-menton",
+      "agence-immobiliere-laforet-menton-pieta",
+      "locationgestion"
+     ],
+     "389589870": [
+      "giotto-immobilier-menton-centre",
+      "agence-giotto-menton-immobilier-et-nautique"
+     ],
+     "451025886": [
+      "agence-immobiliere-century-21-moliere-menton",
+      "agence-immobiliere-century-21-moliere-roquebrune-cap-martin"
+     ],
+     "913510210": [
+      "l-so-immobilier-transactions-cote-d-azur",
+      "l-so-immobilier-cote-dazur"
+     ],
+     "789942018": [
+      "agence-immobiliere-edouard-vii-menton",
+      "agence-edouard-vii-gestion-locative",
+      "agence-edouard-vii-roquebrune-cap-martin"
+     ],
+     "498824432": [
+      "agence-pinci",
+      "menton-riviera"
+     ],
+     "380942102": [
+      "sogim-p-martin",
+      "societe-de-gestion-immobiliere-de-menton"
+     ],
+     "317144954": [
+      "victoria-transac-immobilier-roquebrune-cap-martin",
+      "orpi-victoria-transac-estate"
+     ],
+     "833676125": [
+      "destination-riviera",
+      "ap-riviera-properties"
+     ],
+     "353944242": [
+      "agence-les-palmiers",
+      "cap-brune",
+      "top-loisirs"
+     ]
+    }
+   },
+   {
+    "code": "V-10b",
+    "severity": "info",
+    "message": "date de lancement d’enseigne relevée pour seulement 0 agence(s) sur 92 : la comparaison « enseigne récente, société ancienne » ne peut pas être faite pour les concurrentes à partir des exports",
+    "agencies": [],
+    "count": 0,
+    "brands": {}
+   },
+   {
+    "code": "V-10c",
+    "severity": "info",
+    "message": "ancienneté saisie à la main (rachat déclaré prouvé)",
+    "agencies": [],
+    "count": 0
+   },
+   {
+    "code": "V-10e",
+    "severity": "info",
+    "message": "ancienneté fixée par une exception déclarée par l’éditeur (publiée dans la méthode ; à vérifier : elle doit être défavorable à l’agence concernée)",
+    "agencies": [],
+    "count": 0,
+    "sources": {}
+   },
+   {
+    "code": "V-10f",
+    "severity": "info",
+    "message": "sociétés partagées dont les agences ont des dates d’ancienneté différentes (expliquées par une saisie manuelle ou une exception déclarée, sauf mention contraire)",
+    "agencies": [],
+    "count": 0,
+    "groups": {},
+    "sans_explication": []
+   },
+   {
+    "code": "V-10d",
+    "severity": "info",
+    "message": "date de création de la société non relevée (valeur neutre 50)",
+    "agencies": [
+     "amiral-agence-immobilier",
+     "cote-sun-immobilier",
+     "europ-agence",
+     "heritage-properties-investment",
+     "jabuy-estate-agents",
+     "riviera-dream"
+    ],
+    "count": 6
+   },
+   {
+    "code": "V-15a",
+    "severity": "info",
+    "message": "critères dont l’identifiant de lecture n’a pas d’entrée au journal des lectures pour cette agence",
+    "agencies": [],
+    "count": 0
+   },
+   {
+    "code": "V-15b",
+    "severity": "info",
+    "message": "relectures absentes du registre des relectures exceptionnelles, ou sans motif",
+    "agencies": [],
+    "count": 0
+   },
+   {
+    "code": "V-15c",
+    "severity": "info",
+    "message": "relectures inscrites au registre après coup",
+    "agencies": [],
+    "count": 0
+   },
+   {
+    "code": "V-15d",
+    "severity": "info",
+    "message": "lectures sans heure ou sans empreinte du texte lu",
+    "agencies": [],
+    "count": 0,
+    "per_reading": {}
+   },
+   {
+    "code": "V-15e",
+    "severity": "info",
+    "message": "relectures annoncées pour toutes les agences mais ne couvrant pas toutes les agences classées ayant un site",
+    "agencies": [],
+    "count": 0,
+    "per_reading": {},
+    "publisher_missing": {}
+   },
+   {
+    "code": "V-13a",
+    "severity": "info",
+    "message": "avis apparus depuis le relevé précédent avec une date antérieure de plus d’un mois, sur une plateforme déjà relevée en entier",
+    "agencies": [],
+    "count": 0,
+    "per_agency": {},
+    "publisher_counts": {
+     "gestion-cassini": 0,
+     "immovendu": 0
+    }
+   },
+   {
+    "code": "V-13b",
+    "severity": "info",
+    "message": "avis disparus depuis le relevé précédent, chez des agences toujours classées",
+    "agencies": [],
+    "count": 0,
+    "per_agency": {},
+    "publisher_counts": {
+     "gestion-cassini": 0,
+     "immovendu": 0
+    }
+   },
+   {
+    "code": "V-13e",
+    "severity": "info",
+    "message": "agences retirées du classement depuis le relevé précédent (leurs avis sortent avec elles)",
+    "agencies": [],
+    "count": 0,
+    "per_agency": {},
+    "publisher_counts": {
+     "gestion-cassini": 0,
+     "immovendu": 0
+    }
+   },
+   {
+    "code": "V-13d",
+    "severity": "info",
+    "message": "avis déjà relevés dont la note, le profil, le problème signalé ou les drapeaux de comptage ont changé depuis le relevé précédent",
+    "agencies": [],
+    "count": 0,
+    "per_agency": {},
+    "fields": {},
+    "publisher_counts": {
+     "gestion-cassini": 0,
+     "immovendu": 0
+    }
+   }
+  ],
+  "regles_appliquees_absentes_ou_contraires_au_texte": [
+   {
+    "id": "I-1",
+    "title": "Plateformes non relevées avis par avis",
+    "rule": "Quand une plateforme n'a pas été relevée en entier, ses avis comptent par sa note globale, chacun avec le poids fixe 0,5 (celui d'un avis de 3 ans), sans profil ni date.",
+    "text_gap": "Le texte ne décrit pas ce cas.",
+    "source": "avis.py : score(), AGG_AGE",
+    "kind": "non_documente",
+    "documented_by": "compte par sa note globale"
+   },
+   {
+    "id": "I-2",
+    "title": "Moyenne de Nice",
+    "rule": "Moyenne simple, sur toutes les agences listées dans agregats-plateformes.csv (classées ou non), de la note moyenne de chaque agence ; arrondie au millième (4,453 au 15/11/2026).",
+    "text_gap": "Le texte dit seulement « la moyenne de Nice ».",
+    "source": "build.py : _avis.M_REF",
+    "kind": "non_documente",
+    "documented_by": "moyenne simple des notes moyennes de toutes les agences"
+   },
+   {
+    "id": "I-3",
+    "title": "Fenêtre de la régularité",
+    "rule": "Les 12 derniers mois calendaires, mois du relevé compris.",
+    "text_gap": "Le texte dit « les 12 derniers mois ».",
+    "source": "avis.py : months_back()",
+    "kind": "precision",
+    "documented_by": "12 derniers mois calendaires"
+   },
+   {
+    "id": "I-4",
+    "title": "Dénominateur de la régularité",
+    "rule": "Nombre de mois actifs divisé par le nombre d'avis de vente ou d'achat des 12 derniers mois, borné entre 3 et 12. Ce nombre compte les doublons entre plateformes et les plateformes incomplètes.",
+    "text_gap": "Le texte annonce que les doublons sont retirés ; ils ne le sont pas pour ce sous-critère.",
+    "source": "avis.py : score(), variable rec",
+    "kind": "contradiction",
+    "text_quote": "« Doublons retirés : un même avis publié sur plusieurs plateformes ne compte qu'une fois. » (section 3, règles de comptage du pilier Avis)",
+    "text_variant": "régularité calculée sur les avis retenus, doublons retirés",
+    "documented_by": "La régularité, qui mesure l'étalement dans le temps, les compte tous",
+    "contradicted_by": [
+     "ne compte qu'une fois."
+    ]
+   },
+   {
+    "id": "I-5",
+    "title": "Âge d'un avis",
+    "rule": "Âge en mois de 30,44 jours ; le poids est divisé par deux tous les 36 mois, de façon continue.",
+    "text_gap": "Le texte dit « il perd la moitié de son poids après 3 ans », sans préciser la forme continue.",
+    "source": "avis.py : age_weight()",
+    "kind": "precision",
+    "documented_by": "mois de 30,44 jours"
+   },
+   {
+    "id": "I-6",
+    "title": "Régularité non vérifiable",
+    "rule": "Si aucun avis n'a été relevé un par un, la régularité est retirée et son poids (15 %) est réparti sur la qualité et le volume.",
+    "text_gap": "Le texte affirme qu'« il n'y a plus de redistribution du poids d'un pilier manquant » ; ici c'est un sous-critère dont le poids est redistribué.",
+    "source": "avis.py : score(), variable total",
+    "kind": "ambiguite",
+    "text_quote": "« Il n'y a plus de redistribution du poids d'un pilier manquant. » (section 10) — le texte parle d'un pilier ; ici, c'est un sous-critère.",
+    "text_variant": "régularité non relevée = valeur neutre 50, sans redistribution",
+    "documented_by": "sont reportés sur la qualité et le volume",
+    "contradicted_by": [
+     "information manque. 11. Contrôles"
+    ]
+   },
+   {
+    "id": "I-7",
+    "title": "Arrondis",
+    "rule": "Chaque sous-critère et chaque pilier sont arrondis au dixième ; la note est calculée à partir des piliers arrondis, puis arrondie au centième.",
+    "text_gap": "Le texte dit que les agences sont « rangées selon leur note exacte » : la note qui sert au rang est en réalité arrondie au centième.",
+    "source": "build.py : r['t'] ; avis.py, service.py : round(…, 1)",
+    "kind": "contradiction",
+    "text_quote": "« Les agences sont rangées selon leur note exacte. » (section 9)",
+    "text_variant": "aucun arrondi intermédiaire ; rang selon la note non arrondie",
+    "documented_by": "puis arrondie au centième",
+    "contradicted_by": [
+     "selon leur note exacte"
+    ]
+   },
+   {
+    "id": "I-8",
+    "title": "Réponses aux avis négatifs",
+    "rule": "Avis Google de vente ou d'achat à 3 étoiles ou moins, doublons compris, dont la présence ou l'absence de réponse a été relevée.",
+    "text_gap": "Le texte ne précise ni le périmètre exact ni le traitement des avis dont la réponse n'est pas relevée.",
+    "source": "service.py : reply_part()",
+    "kind": "non_documente",
+    "documented_by": "parmi ceux dont la présence d'une réponse a été relevée"
+   },
+   {
+    "id": "I-9",
+    "title": "Problèmes signalés",
+    "rule": "Part des avis uniques (doublons retirés) dont le texte a été lu par l'IA.",
+    "text_gap": "Conforme au texte.",
+    "source": "service.py : text_part()",
+    "kind": "precision"
+   },
+   {
+    "id": "I-10",
+    "title": "Ancienneté",
+    "rule": "Années et mois écoulés depuis la date de création (le jour est ignoré ; juin si le mois est inconnu), divisés par 20, × 100, arrondis au dixième.",
+    "text_gap": "Le texte dit « de 0 à 20 ans, proportionnel ».",
+    "source": "build.py : anc_points()",
+    "kind": "non_documente",
+    "documented_by": "le jour étant ignoré"
+   },
+   {
+    "id": "I-11",
+    "title": "Départage des égalités",
+    "rule": "À note égale (au centième), passe devant l'agence qui a le plus d'avis au total sur les plateformes, avis de locataires, de bailleurs et de syndic compris ; puis l'ordre interne de la base.",
+    "text_gap": "Le texte dit « celle qui a le plus d'avis », sans préciser lesquels. L'auditeur utilise l'identifiant stable en dernier recours.",
+    "source": "build.py : order()",
+    "kind": "ambiguite",
+    "text_quote": "« À note égale, celle qui a le plus d'avis passe devant. » (section 9) — sans dire lesquels.",
+    "text_variant": "départage par le nombre d'avis comptés (vente et achat)",
+    "documented_by": "tous profils d'auteurs confondus",
+    "contradicted_by": [
+     "celle qui a le plus d'avis passe devant"
+    ]
+   },
+   {
+    "id": "I-12",
+    "title": "Ordre des opérations de l'ancienneté",
+    "rule": "Années ÷ 20 × 100 (et non 100 × années ÷ 20) : l'ordre décide du dernier chiffre pour 2 agences dont la valeur tombe exactement sur une demi-unité d'arrondi.",
+    "text_gap": "Sans effet de fond (0,1 point d'ancienneté, soit 0,005 point de note).",
+    "source": "build.py : anc_points()",
+    "kind": "precision"
+   },
+   {
+    "id": "I-13",
+    "title": "Reconnaissance des doublons et des avis partagés",
+    "rule": "Deux avis de plateformes différentes sont un même avis s'ils comptent chacun au moins 5 mots (de plus de 2 lettres) et que leurs mots communs représentent au moins 70 % de leurs mots réunis, ou 90 % des mots du plus court ; sinon (avis sans texte), s'ils ont la même note à un demi-point près, le même prénom d'auteur, des initiales compatibles et des dates à 45 jours au plus. La copie conservée est celle d'Opinion System, puis d'Immodvisor, puis de Google. Un avis est partagé entre agences quand les 120 premiers caractères de son texte (s'il en compte au moins 60) se retrouvent sur les fiches de plusieurs agences classées.",
+    "text_gap": "Le texte annonce le retrait des doublons et le partage des avis entre agences, sans dire comment un doublon est reconnu.",
+    "source": "avis.py : same_review(), unique_reviews(), text_key() ; build.py : SHARED",
+    "kind": "non_documente",
+    "documented_by": "au moins 70 % de mots communs"
+   },
+   {
+    "id": "I-14",
+    "title": "Méthode v6 : pilier calculé comme moyenne de ses critères pondérée par leurs poids dans la note",
+    "rule": "Pilier Avis = (30,1 × qualité + 7,6 × volume + 5,9 × régularité) ÷ 43,6 ; pilier Service = (4,8 × réponses + 15,1 × problèmes) ÷ 19,9, ou les seuls problèmes quand le critère « réponse » est retiré ; arrondi au dixième. Calculer avec des parts arrondies (0,690…) au lieu des poids change le dixième d'une agence sur 545 au relevé du 17/11/2026 (frontière d'arrondi).",
+    "text_gap": "Le texte donne le poids de chaque critère dans la note (tableaux des sections 3 et 4), sans écrire la formule du pilier.",
+    "source": "avis.py : score() ; service.py (méthode v6)",
+    "kind": "precision",
+    "documented_by": "Poids dans la note"
+   }
+  ],
+  "effet_des_regles_vs_texte_initial": {
+   "I-4": {
+    "notes_changees": 0,
+    "rangs_changes": 0,
+    "deplacement_median": 0,
+    "deplacement_max": 0,
+    "top10_inchanges": 10,
+    "agences_suivies": {}
+   },
+   "I-6": {
+    "notes_changees": 0,
+    "rangs_changes": 0,
+    "deplacement_median": 0,
+    "deplacement_max": 0,
+    "top10_inchanges": 10,
+    "agences_suivies": {}
+   },
+   "I-7": {
+    "notes_changees": 67,
+    "rangs_changes": 2,
+    "deplacement_median": 1.0,
+    "deplacement_max": 1,
+    "top10_inchanges": 10,
+    "agences_suivies": {}
+   },
+   "I-11": {
+    "notes_changees": 0,
+    "rangs_changes": 0,
+    "deplacement_median": 0,
+    "deplacement_max": 0,
+    "top10_inchanges": 10,
+    "agences_suivies": {}
+   },
+   "ensemble": {
+    "notes_changees": 67,
+    "rangs_changes": 2,
+    "deplacement_median": 1.0,
+    "deplacement_max": 1,
+    "top10_inchanges": 10,
+    "agences_suivies": {}
+   }
+  }
+ },
+ "agences_editeur": {},
+ "tests_biais": {
+  "scenarios": {
+   "sans_anciennete": {
+    "rangs_changes": 78,
+    "deplacement_max": 7,
+    "deplacement_median": 2.0,
+    "top10_inchanges": 9,
+    "agences_suivies": {}
+   },
+   "avis_plus20": {
+    "rangs_changes": 59,
+    "deplacement_max": 6,
+    "deplacement_median": 1,
+    "top10_inchanges": 10,
+    "agences_suivies": {}
+   },
+   "avis_moins20": {
+    "rangs_changes": 55,
+    "deplacement_max": 6,
+    "deplacement_median": 2,
+    "top10_inchanges": 9,
+    "agences_suivies": {}
+   },
+   "serv_plus20": {
+    "rangs_changes": 51,
+    "deplacement_max": 4,
+    "deplacement_median": 1,
+    "top10_inchanges": 9,
+    "agences_suivies": {}
+   },
+   "serv_moins20": {
+    "rangs_changes": 52,
+    "deplacement_max": 5,
+    "deplacement_median": 1.0,
+    "top10_inchanges": 10,
+    "agences_suivies": {}
+   },
+   "hono_plus20": {
+    "rangs_changes": 45,
+    "deplacement_max": 7,
+    "deplacement_median": 2,
+    "top10_inchanges": 10,
+    "agences_suivies": {}
+   },
+   "hono_moins20": {
+    "rangs_changes": 57,
+    "deplacement_max": 7,
+    "deplacement_median": 2,
+    "top10_inchanges": 10,
+    "agences_suivies": {}
+   },
+   "conf_plus20": {
+    "rangs_changes": 44,
+    "deplacement_max": 3,
+    "deplacement_median": 1.0,
+    "top10_inchanges": 10,
+    "agences_suivies": {}
+   },
+   "conf_moins20": {
+    "rangs_changes": 45,
+    "deplacement_max": 3,
+    "deplacement_median": 1,
+    "top10_inchanges": 9,
+    "agences_suivies": {}
+   },
+   "info_plus20": {
+    "rangs_changes": 29,
+    "deplacement_max": 2,
+    "deplacement_median": 1,
+    "top10_inchanges": 9,
+    "agences_suivies": {}
+   },
+   "info_moins20": {
+    "rangs_changes": 24,
+    "deplacement_max": 3,
+    "deplacement_median": 1.0,
+    "top10_inchanges": 10,
+    "agences_suivies": {}
+   },
+   "anc_plus20": {
+    "rangs_changes": 39,
+    "deplacement_max": 3,
+    "deplacement_median": 1,
+    "top10_inchanges": 9,
+    "agences_suivies": {}
+   },
+   "anc_moins20": {
+    "rangs_changes": 31,
+    "deplacement_max": 2,
+    "deplacement_median": 1,
+    "top10_inchanges": 10,
+    "agences_suivies": {}
+   }
+  },
+  "publisher_specific": {
+   "anciennete_depuis_enseigne": {
+    "agences_concernees": [],
+    "note": "date de lancement d’enseigne relevée seulement pour ces agences : la même règle ne peut pas être appliquée aux autres faute de donnée (contrôle V-10b)",
+    "rangs_changes": 0,
+    "deplacement_max": 0,
+    "deplacement_median": 0,
+    "top10_inchanges": 10,
+    "agences_suivies": {}
+   }
+  },
+  "groups": {
+   "editeur": {
+    "n": 0
+   },
+   "voisines_editeur": {
+    "n": 0
+   },
+   "toutes": {
+    "n": 92,
+    "note_moyenne": 64.96,
+    "avis": 70.3,
+    "serv": 67.6,
+    "hono": 59.1,
+    "conf": 49.0,
+    "info": 57.5,
+    "anc": 70.1
+   },
+   "petit_volume_avis": {
+    "n": 30,
+    "note_moyenne": 52.77,
+    "avis": 57.0,
+    "serv": 53.8,
+    "hono": 45.4,
+    "conf": 40.8,
+    "info": 50.8,
+    "anc": 68.2
+   },
+   "volume_moyen": {
+    "n": 30,
+    "note_moyenne": 67.14,
+    "avis": 72.4,
+    "serv": 70.4,
+    "hono": 62.8,
+    "conf": 47.9,
+    "info": 63.6,
+    "anc": 65.1
+   },
+   "grand_volume_avis": {
+    "n": 32,
+    "note_moyenne": 74.36,
+    "avis": 80.7,
+    "serv": 77.8,
+    "hono": 68.4,
+    "conf": 57.6,
+    "info": 58.0,
+    "anc": 76.8
+   },
+   "societe_moins_10_ans": {
+    "n": 24,
+    "note_moyenne": 68.63,
+    "avis": 72.5,
+    "serv": 79.2,
+    "hono": 66.7,
+    "conf": 53.5,
+    "info": 60.9,
+    "anc": 27.5
+   },
+   "societe_10_ans_et_plus": {
+    "n": 62,
+    "note_moyenne": 65.62,
+    "avis": 70.5,
+    "serv": 64.2,
+    "hono": 60.2,
+    "conf": 51.8,
+    "info": 58.3,
+    "anc": 88.6
+   },
+   "reseau": {
+    "n": 11,
+    "note_moyenne": 79.87,
+    "avis": 78.2,
+    "serv": 83.5,
+    "hono": 90.9,
+    "conf": 58.0,
+    "info": 81.6,
+    "anc": 83.6
+   },
+   "independante": {
+    "n": 81,
+    "note_moyenne": 62.94,
+    "avis": 69.2,
+    "serv": 65.4,
+    "hono": 54.7,
+    "conf": 47.7,
+    "info": 54.2,
+    "anc": 68.3
+   },
+   "vente_seule": {
+    "n": 19,
+    "note_moyenne": 67.45,
+    "avis": 72.9,
+    "serv": 74.4,
+    "hono": 60.9,
+    "conf": 52.6,
+    "info": 42.5,
+    "anc": 69.9
+   },
+   "vente_et_location_ou_gestion": {
+    "n": 73,
+    "note_moyenne": 64.32,
+    "avis": 69.6,
+    "serv": 65.8,
+    "hono": 58.6,
+    "conf": 48.0,
+    "info": 61.4,
+    "anc": 70.2
+   },
+   "estimation_en_ligne": {
+    "n": 63,
+    "note_moyenne": 69.61,
+    "avis": 73.0,
+    "serv": 72.1,
+    "hono": 69.1,
+    "conf": 55.5,
+    "info": 62.6,
+    "anc": 66.9
+   },
+   "sans_estimation_en_ligne": {
+    "n": 29,
+    "note_moyenne": 54.88,
+    "avis": 64.4,
+    "serv": 57.8,
+    "hono": 37.3,
+    "conf": 34.7,
+    "info": 46.4,
+    "anc": 77.3
+   }
+  },
+  "groups_definition": {
+   "voisines_editeur": "les 5 agences classées juste au-dessus et juste en dessous de chaque agence de l’éditeur",
+   "volume": "tiers des agences selon le nombre total d’avis sur les plateformes",
+   "societe": "âge de la société d’après la date de création publiée (registre)",
+   "reseau": "site ou identifiant contenant un motif de config/networks.json (liste fixée avant les résultats)",
+   "activites": "colonne « activites » de sources-agences.csv (vente, location, gestion) telle que relevée par le site",
+   "outils_numeriques": "critère « Estimation en ligne du prix de vente » de criteres-sites.csv (non applicable : exclu)"
+  },
+  "not_testable": [],
+  "avis_non_precises": {
+   "avis_non_precises": 3390,
+   "dont_comptes": 3390,
+   "avis_comptes": 4493,
+   "part_dans_les_avis_comptes": 0.755,
+   "exclus_faute_de_profil": 0,
+   "scenario_sans_non_precises": {
+    "rangs_changes": 85,
+    "deplacement_max": 42,
+    "deplacement_median": 8,
+    "top10_inchanges": 8,
+    "agences_suivies": {}
+   }
+  }
+ },
+ "registre_entreprises": {
+  "rows": [
+   {
+    "agence": "agence-centrale-transaction",
+    "siren": "806150173",
+    "statut": "conforme",
+    "date_publiee": "1961-01-01",
+    "date_registre": "1961-01-01",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=806150173&per_page=1",
+    "sha256": "201b2b6a4db6ed664f07a8d4dea650eea2eb8d0e6f72972a1faf4b967dccf75f"
+   },
+   {
+    "agence": "agence-edouard-vii-gestion-locative",
+    "siren": "789942018",
+    "statut": "conforme",
+    "date_publiee": "2012-12-03",
+    "date_registre": "2012-12-03",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=789942018&per_page=1",
+    "sha256": "f6cb3190564db3d80f5e71a2ef61227c734671bccc9de2c35f76402d8b6d5d96"
+   },
+   {
+    "agence": "agence-edouard-vii-roquebrune-cap-martin",
+    "siren": "789942018",
+    "statut": "conforme",
+    "date_publiee": "2012-12-03",
+    "date_registre": "2012-12-03",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=789942018&per_page=1",
+    "sha256": "f6cb3190564db3d80f5e71a2ef61227c734671bccc9de2c35f76402d8b6d5d96"
+   },
+   {
+    "agence": "agence-europeenne",
+    "siren": "805450103",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "agence-giotto-menton-immobilier-et-nautique",
+    "siren": "389589870",
+    "statut": "conforme",
+    "date_publiee": "1993-01-01",
+    "date_registre": "1993-01-01",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=389589870&per_page=1",
+    "sha256": "66d7d65f01deb616492e055928afcdc93ca0228b9e65fa822d502f06ab81edae"
+   },
+   {
+    "agence": "agence-immobiliere-amarante-st-roch-menton",
+    "siren": "305276164",
+    "statut": "conforme",
+    "date_publiee": "1989-04-20",
+    "date_registre": "1989-04-20",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=305276164&per_page=1",
+    "sha256": "62b8bd45d19e76ab09bb561e6f046d5126d547bce2ec8d1018511b3a2b9466ca"
+   },
+   {
+    "agence": "agence-immobiliere-century-21-moliere-menton",
+    "siren": "451025886",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "agence-immobiliere-century-21-moliere-roquebrune-cap-martin",
+    "siren": "451025886",
+    "statut": "conforme",
+    "date_publiee": "2003-10-01",
+    "date_registre": "2003-10-01",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=451025886&per_page=1",
+    "sha256": "b285b47d6eb1d9dd6bbc275147deaed23b83982da22bcbcc9be60b2c3b5460ee"
+   },
+   {
+    "agence": "agence-immobiliere-edouard-vii-menton",
+    "siren": "789942018",
+    "statut": "conforme",
+    "date_publiee": "2012-12-03",
+    "date_registre": "2012-12-03",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=789942018&per_page=1",
+    "sha256": "f6cb3190564db3d80f5e71a2ef61227c734671bccc9de2c35f76402d8b6d5d96"
+   },
+   {
+    "agence": "agence-immobiliere-laforet-menton",
+    "siren": "435117460",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "agence-immobiliere-laforet-menton-pieta",
+    "siren": "435117460",
+    "statut": "conforme",
+    "date_publiee": "2001-04-05",
+    "date_registre": "2001-04-05",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=435117460&per_page=1",
+    "sha256": "2c287c318416aa55aac53a65b991ef4cd2d2f39e18fd17ba4881a6eb8c8cd3ab"
+   },
+   {
+    "agence": "agence-les-palmiers",
+    "siren": "353944242",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "agence-pinci",
+    "siren": "498824432",
+    "statut": "conforme",
+    "date_publiee": "2007-06-25",
+    "date_registre": "2007-06-25",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=498824432&per_page=1",
+    "sha256": "9544f2c41b9386dad01de2dc26135621192d1432c28f403ccbedb434bb2bcf1d"
+   },
+   {
+    "agence": "ap-riviera-properties",
+    "siren": "833676125",
+    "statut": "conforme",
+    "date_publiee": "2017-12-01",
+    "date_registre": "2017-12-01",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=833676125&per_page=1",
+    "sha256": "985df9317e008bd3f1bbebb26ca8ccbc2a87c8c0b93d55cc3b0faa4b2ca81b07"
+   },
+   {
+    "agence": "azur-metropole-immobilier",
+    "siren": "822727061",
+    "statut": "conforme",
+    "date_publiee": "2016-09-14",
+    "date_registre": "2016-09-14",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=822727061&per_page=1",
+    "sha256": "e5803470b1386dba448ef981b66cd6f24f5ff17aaa2dd05c58d1c1d40c9f5f9a"
+   },
+   {
+    "agence": "azur-patrimoine-immobilier",
+    "siren": "524257565",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "bioves-immobilier-agence-immobiliere-a-menton",
+    "siren": "852897701",
+    "statut": "conforme",
+    "date_publiee": "2019-06-01",
+    "date_registre": "2019-06-01",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=852897701&per_page=1",
+    "sha256": "c87f3e22c2955858db0b02bda086f8a6e6ee492073b879d3216516661351fe6a"
+   },
+   {
+    "agence": "cap-brune",
+    "siren": "353944242",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "cerutti-gestion-immobiliere",
+    "siren": "432503746",
+    "statut": "conforme",
+    "date_publiee": "2000-08-01",
+    "date_registre": "2000-08-01",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=432503746&per_page=1",
+    "sha256": "d1c9118a930b1c734c8c5e8fe53cde61c4ac335ab6d7234468810eb467eb38b7"
+   },
+   {
+    "agence": "destination-riviera",
+    "siren": "833676125",
+    "statut": "conforme",
+    "date_publiee": "2017-12-01",
+    "date_registre": "2017-12-01",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=833676125&per_page=1",
+    "sha256": "985df9317e008bd3f1bbebb26ca8ccbc2a87c8c0b93d55cc3b0faa4b2ca81b07"
+   },
+   {
+    "agence": "fci-menton",
+    "siren": "813691516",
+    "statut": "conforme",
+    "date_publiee": "2015-09-04",
+    "date_registre": "2015-09-04",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=813691516&per_page=1",
+    "sha256": "f10f16e816389f932e5422247bd530ab6930466d7f985f52ca3296ab66c90237"
+   },
+   {
+    "agence": "giotto-immobilier-menton-centre",
+    "siren": "389589870",
+    "statut": "conforme",
+    "date_publiee": "1993-01-01",
+    "date_registre": "1993-01-01",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=389589870&per_page=1",
+    "sha256": "66d7d65f01deb616492e055928afcdc93ca0228b9e65fa822d502f06ab81edae"
+   },
+   {
+    "agence": "hemma-immobilier",
+    "siren": "918379421",
+    "statut": "conforme",
+    "date_publiee": "2022-08-05",
+    "date_registre": "2022-08-05",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=918379421&per_page=1",
+    "sha256": "4d966930625af118e8ff27ebfb6043fc7118063256c3919451b0859f8f9dced9"
+   },
+   {
+    "agence": "i-d-m-properties-transaction-gestion",
+    "siren": "812331742",
+    "statut": "conforme",
+    "date_publiee": "2015-06-05",
+    "date_registre": "2015-06-05",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=812331742&per_page=1",
+    "sha256": "082cf7b041457b5fca2d5af147f64b43f03940b099474a11e556c3467ab73bde"
+   },
+   {
+    "agence": "immobilia-re-agence-immobiliere-menton",
+    "siren": "949418669",
+    "statut": "conforme",
+    "date_publiee": "2023-02-24",
+    "date_registre": "2023-02-24",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=949418669&per_page=1",
+    "sha256": "b831552f52b5bc4e55e675c09f5f0f7eadad2af36f9da9bf5bd7c5fa7ffa279f"
+   },
+   {
+    "agence": "immobiltrend-group-real-estate",
+    "siren": "441737715",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "immocenter",
+    "siren": "453317786",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "immotop",
+    "siren": "502002603",
+    "statut": "conforme",
+    "date_publiee": "2007-12-18",
+    "date_registre": "2007-12-18",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=502002603&per_page=1",
+    "sha256": "7df3dbeb78f999fa9733bd8f7a947f97f3e8b51ccb8ec380a994da54f3f42567"
+   },
+   {
+    "agence": "l-so-immobilier-cote-dazur",
+    "siren": "913510210",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "l-so-immobilier-transactions-cote-d-azur",
+    "siren": "913510210",
+    "statut": "conforme",
+    "date_publiee": "2022-05-13",
+    "date_registre": "2022-05-13",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=913510210&per_page=1",
+    "sha256": "ddfd4a92e1d978297cf8bdf1517eda8a4f9d6cc7a498fae1db9bb62b3d511d3e"
+   },
+   {
+    "agence": "limandat-real-estate-cap-martin",
+    "siren": "821288396",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "locationgestion",
+    "siren": "435117460",
+    "statut": "conforme",
+    "date_publiee": "2001-04-05",
+    "date_registre": "2001-04-05",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=435117460&per_page=1",
+    "sha256": "2c287c318416aa55aac53a65b991ef4cd2d2f39e18fd17ba4881a6eb8c8cd3ab"
+   },
+   {
+    "agence": "marchetti-menton",
+    "siren": "832565535",
+    "statut": "conforme",
+    "date_publiee": "2017-10-16",
+    "date_registre": "2017-10-16",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=832565535&per_page=1",
+    "sha256": "e445dbde165996eee561e78a00c838a4cff593a4df08c7ed676933ea90251ac0"
+   },
+   {
+    "agence": "menton-riviera",
+    "siren": "498824432",
+    "statut": "conforme",
+    "date_publiee": "2007-06-25",
+    "date_registre": "2007-06-25",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=498824432&per_page=1",
+    "sha256": "9544f2c41b9386dad01de2dc26135621192d1432c28f403ccbedb434bb2bcf1d"
+   },
+   {
+    "agence": "nicevista-estate",
+    "siren": "538485343",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "olmeta-immobilier-expert-syndic-roquebrune-cap-martin",
+    "siren": "898480728",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "orpi-victoria-transac-estate",
+    "siren": "317144954",
+    "statut": "conforme",
+    "date_publiee": "1979-01-01",
+    "date_registre": "1979-01-01",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=317144954&per_page=1",
+    "sha256": "f607a603c2583b71f4bac7f4bccf10c81c7baaf8efd69c5bf2f6eb658c19dcab"
+   },
+   {
+    "agence": "societe-de-gestion-immobiliere-de-menton",
+    "siren": "380942102",
+    "statut": "conforme",
+    "date_publiee": "1991-01-23",
+    "date_registre": "1991-01-23",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=380942102&per_page=1",
+    "sha256": "a8560e857bc3746bace353b472efa12ab3c69255aee0bf05ecd33ab58f6ff19c"
+   },
+   {
+    "agence": "sogim-p-martin",
+    "siren": "380942102",
+    "statut": "conforme",
+    "date_publiee": "1991-01-23",
+    "date_registre": "1991-01-23",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=380942102&per_page=1",
+    "sha256": "a8560e857bc3746bace353b472efa12ab3c69255aee0bf05ecd33ab58f6ff19c"
+   },
+   {
+    "agence": "sunrise-immobilier",
+    "siren": "882803133",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "testa-immobilier",
+    "siren": "987514924",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "top-loisirs",
+    "siren": "353944242",
+    "statut": "conforme",
+    "date_publiee": "1990-02-16",
+    "date_registre": "1990-02-16",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=353944242&per_page=1",
+    "sha256": "5c80a7a99e5e9d31dc5192284f28ffe553ddf716b9868748a0673af8bb8846b4"
+   },
+   {
+    "agence": "victoria-transac-immobilier-roquebrune-cap-martin",
+    "siren": "317144954",
+    "statut": "conforme",
+    "date_publiee": "1979-01-01",
+    "date_registre": "1979-01-01",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=317144954&per_page=1",
+    "sha256": "f607a603c2583b71f4bac7f4bccf10c81c7baaf8efd69c5bf2f6eb658c19dcab"
+   }
+  ],
+  "counts": {
+   "conforme": 29,
+   "registre_injoignable": 14
+  },
+  "limite": "le registre donne la date de création de la société, pas celle de l’enseigne ; une enseigne récente exploitée par une société ancienne ne peut pas être détectée ainsi"
+ },
+ "baremes_relus": [
+  {
+   "agence": "agence-centrale-transaction",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème trouvé mais illisible par notre outil : 20 sur 100 (valeur fixe)",
+     "points": "20",
+     "max": "100",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://agencecentralementon.com/en/legals/fees",
+   "utc": "2026-12-01T10:35:19+00:00",
+   "http": 200,
+   "sha256": "0f9674479e95d8f7c52d53867ec8dfa4c0a6caa32f7f7f3730e7ad22ad963815",
+   "bytes": 22702,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [],
+   "texte_page": ""
+  },
+  {
+   "agence": "agence-europeenne",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://agence-europeenne.com/en/our-fees",
+   "utc": "2026-12-01T10:35:20+00:00",
+   "http": 200,
+   "sha256": "36908ebf358281d3df73b4c55effc9ea004ccdb2136ce5e07b43976cc84c668a",
+   "bytes": 13281,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [],
+   "texte_page": ""
+  },
+  {
+   "agence": "agence-immobiliere-amarante-st-roch-menton",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://www.immobilieramarante.com/honoraires",
+   "utc": "2026-12-01T10:35:21+00:00",
+   "http": 200,
+   "sha256": "4fb9399d0fc935201689060436d33a2808f31a42b6e77911eaff72ffcf5d0cba",
+   "bytes": 92757,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "Honoraires | Amarante St Roch Se connecter 0 fr en it Menu Fermer ACCUEIL VENTES LOCATIONS RÉNOVATION DÉCORATION ESTIMATION GESTION CONTACT Agence immobilière à Menton Ho…",
+    "…UEIL VENTES LOCATIONS RÉNOVATION DÉCORATION ESTIMATION GESTION CONTACT Agence immobilière à Menton Honoraires Transactions Type de mandat: Tous types de mandat HONORAIRES DE L’AGENCE VENTE TRANSACTIONS – VENTE Appartements et villas, cessions de parts dans les sociétés immobilières – Viagers (Sur valeurs vénale et globale de l’i…",
+    "…E TRANSACTIONS – VENTE Appartements et villas, cessions de parts dans les sociétés immobilières – Viagers (Sur valeurs vénale et globale de l’immeuble terminé) HONORAIRES CALCULES SUR LA BASE DU PRIX NET VENDEUR : De 0 à 76.225€………….……………………………………………..... 3.825 € + TVA 20 % Au dessus de 76.225 €………………………………………………….. 6% TTC VENTE…"
+   ],
+   "texte_page": ""
+  },
+  {
+   "agence": "azur-metropole-immobilier",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-22"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "0",
+     "max": "30",
+     "date_observation": "2026-11-22"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-22"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "0",
+     "max": "34",
+     "date_observation": "2026-11-22"
+    }
+   ],
+   "url": "https://www.azurmetropole.com/i/redac/honoraires",
+   "utc": "2026-12-01T10:35:22+00:00",
+   "http": 200,
+   "sha256": "083f6460726428210198e783f3a303e18f44ad5e78b7117fbc615824fca02a9a",
+   "bytes": 58558,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "…ule-sur-Mer 06700 - Saint-Laurent-du-Var 5KM 10KM 25KM Critères supplémentaires Piscine Parking Terrasse Rechercher Recherche avancée Ma sélection 0 Langue Nos honoraires Accueil Nos honoraires BIEN A USAGE D'HABITATION Type de mandat: Tous types de mandat Par exemple pour la vente : En cas d'inter-cabinet, nos honoraires ne dép…",
+    "…eurs exprimées au présent barème ainsi que la valeur indiquée sur la mandat de vente et/ou de recherche consenti par le mandant. Par exemple pour la location : Honoraires à la charge du locataire : Honoraires de visite du preneur, constitution de son dossier et rédaction du bail : 8 euro;TTC du m2 Honoraires de réalisation de l'…",
+    "…e : Honoraires de visite du preneur, constitution de son dossier et rédaction du bail : 8 euro;TTC du m2 Honoraires de réalisation de l'état des lieux : 3euro; TTC du m2 Prix de vente Valeur 60 000 € 5 040 € 60 001 € - 150 000 € 8.399999618530273 % 150 001 € - 300 000 € 7.199999809265137 % 300 001 € - 2 000 000 € 6 % TERR…"
+   ],
+   "texte_page": ""
+  },
+  {
+   "agence": "azur-patrimoine-immobilier",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "0",
+     "max": "30",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://www.agence-api.com/honoraires",
+   "utc": "2026-12-01T10:35:23+00:00",
+   "http": 200,
+   "sha256": "f241c3f4d1770e50f948ddfce0c3222409bdf7a9fb680a6a70e27464d4c6c5e9",
+   "bytes": 116594,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "Honoraires | Azur Patrimoine Immobilier fr en it Menu Fermer Accueil Vente LOCATION CONCIERGERIE Estimation CONTACT Agence immobilière à Menton, Nice et Callian Honoraire…",
+    "…bilière à Menton, Nice et Callian Honoraires VENTE D'IMMEUBLES A USAGE D'HABITATION Type de mandat: Tous types de mandat En cas de vente en inter-cabinets, les honoraires de transaction seront divisés entre les deux agences à hauteur de moitié chacune. Le pourcentage des honoraires de transaction suivra l'éventuelle baisse du pr…",
+    "…0 € 6 000 € 100 001 € - 20 000 000 € 6 % IMMEUBLES A USAGE COMMERCIAL OU INDUSTRIEL Type de mandat: Tous types de mandat En cas de vente en inter-cabinets, les honoraires de transaction seront divisés entre les deux agences à hauteur de moitié chacune. Le pourcentage des honoraires de transaction suivra l'éventuelle baisse du pr…"
+   ],
+   "texte_page": ""
+  },
+  {
+   "agence": "bioves-immobilier-agence-immobiliere-a-menton",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "0",
+     "max": "30",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://www.biovesimmo.fr/i/redac/honoraires",
+   "utc": "2026-12-01T10:35:24+00:00",
+   "http": 200,
+   "sha256": "1a3db545ccda52cf26912d2921fd4f50369010afca746101b1231aef21bbae09",
+   "bytes": 42218,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "…ombre de pièces 2 - 3 3 - 4 4 - 5 > 5 Localisation 06500 - Toutes localités 06500 - Menton 06500 - Gorbio Distance 5KM 10KM 25KM Budget Entre et Rechercher Nos honoraires Accueil I Redac Nos honoraires Vente Type de mandat: Tous types de mandat Par exemple pour la vente : En cas d'inter-cabinet, nos honoraires ne dépasseront pas…",
+    "…eurs exprimées au présent barème ainsi que la valeur indiquée sur la mandat de vente et/ou de recherche consenti par le mandant. Par exemple pour la location : Honoraires à la charge du locataire : Honoraires de visite du preneur, constitution de son dossier et rédaction du bail : 8 €TTC du m2 Honoraires de réalisation de l'état…",
+    "…locataire : Honoraires de visite du preneur, constitution de son dossier et rédaction du bail : 8 €TTC du m2 Honoraires de réalisation de l'état des lieux : 3€ TTC du m2 Prix de vente Valeur 150 000 € 6 % 150 001 € - 300 000 € 5 % > 300 001 € 4 % Contactez-nous Tél : +33 (0) 7 86 35 11 99 Email : biovesimmo @ gmail.com Ad…"
+   ],
+   "texte_page": ""
+  },
+  {
+   "agence": "cerutti-gestion-immobiliere",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème trouvé mais illisible par notre outil : 20 sur 100 (valeur fixe)",
+     "points": "20",
+     "max": "100",
+     "date_observation": "2026-11-22"
+    }
+   ],
+   "url": "https://cabinet-cgi.fr/fr/mentions-legales/honoraires",
+   "utc": "2026-12-01T10:35:25+00:00",
+   "http": 200,
+   "sha256": "908a5733e01875d0d2275a7e9b27b08017fc17bd78a9efc2946cc27ec3cf23b8",
+   "bytes": 19130,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "…Cabinet Gestion Immobilière-D.Nicolaï français français italiano Accueil Syndic de copropriété Accès copropriétaires Transactions Gestion-Locations Contact Nos honoraires Contactez-nous Cabinet Gestion Immobilière-D.Nicolaï 65 avenue Profondeville 06190 Roquebrune-Cap-Martin France Informations legales Mentions légales Honoraire…",
+    "…’ai lu et j'accepte la politique de confidentialité de ce site Souscrire S’abonner à la newsletter ©2026 Cabinet Gestion Immobilière-D.Nicolaï Mentions légales Honoraires d'agence Changer ses préférences cookies Design by Livein Ce site est protégé par reCAPTCHA et les règles de confidentialité et les conditions d'utilisation de…"
+   ],
+   "texte_page": ""
+  },
+  {
+   "agence": "fci-menton",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://files.netty.immo/file/company50564rfu/146/1371L/honoraire.pdf",
+   "utc": "2026-12-01T10:35:26+00:00",
+   "http": 200,
+   "sha256": "ec2e6a7c22c0d587428d3390b57a8e1bb85f9f6d7535b4570ad45e3ea6b4f8ca",
+   "bytes": 771108,
+   "format": "pdf",
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "… par la QBE Europe SA/NV 110, Esplanade du Général de Gaulle – Cœur Défense, Tour A 2931 LA DEFENSE CEDEX . N° TVA intra-comunautaire FR 118113691516 TARIF DES HONORAIRES HHHOOONNNOOORRRAAAIIIRRREEESSS DDDEEE TTTRRRAAANNNSSSAAACCCTTTIIIOOONNN LLLOOOCCCAAAUUUXXX DDD’’’HHHAAABBBIIITTTAAATTTIIIOOONNN TTTrrraaannnccchhheee dddeee 00…",
+    "…HAAABBBIIITTTAAATTTIIIOOONNN TTTrrraaannnccchhheee dddeee 000 ààà 444555 000000000 €€€ fffooorrrfffaaaiiitttaaaiiirrreeesss))) 555...000000000,,,000000 €€€ TTTTTTCCC TTTrrraaannnccchhheee dddeee 444555 000000000 €€€ ààà 777666 555000000€€€ (((fffooorrrfffaaaiiitttaaaiiirrreeesss))) 555...666000000,,,000000 €€€ TTTTTTCCC T…",
+    "…aiiitttaaaiiirrreeesss))) 555...666000000,,,000000 €€€ TTTTTTCCC TTTrrraaannnccchhheee sssuuupppééérrriiieeeuuurrr ààà 777666 555000000 €€€ 666,,,000000%%% TTTTTTCCC LLLOOOCCCAAAUUUXXX PPPRRROOOFFFEEESSSSSSIIIOOONNNNNNEEELLLSSS,,, IIINNNDDDUUUSSSTTTRRRIIIEEELLLSSS 111000,,,000000%%% TTTTTTCCC LLLOOOCCCAAAUUUXXX CCCOOOMMMM…"
+   ],
+   "texte_page": ""
+  },
+  {
+   "agence": "hemma-immobilier",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème trouvé mais illisible par notre outil : 20 sur 100 (valeur fixe)",
+     "points": "20",
+     "max": "100",
+     "date_observation": "2026-11-22"
+    }
+   ],
+   "url": "https://hemma-immo.com/uploads/websites/2459/honoraires-hemma.pdf",
+   "utc": "2026-12-01T10:35:28+00:00",
+   "status": "echec",
+   "error": "HTTPError"
+  },
+  {
+   "agence": "i-d-m-properties-transaction-gestion",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "0",
+     "max": "34",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://admin.web.apimo.pro/uploads/websites/2461/content/e863add25c47c66bcd7c4293ef56ee02.pdf",
+   "utc": "2026-12-01T10:35:29+00:00",
+   "http": 200,
+   "sha256": "ed645ceb39a686b0066bfeb971f66b9b3a7d9baa005aff0a913487c0f9c78b17",
+   "bytes": 1311610,
+   "format": "pdf",
+   "status": "contenu_insuffisant (page dynamique ?)"
+  },
+  {
+   "agence": "immobilia-re-agence-immobiliere-menton",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "48",
+     "max": "48",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "0",
+     "max": "34",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://www.immobilia-re.fr/docs/HONORAIRES.pdf",
+   "utc": "2026-12-01T10:35:30+00:00",
+   "http": 200,
+   "sha256": "3b85879e7aef8ee948e50063502ad85b750e06e494e76c3ac0f4487ee66c6d29",
+   "bytes": 85514,
+   "format": "pdf",
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "Ventes: *Honoraires TTC au taux actuel de la TVA 20 % A la charge du vendeur ou de l’acquéreur selon mandat, les honoraires comprennent les prestations de visite, de négociation…",
+    "…acquéreur selon mandat, les honoraires comprennent les prestations de visite, de négociation et de constitution du dossier de vente. Transactions locatives : Honoraires de location vide et meublée Non Saisonnière Honoraires de location garage ou parking : *Honoraires TTC au taux actuel de la TVA 20 % Gestion locative: *Honor…",
+    "…cation vide et meublée Non Saisonnière Honoraires de location garage ou parking : *Honoraires TTC au taux actuel de la TVA 20 % Gestion locative: *Honoraires TTC au taux actuel de la TVA 20 % Prestations particulières ( CHARGE BAILLEUR) Gestion sinistre assurance : au temps passé Déclaration location meublée de touri…"
+   ],
+   "texte_page": ""
+  },
+  {
+   "agence": "immobiltrend-group-real-estate",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème trouvé mais illisible par notre outil : 20 sur 100 (valeur fixe)",
+     "points": "20",
+     "max": "100",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://api.apimo.pro/document_agency/9765?secret=5764019f22",
+   "utc": "2026-12-01T10:35:32+00:00",
+   "http": 200,
+   "sha256": "2f33a504a989f9c3a9a700483e313acec854f170aee91fb84616fbbc3298d708",
+   "bytes": 392594,
+   "format": "pdf",
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "…s et fonds de commerce“ délivrée par la C.C.I. Nice-Côte-d’Azur Garantie Financière 120.000 € – GALIAN - 89, rue La Boétie – 75008 PARIS MENTIONS LÉGALES / NOS HONORAIRES Conformément aux dispositions des articles 6-III et 19 de la loi pour la Confiance dans l'Économie Numérique, ainsi que l’arrêté du 10 janvier 2017 relatif à l…",
+    "…s coordonnées sont: Medimmoconso, 1 Allée du Parc de Mesemena, 44505 LA BAULE CEDEX Site internet : https://medimmoconso.fr/ Mail : contact@medimmoconso.fr NOS HONORAIRES Type de transaction Prix Commission TTC Vente >0 € 10,00 % Fonds de commerce. Minimum forfaitaire de 10.000 € H.T. Vente 1~80.000 € 5000 € Montant forfaitaire …",
+    "… Etat des lieux (entrée et sortie) Location >0 € 200 € - Bailleur : montant forfaitaire ; entremise et négociation Gestion locative Location 0 ~ 1.500 € 7,20 % T.T.C. du loyer Gestion Locative en partenariat avec Locagestion Location 1501 ~ 2000 € 6,00 % T.T.C. du loyer Gestion Locative en partenariat avec Locagestion Locat…"
+   ],
+   "texte_page": ""
+  },
+  {
+   "agence": "immocenter",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème trouvé mais illisible par notre outil : 20 sur 100 (valeur fixe)",
+     "points": "20",
+     "max": "100",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://api.apimo.pro/document_agency/10585?secret=be8fad46a5",
+   "utc": "2026-12-01T10:35:33+00:00",
+   "http": 200,
+   "sha256": "835be8b935947826e64808c39e1bcb2a230f5673b55a6422995a6cb866d049bb",
+   "bytes": 159143,
+   "format": "pdf",
+   "status": "contenu_insuffisant (page dynamique ?)"
+  },
+  {
+   "agence": "immotop",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème trouvé mais illisible par notre outil : 20 sur 100 (valeur fixe)",
+     "points": "20",
+     "max": "100",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://api.apimo.pro/document_agency/15676?secret=480cb9056d",
+   "utc": "2026-12-01T10:35:34+00:00",
+   "http": 200,
+   "sha256": "fd2b9ebc78ee87ffb758e86b749be8b18406d635b8c6a65e442e0e90689f8e2b",
+   "bytes": 54844,
+   "format": "pdf",
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "…rof. : CPI 06052017000016376 Activité de Transactions et Ventes Immobilières – N E PEUT RECEVOIR AUCUN FONDS, EFFETS OU VALEURS Taux Tranche du prix de vente d’honoraires TTC** par tranche _________________________________________________ Jusqu’à 99 999 € 6,00 % De 100 000 € à 399 999 € 5,50 % A partir de 400 000 € 5,25 % II III…",
+    "…________ _______________________________ ______ ______ ___________________________ _____________________ _____________________ _____________________ Barème des honoraires * déterminés selon des taux dégressifs et comportant des tranches cumulatives pour une vente sur-mesure *Les honoraires sont à la charge du vendeur sauf stipul…",
+    "…vente sur-mesure *Les honoraires sont à la charge du vendeur sauf stipulations contraires prévues au mandat. Barème en vigueur au 02.01.2017. Montant minimum d’honoraires TTC : 5 000 € (à l’exc eption des garages et stationnements : 3 000 €) Les honoraires sont calculés sur le prix de vente du bien par tranches cumulatives. Les …"
+   ],
+   "texte_page": ""
+  },
+  {
+   "agence": "limandat-real-estate-cap-martin",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "48",
+     "max": "48",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://limandat.fr/honoraires",
+   "utc": "2026-12-01T10:35:35+00:00",
+   "http": 200,
+   "sha256": "4bf1f37b0da48a9fcbd2780c54a359c774f6bbea390f2b2dbb4dacca1d5d35bf",
+   "bytes": 433690,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "…h version prevails. Agency Fees Schedule in force from 9 November 2026. It replaces the schedule of 1 January 2026. All amounts are stated including all taxes (TTC), VAT at the rate of 20% included. These are maximum amounts: the fees actually applied are set in the mandate and may not be higher. Property transactions Ser…"
+   ],
+   "texte_page": ""
+  },
+  {
+   "agence": "marchetti-menton",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "48",
+     "max": "48",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://marchettimenton.com/en/legals/fees",
+   "utc": "2026-12-01T10:35:36+00:00",
+   "http": 200,
+   "sha256": "488b1c4fbbb01060a307d145d61bc7d0149d43581da286c22d68d20ab9fb3bf9",
+   "bytes": 14799,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [],
+   "texte_page": ""
+  },
+  {
+   "agence": "nicevista-estate",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème trouvé mais illisible par notre outil : 20 sur 100 (valeur fixe)",
+     "points": "20",
+     "max": "100",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://nicevista.estate/en/legals/fees",
+   "utc": "2026-12-01T10:35:37+00:00",
+   "http": 200,
+   "sha256": "b4a50d2bb17985009e1e1d9243af42ebb6198ab4f721f06ccb01dcf40bcc259d",
+   "bytes": 57920,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [],
+   "texte_page": ""
+  },
+  {
+   "agence": "olmeta-immobilier-expert-syndic-roquebrune-cap-martin",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "0",
+     "max": "30",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://olmeta-immobilier.com/wp-content/uploads/documents/fiche-honoraires-olmeta.pdf",
+   "utc": "2026-12-01T10:35:38+00:00",
+   "http": 200,
+   "sha256": "f48fecd9a5eeb6b1707252490f4febce2aa7644d5b8c05854ae40a73b7a4b5d1",
+   "bytes": 186704,
+   "format": "pdf",
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "Nos honoraires Prix TTC au taux de TVA actuel de 20% Barème applicable au 01/06/2021 HONORAIRES DE TRANSACTION VENTE Mandat Prix de vente Valeur <20 000 € 5 000 € 20 001 € - …",
+    "…20 000 € 5 000 € 20 001 € - 40 000 € 10% max 40 001 € - 100 000 € 8% max 100 001 € - 2 000 000 € 6% max >2 000 001 € 5% max En cas de délégation de mandat, les honoraires applicables sont ceux de l'agence mandaté initialement. HONORAIRES DE TRANSACTION LOCATIVE Honoraires de gestion mensuel 9 % TTC - du montant mensuel du loyer …",
+    "…initialement. HONORAIRES DE TRANSACTION LOCATIVE Honoraires de gestion mensuel 9 % TTC - du montant mensuel du loyer + charges Assurance loyers impayés : 2.5 % TTC du montant mensuel de loyer + charges GESTION LOCATIVE VIDE OU MEUBLES A la charge du preneur : Honoraires de visite, constitution du dossier, rédaction de bai…"
+   ],
+   "texte_page": ""
+  },
+  {
+   "agence": "sunrise-immobilier",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "0",
+     "max": "30",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "48",
+     "max": "48",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "0",
+     "max": "34",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://www.sunriseimmobilier.fr/honoraires",
+   "utc": "2026-12-01T10:35:39+00:00",
+   "http": 200,
+   "sha256": "41332b4d897132e160ba69fab27f4dc14a60e8c27ce936f8be306f85437be802",
+   "bytes": 168654,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "Honoraires | Sunrise Immobilier Se connecter Se connecter 0 fr en it Menu Fermer Accueil Ventes Immo professionnel Locations PROGRAMMES NEUFS Estimation À PROPOS NOTRE ÉQ…",
+    "…n it Menu Fermer Accueil Ventes Immo professionnel Locations PROGRAMMES NEUFS Estimation À PROPOS NOTRE ÉQUIPE CONTACT Agence immobilière Roquebrune-Cap-Martin Honoraires Vente Type de mandat: Simple Pour les biens nécessitant des démarches supplémentaires particulières hors cadre de nos mandats, un devis sera établi. Honoraires…",
+    "…Vente Type de mandat: Simple Pour les biens nécessitant des démarches supplémentaires particulières hors cadre de nos mandats, un devis sera établi. Honoraires à la charge du vendeur, ou de l'acquéreur, ou partagés entre eux selon stipulation du mandat. En cas d'inter-cabinet, nos honoraires ne dépasseront pas les valeurs exprimé…"
+   ],
+   "texte_page": ""
+  },
+  {
+   "agence": "testa-immobilier",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "48",
+     "max": "48",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://www.testa-immobilier.com/nos-honoraires.pdf",
+   "utc": "2026-12-01T10:35:40+00:00",
+   "http": 200,
+   "sha256": "7e38f4557ff53b5471c6d483827b59fcbb5f83ff0545bbc0ee6b94b3de2055b4",
+   "bytes": 122446,
+   "format": "pdf",
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "…ice Côte d’Azur N°0605 2024 000 000 075 Affilié FNAIM / Garantie financière Galian / RCP MMA Entreprise Juin 2024 (T.V.A. au taux en vigueur : 20 %) BARÈME DES HONORAIRES DE TRANSACTION Arrêté du Ministère de l’Economie et des Finances : du 29 Juin 1990 de l’affichage des prix et prestations de services. TRANSACTION – NOTRE MISS…",
+    "…mpteurs électriques, gaz, eau avant la signature de l’acte authentique - Assistance à la signature de l’acte authentique chez le notaire Taux de commissions et honoraires T.T.C. du prix net vendeur à la charge du vendeur ou de l’acquéreur suivant convention : • 4000 TTC de 1 € à 29.999 € • 6000 TTC de 30.000 € à 99.999 € • 6 % T…",
+    "…rge du vendeur ou de l’acquéreur suivant convention : • 4000 TTC de 1 € à 29.999 € • 6000 TTC de 30.000 € à 99.999 € • 6 % TTC de 100.000 € à 499.999 € • 5,5 % TTC de 500.000 € à 999.999 € • 5 % TTC de 1.000.000 € à X € Testa Immobilier - 01 Rue Partouneaux – Le Majestic – 06500 Menton Gestion – Location – Transaction / 0…"
+   ],
+   "texte_page": ""
+  }
+ ],
+ "echantillon": {
+  "status": "tire",
+  "planned": {
+   "utc": "2026-12-01T06:00:00+00:00",
+   "drand_round": 34433812,
+   "rule": "premier mardi 06:00 UTC après la date du relevé"
+  },
+  "committed_snapshot": "menton/2026-11-29",
+  "commitment": "https://github.com/thomasgestioncassini/nice-agencies-open-audit/actions/runs/46369304387",
+  "bls_reverified": true,
+  "seed": "3d1cab3d9088bf5d2a0d370a7a2346e345e08c39b06375c6b88a9b1774843cc3",
+  "rule_version": "1.0",
+  "agencies": {
+   "agence-centrale-transaction": "tirage_aleatoire",
+   "agence-edouard-vii-gestion-locative": "anciennete_comparable",
+   "agence-edouard-vii-roquebrune-cap-martin": "anciennete_comparable",
+   "agence-europeenne": "tirage_aleatoire",
+   "agence-giotto-menton-immobilier-et-nautique": "anciennete_comparable",
+   "agence-immobiliere-amarante-st-roch-menton": "tirage_aleatoire",
+   "agence-immobiliere-century-21-moliere-menton": "anciennete_comparable",
+   "agence-immobiliere-century-21-moliere-roquebrune-cap-martin": "anciennete_comparable",
+   "agence-immobiliere-edouard-vii-menton": "anciennete_comparable",
+   "agence-immobiliere-laforet-menton": "anciennete_comparable",
+   "agence-immobiliere-laforet-menton-pieta": "anciennete_comparable",
+   "agence-les-palmiers": "anciennete_comparable",
+   "agence-pinci": "anciennete_comparable",
+   "ap-riviera-properties": "anciennete_comparable",
+   "azur-metropole-immobilier": "tirage_aleatoire",
+   "azur-patrimoine-immobilier": "tirage_aleatoire",
+   "bioves-immobilier-agence-immobiliere-a-menton": "tirage_aleatoire",
+   "cap-brune": "anciennete_comparable",
+   "cerutti-gestion-immobiliere": "tirage_aleatoire",
+   "destination-riviera": "anciennete_comparable",
+   "fci-menton": "tirage_aleatoire",
+   "giotto-immobilier-menton-centre": "anciennete_comparable",
+   "hemma-immobilier": "tirage_aleatoire",
+   "i-d-m-properties-transaction-gestion": "tirage_aleatoire",
+   "immobilia-re-agence-immobiliere-menton": "tirage_aleatoire",
+   "immobiltrend-group-real-estate": "tirage_aleatoire",
+   "immocenter": "tirage_aleatoire",
+   "immotop": "tirage_aleatoire",
+   "l-so-immobilier-cote-dazur": "anciennete_comparable",
+   "l-so-immobilier-transactions-cote-d-azur": "anciennete_comparable",
+   "limandat-real-estate-cap-martin": "tirage_aleatoire",
+   "locationgestion": "anciennete_comparable",
+   "marchetti-menton": "tirage_aleatoire",
+   "menton-riviera": "anciennete_comparable",
+   "nicevista-estate": "tirage_aleatoire",
+   "olmeta-immobilier-expert-syndic-roquebrune-cap-martin": "tirage_aleatoire",
+   "orpi-victoria-transac-estate": "anciennete_comparable",
+   "societe-de-gestion-immobiliere-de-menton": "anciennete_comparable",
+   "sogim-p-martin": "anciennete_comparable",
+   "sunrise-immobilier": "tirage_aleatoire",
+   "testa-immobilier": "tirage_aleatoire",
+   "top-loisirs": "anciennete_comparable",
+   "victoria-transac-immobilier-roquebrune-cap-martin": "anciennete_comparable"
+  },
+  "drand": {
+   "round": 34433812,
+   "url": "https://api.drand.sh/52db9ba70e0cc0f6eaf7803dd07447a1f5477735fd3f661792ba94600c84e971/public/34433812"
+  },
+  "bls_signature_verified_at_draw": true
+ }
+}

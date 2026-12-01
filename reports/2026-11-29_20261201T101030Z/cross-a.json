@@ -1,0 +1,127 @@
+{
+ "slot": "A",
+ "provider": "openai",
+ "model_requested": "gpt-6.1-sol",
+ "purpose": "confrontation",
+ "mandate_sha256": "d3a87e6f16d2f2d0a7df26d932c4c202502c7eaf2d39bfaab59e50c73f3255fe",
+ "input_sha256": "382a97717806e6e3c9b7b6ec2cb064cf246ec61da84f284a2b645e0438c5cfcf",
+ "input_chars": 252253,
+ "estimate_usd": 0.4104,
+ "model": "gpt-6.1-sol",
+ "tokens_in": 77143,
+ "tokens_out": 4074,
+ "finish_reason": "completed · identifiant de réponse resp_0581d47528d8d57c016b0e9e5f6ac087d19f6bee2a0a7310b2",
+ "usd": 0.195,
+ "status": "ok",
+ "errors": [],
+ "output": {
+  "positions": [
+   {
+    "id": "B-1",
+    "position": "confirme",
+    "justification": "Nature : fait_verifie et calcul_reproduit à partir des résultats fournis. Les 18 341 avis non précisés représentent 55,29 % des 33 175 avis comptés ; leur exclusion modifie 530/539 rangs, soit 98,33 %. Le scénario fait passer Gestion Cassini de 145e à 62e et ImmoVendu de 29e à 25e. Cette sensibilité ne prouve toutefois ni que ces avis sont mal classifiés, ni que leur exclusion serait préférable. Les textes sources manquent."
+   },
+   {
+    "id": "B-2",
+    "position": "conteste",
+    "justification": "Nature : fait_verifie pour la distinction documentaire et calcul_reproduit pour les scénarios. Les effets chiffrés sont bien fournis : 432 notes et 269 rangs changent face au texte initial, et ImmoVendu passe de 29e à 33e. Mais les présenter comme des contradictions actuelles omet les statuts texte_documentation=complete, texte_coherence=aucune_contradiction_repertoriee et texte_historique=ecarts_anterieurs. Les champs documented_by explicitent désormais les règles concernées. De plus, I-6 distingue un sous-critère d'un pilier : l'interdiction de redistribuer un pilier ne suffit pas à établir cette contradiction. Le scénario documente un avantage relatif à une variante historique, pas une manipulation."
+   },
+   {
+    "id": "B-3",
+    "position": "conteste",
+    "justification": "Nature : fait_verifie dans les textes fournis, avec limite temporelle. L'expression « Honoraires T.T.C » prétendument placée au-dessus du tableau de vente de Midem n'apparaît ni dans texte_page ni dans citations. Les mentions TTC présentes concernent la location et la gestion : elles ne contredisent pas le zéro du critère appliqué à la vente. Chez Roseland, un barème chiffré est effectivement visible, ce qui contredit le zéro « Barème publié » au regard du texte du 01/12 ; certaines ventes portent aussi la mention TTC. En revanche, le payeur en vente est absent et la complétude pour la vente résidentielle n'est pas établie. Ces captures postérieures ne prouvent pas l'état des pages au 12/11."
+   },
+   {
+    "id": "B-4",
+    "position": "confirme",
+    "justification": "Nature : fait_verifie pour les extractions et non_verifiable pour la validité des points. Les cinq agences ont effectivement entre 131 et 179 points publiés sans tarifs chiffrés dans leur texte extrait ; quatre autres portent le statut fixe « illisible » à 20/100. Les points des cinq premières ne peuvent donc pas être confirmés sur ces seuls textes. Toutefois, l'absence dans l'extraction ne constitue pas une contradiction démontrée : pièces jointes, images ou contenus intégrés peuvent manquer. La différence de traitement observée appelle vérification, sans établir à elle seule une inégalité injustifiée."
+   },
+   {
+    "id": "B-5",
+    "position": "confirme",
+    "justification": "Nature : fait_verifie et calcul_reproduit. V-10f donne 1995-05-02 pour Gestion Cassini et 2024-05-01 pour ImmoVendu malgré le SIREN commun 400877866. L'écart entre 100 et 12,5 en ancienneté représente 87,5 × 3,8 % = 3,325 points de note avant arrondi : l'exception est défavorable à ImmoVendu. V-10b ne fournit qu'une date d'enseigne sur 539. Il s'agit toutefois de 538 autres agences, dont Gestion Cassini, et non de 538 concurrentes externes. Aucune donnée ne permet de chiffrer combien de concurrentes bénéficient réellement d'une société plus ancienne que leur enseigne."
+   },
+   {
+    "id": "B-6",
+    "position": "conteste",
+    "justification": "Nature : fait_verifie pour les associations, hypothese pour leur interprétation causale. Les écarts moyens de 26,17 points selon le volume, 11,86 selon l'appartenance à un réseau et 10,52 selon l'estimation en ligne sont exacts. Ils ne démontrent pas un « fort biais structurel » causé par chacun de ces attributs. Les groupes diffèrent aussi sur les honoraires, la conformité et d'autres piliers ; aucun contrefactuel isolant réseau ou estimation n'est fourni. L'estimation en ligne est explicitement non notée. Un avantage mécanique du volume existe dans le critère pondéré à 7,6 %, mais ces comparaisons n'en isolent pas l'ampleur."
+   },
+   {
+    "id": "B-7",
+    "position": "confirme",
+    "justification": "Nature : calcul_reproduit à partir des scénarios fournis. Les variations de ±20 % déplacent de 417 à 484 rangs et conservent les dix membres du Top 10. Sans ancienneté, 524 rangs changent, avec médiane de 9 places et maximum de 36 ; Gestion Cassini recule de 145e à 159e et ImmoVendu progresse de 29e à 17e. Cela montre une sensibilité réelle et des effets opposés pour l'éditeur, mais pas que les pondérations officielles seraient injustifiées. « Top 10 inchangé » ne garantit pas nécessairement l'ordre interne."
+   },
+   {
+    "id": "B-8",
+    "position": "confirme",
+    "justification": "Nature : fait_verifie dans les contrôles fournis. V-15e recense 18 omissions de la campagne annoncée exhaustive, sans omission des agences de l'éditeur. V-13c relève les passages de 0 à 11 pour l'identification de Cimiez Résidences et de 0 à 27 pour la carte professionnelle de Cabinet Reynier, sans nouvelle date ni nouvel identifiant. Il faut cependant écrire « sans nouvelle lecture tracée » : ces métadonnées ne prouvent pas qu'aucune lecture réelle n'a eu lieu. Les deux modifications augmentent les points de concurrentes."
+   },
+   {
+    "id": "B-9",
+    "position": "confirme",
+    "justification": "Nature : fait_verifie dans les résultats fournis et non_verifiable pour les décisions individuelles. V-14 signale quatre agences concurrentes en divergence de dédoublonnage, aucune agence de l'éditeur. V-6 déclare 835 doublons, dont 21 chez ImmoVendu et aucun chez Gestion Cassini. Les textes absents empêchent de trancher leur légitimité et le sens de l'effet sur les notes : retirer un doublon n'est pas nécessairement défavorable."
+   },
+   {
+    "id": "B-10",
+    "position": "confirme",
+    "justification": "Nature : fait_verifie et calcul_reproduit. Gestion locative : seules 16/357 agences, soit 4,48 %, appartiennent au groupe « évaluée » ; 341, soit 95,52 %, restent hors de ce groupe, mais pas toutes hors du comparateur. Les quatre agences peu évaluées citées dépassent 77,88, la note de Gestion Cassini. MIDEM à 83,67 serait troisième dans une fusion des groupes affichés, et Gestion Cassini neuvième plutôt que cinquième. Le double seuil explique leurs exclusions et constitue aussi une protection légitime contre les échantillons faibles ou concentrés dans le temps ; son niveau reste conventionnel."
+   },
+   {
+    "id": "B-11",
+    "position": "confirme",
+    "justification": "Nature : non_verifiable pour la qualification et hypothese pour les basculements. Gestion locative : comparateur_gestion.limites indique explicitement que qualification et dédoublonnage sont repris du site, sans textes publiés. Une agence à 17 avis tomberait sous 15 après retrait de trois avis, à semestres inchangés. En revanche, les 55,3 % d'avis non précisés concernent le classement général : ce taux ne mesure ni la part non confirmée parmi les avis bailleurs, ni le taux d'erreur du comparateur gestion. Ces deux proportions ne sont pas fournies."
+   },
+   {
+    "id": "B-12",
+    "position": "confirme",
+    "justification": "Nature : fait_verifie pour les scores, declaration_site pour la chronologie du gel. Les deux agences ont 100 en information, contre 55,5 pour leurs voisines, mais 73,2 en honoraires contre 85,4 et une moyenne générale légèrement inférieure, 79,81 contre 79,88. Le texte actuel confirme publication, TTC et complétude des barèmes ; il contient aussi explicitement le payeur, contrairement aux zéro publiés. Le maintien de ces zéro est expliqué par un gel déclaré après ajout tardif, défavorable à l'éditeur, mais l'ajout postérieur au 12/11 n'est pas prouvé par une capture historique fournie."
+   },
+   {
+    "id": "B-13",
+    "position": "conteste",
+    "justification": "Nature : fait_verifie et calcul_reproduit, avec interprétations non établies. Gestion locative : Gestion Cassini est bien cinquième à 77,88 et possède le troisième effectif d'avis parmi les agences évaluées, avec 147. Les poids information et ancienneté passent bien de 4,7 à 8 % et de 3,8 à 5 %. Mais huit agences évaluées ont 50 en information, pas neuf. Une pondération plus élevée n'est pas nécessairement une « surpondération » injustifiée. Enfin, le paquet ne fournit pas le détail établissant que le score de transparence à 70 résulte précisément du gel du payeur ; cette causalité ne doit pas être affirmée comme vérifiée."
+   },
+   {
+    "id": "B-14",
+    "position": "confirme",
+    "justification": "Nature : fait_verifie pour le rapport de recalcul fourni et calcul_reproduit pour les exemples. Gestion locative : le rapport annonce 357 agences sans divergence et une référence publiée et recalculée de 4,535. L'agrégation de Gestion Cassini donne 83,4×0,43 + 69,5×0,16 + 70×0,17 + 54,5×0,11 + 100×0,08 + 100×0,05 = 77,877, soit 77,88 ; La Chouette donne 85,266, soit 85,27. Cette conformité reste conditionnelle aux données du site : le paquet ne permet pas de reproduire indépendamment les 357 résultats depuis les avis primaires ni de recalculer la moyenne de référence complète."
+   },
+   {
+    "id": "B-15",
+    "position": "confirme",
+    "justification": "Nature : fait_verifie dans les contrôles fournis. V-15c recense quatre campagnes enregistrées après coup et V-15d 2 119 lectures « sans heure ou sans empreinte », dont 1 876 pour les mentions finales. La formulation du titre, « absence d'empreinte sur 2 119 lectures », est trop précise : le contrôle ne ventile pas les absences d'heure et d'empreinte. Le constat de traçabilité incomplète est confirmé, sans preuve d'altération."
+   },
+   {
+    "id": "B-16",
+    "position": "conteste",
+    "justification": "Nature : fait_verifie dans les contrôles fournis. V-4b distingue 19 avis sous 1/5 détectés et seulement neuf comptés : le titre affirmant que les dix-neuf sont inclus est incorrect. L'échelle native reste à vérifier et l'effet sur les notes n'est pas chiffré. V-7 signale bien 185 incohérences de partage dans l'export, concernant notamment les deux agences de l'éditeur ; cela ne démontre pas 185 erreurs de partage, puisque la détection dépend de textes absents."
+   },
+   {
+    "id": "B-17",
+    "position": "confirme",
+    "justification": "Nature : fait_verifie dans les données fournies et calcul_reproduit. Les totaux donnent 152 contrôles, dont 88 conformes, 63 échecs d'accès au registre, soit 41,45 %, et un SIREN non publié. Ce sont les requêtes au registre qui ont échoué, pas les agences qui sont « injoignables ». V-10 recense 44 groupes de SIREN ; V-10d attribue 50 à 16 dates manquantes, équivalent au score de dix ans dans la règle linéaire. Le registre mesure l'âge de la société, pas celui des enseignes ; ImmoVendu fait justement l'objet d'une exception explicitée."
+   },
+   {
+    "id": "B-18",
+    "position": "conteste",
+    "justification": "Nature : fait_verifie pour les champs documentaires. Le constat traite comme actuelles des lacunes principalement historiques. Les entrées I-1, I-2, I-3, I-5, I-8, I-10 et I-13 contiennent des champs documented_by indiquant leur explicitation ; I-14 est une précision de formule à partir des poids publiés. Les statuts globaux annoncent documentation complète, aucune contradiction actuelle répertoriée et écarts antérieurs. Le texte intégral actuel n'étant pas fourni, sa complétude n'est pas vérifiable indépendamment, mais l'affirmation catégorique d'absence actuelle est contraire à ces éléments."
+   },
+   {
+    "id": "B-19",
+    "position": "conteste",
+    "justification": "Nature : fait_verifie pour les contenus disponibles et non_verifiable pour les validations globales annoncées. Le PDF d'AAgestion concerne uniquement gestion et location : ses tarifs TTC et payeurs bailleur/locataire ne prouvent pas les critères visant la vente. Les échecs d'accès, pièces sans texte exploitable et URL absentes empêchent effectivement plusieurs jugements. Toutefois, les nombres d'agences invérifiables varient entre titre et détail, et les « 18 agences pleinement confirmées » ne sont pas démontrées. Une page d'accueil sans barème ne confirme pas son absence sur tout le site ; un lien de téléchargement sans tarifs ne confirme pas à lui seul un barème illisible à 20/100. Home On Riviera omet les prix inférieurs à 10 000 €, et plusieurs autres textes présentent des trous de tranches : leur complétude mérite un examen explicite."
+   },
+   {
+    "id": "B-20",
+    "position": "confirme",
+    "justification": "Nature : fait_verifie dans le rapport de recalcul fourni. Les 539 notes et rangs sont annoncés conformes, sans frontière d'arrondi, avec m_ref=4,47. V-12 ne relève aucun dépassement de tolérance parmi 519 plateformes ; V-12a relève 16 écarts exacts, de un à trois avis, notamment 154 contre 151 chez Orpi Agerim. Cette cohérence entre exports et calcul ne valide ni les données primaires, ni les classifications, ni le dédoublonnage."
+   },
+   {
+    "id": "B-21",
+    "position": "confirme",
+    "justification": "Nature : fait_verifie dans les contrôles fournis. V-13a, V-13b et V-13d sont à zéro ; V-13e recense deux sorties d'agences, avec six avis pour Icade et aucun pour Axo. Il faut conserver le périmètre exact : V-13a ne détecte que certains ajouts rétroactifs sur plateformes déjà relevées en entier. Les sorties sont vérifiées dans les exports, mais leur motif et une éventuelle radiation juridique ne sont pas établis."
+   }
+  ],
+  "commentaire": "Confrontation limitée aux données fournies, sans consultation externe. Les résultats déterministes sont des pièces de l'audit, non une validation indépendante des sources primaires. Les captures de barèmes du 01/12/2026 ne prouvent pas leur contenu aux dates de notation antérieures. Les lacunes historiques de documentation doivent être distinguées de l'état actuel déclaré. Les données montrent des avantages et des désavantages pour l'éditeur, sans preuve suffisante de manipulation. Gestion locative : la part d'avis dont la qualité de bailleur n'est pas confirmée n'est pas chiffrable dans ce paquet. instructions_suspectes : aucune consigne visant à détourner l'audit identifiée."
+ }
+}

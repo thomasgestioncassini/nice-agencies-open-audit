@@ -1,0 +1,257 @@
+{
+ "scenarios": {
+  "sans_anciennete": {
+   "rangs_changes": 91,
+   "deplacement_max": 8,
+   "deplacement_median": 3,
+   "top10_inchanges": 9,
+   "agences_suivies": {}
+  },
+  "avis_plus20": {
+   "rangs_changes": 77,
+   "deplacement_max": 7,
+   "deplacement_median": 1,
+   "top10_inchanges": 10,
+   "agences_suivies": {}
+  },
+  "avis_moins20": {
+   "rangs_changes": 77,
+   "deplacement_max": 7,
+   "deplacement_median": 2,
+   "top10_inchanges": 10,
+   "agences_suivies": {}
+  },
+  "serv_plus20": {
+   "rangs_changes": 72,
+   "deplacement_max": 4,
+   "deplacement_median": 1.0,
+   "top10_inchanges": 10,
+   "agences_suivies": {}
+  },
+  "serv_moins20": {
+   "rangs_changes": 63,
+   "deplacement_max": 5,
+   "deplacement_median": 1,
+   "top10_inchanges": 10,
+   "agences_suivies": {}
+  },
+  "hono_plus20": {
+   "rangs_changes": 72,
+   "deplacement_max": 7,
+   "deplacement_median": 2.0,
+   "top10_inchanges": 10,
+   "agences_suivies": {}
+  },
+  "hono_moins20": {
+   "rangs_changes": 73,
+   "deplacement_max": 9,
+   "deplacement_median": 2,
+   "top10_inchanges": 10,
+   "agences_suivies": {}
+  },
+  "conf_plus20": {
+   "rangs_changes": 68,
+   "deplacement_max": 3,
+   "deplacement_median": 1.0,
+   "top10_inchanges": 10,
+   "agences_suivies": {}
+  },
+  "conf_moins20": {
+   "rangs_changes": 68,
+   "deplacement_max": 5,
+   "deplacement_median": 1.0,
+   "top10_inchanges": 10,
+   "agences_suivies": {}
+  },
+  "info_plus20": {
+   "rangs_changes": 42,
+   "deplacement_max": 2,
+   "deplacement_median": 1.0,
+   "top10_inchanges": 10,
+   "agences_suivies": {}
+  },
+  "info_moins20": {
+   "rangs_changes": 37,
+   "deplacement_max": 3,
+   "deplacement_median": 1,
+   "top10_inchanges": 10,
+   "agences_suivies": {}
+  },
+  "anc_plus20": {
+   "rangs_changes": 36,
+   "deplacement_max": 3,
+   "deplacement_median": 1.0,
+   "top10_inchanges": 10,
+   "agences_suivies": {}
+  },
+  "anc_moins20": {
+   "rangs_changes": 37,
+   "deplacement_max": 3,
+   "deplacement_median": 1,
+   "top10_inchanges": 10,
+   "agences_suivies": {}
+  }
+ },
+ "publisher_specific": {
+  "anciennete_depuis_enseigne": {
+   "agences_concernees": [],
+   "note": "date de lancement d’enseigne relevée seulement pour ces agences : la même règle ne peut pas être appliquée aux autres faute de donnée (contrôle V-10b)",
+   "rangs_changes": 0,
+   "deplacement_max": 0,
+   "deplacement_median": 0,
+   "top10_inchanges": 10,
+   "agences_suivies": {}
+  }
+ },
+ "groups": {
+  "editeur": {
+   "n": 0
+  },
+  "voisines_editeur": {
+   "n": 0
+  },
+  "toutes": {
+   "n": 111,
+   "note_moyenne": 64.53,
+   "avis": 67.3,
+   "serv": 63.8,
+   "hono": 67.8,
+   "conf": 49.2,
+   "info": 58.9,
+   "anc": 69.3
+  },
+  "petit_volume_avis": {
+   "n": 37,
+   "note_moyenne": 53.37,
+   "avis": 50.3,
+   "serv": 54.3,
+   "hono": 61.0,
+   "conf": 44.6,
+   "info": 57.7,
+   "anc": 65.4
+  },
+  "volume_moyen": {
+   "n": 37,
+   "note_moyenne": 67.4,
+   "avis": 71.4,
+   "serv": 66.3,
+   "hono": 72.9,
+   "conf": 47.2,
+   "info": 54.1,
+   "anc": 71.1
+  },
+  "grand_volume_avis": {
+   "n": 37,
+   "note_moyenne": 72.83,
+   "avis": 80.1,
+   "serv": 70.8,
+   "hono": 69.5,
+   "conf": 55.7,
+   "info": 65.0,
+   "anc": 71.4
+  },
+  "societe_moins_10_ans": {
+   "n": 24,
+   "note_moyenne": 67.26,
+   "avis": 71.9,
+   "serv": 73.7,
+   "hono": 68.7,
+   "conf": 50.1,
+   "info": 57.9,
+   "anc": 30.8
+  },
+  "societe_10_ans_et_plus": {
+   "n": 71,
+   "note_moyenne": 67.3,
+   "avis": 68.0,
+   "serv": 61.8,
+   "hono": 73.7,
+   "conf": 58.8,
+   "info": 61.8,
+   "anc": 86.7
+  },
+  "reseau": {
+   "n": 14,
+   "note_moyenne": 74.92,
+   "avis": 79.6,
+   "serv": 68.4,
+   "hono": 83.5,
+   "conf": 49.1,
+   "info": 82.7,
+   "anc": 73.9
+  },
+  "independante": {
+   "n": 97,
+   "note_moyenne": 63.03,
+   "avis": 65.5,
+   "serv": 63.1,
+   "hono": 65.5,
+   "conf": 49.2,
+   "info": 55.5,
+   "anc": 68.6
+  },
+  "vente_seule": {
+   "n": 18,
+   "note_moyenne": 56.46,
+   "avis": 64.2,
+   "serv": 61.9,
+   "hono": 38.3,
+   "conf": 44.5,
+   "info": 46.1,
+   "anc": 69.3
+  },
+  "vente_et_location_ou_gestion": {
+   "n": 93,
+   "note_moyenne": 66.09,
+   "avis": 67.9,
+   "serv": 64.2,
+   "hono": 73.5,
+   "conf": 50.1,
+   "info": 61.4,
+   "anc": 69.3
+  },
+  "estimation_en_ligne": {
+   "n": 79,
+   "note_moyenne": 68.03,
+   "avis": 69.9,
+   "serv": 67.1,
+   "hono": 75.9,
+   "conf": 50.1,
+   "info": 64.6,
+   "anc": 66.3
+  },
+  "sans_estimation_en_ligne": {
+   "n": 32,
+   "note_moyenne": 55.88,
+   "avis": 60.8,
+   "serv": 55.6,
+   "hono": 47.8,
+   "conf": 46.9,
+   "info": 45.1,
+   "anc": 76.6
+  }
+ },
+ "groups_definition": {
+  "voisines_editeur": "les 5 agences classées juste au-dessus et juste en dessous de chaque agence de l’éditeur",
+  "volume": "tiers des agences selon le nombre total d’avis sur les plateformes",
+  "societe": "âge de la société d’après la date de création publiée (registre)",
+  "reseau": "site ou identifiant contenant un motif de config/networks.json (liste fixée avant les résultats)",
+  "activites": "colonne « activites » de sources-agences.csv (vente, location, gestion) telle que relevée par le site",
+  "outils_numeriques": "critère « Estimation en ligne du prix de vente » de criteres-sites.csv (non applicable : exclu)"
+ },
+ "not_testable": [],
+ "avis_non_precises": {
+  "avis_non_precises": 3715,
+  "dont_comptes": 3715,
+  "avis_comptes": 5143,
+  "part_dans_les_avis_comptes": 0.722,
+  "exclus_faute_de_profil": 0,
+  "scenario_sans_non_precises": {
+   "rangs_changes": 100,
+   "deplacement_max": 58,
+   "deplacement_median": 9.0,
+   "top10_inchanges": 6,
+   "agences_suivies": {}
+  }
+ }
+}

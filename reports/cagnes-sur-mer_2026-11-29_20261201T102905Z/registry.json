@@ -1,0 +1,416 @@
+{
+ "rows": [
+  {
+   "agence": "aequalis-immobilier-a-saint-laurent-du-var",
+   "siren": "391409810",
+   "statut": "conforme",
+   "date_publiee": "1993-01-29",
+   "date_registre": "1993-01-29",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=391409810&per_page=1",
+   "sha256": "70cb693e8cb6b55bc9da555fed8d25cfd388d2c8c6771a7a32468015ce3be1bb"
+  },
+  {
+   "agence": "agence-de-cagnes",
+   "statut": "siren_non_publie"
+  },
+  {
+   "agence": "agence-fonciere",
+   "siren": "917864795",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "agence-immo-sud-av-des-oliviers",
+   "siren": "935219964",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "agence-immobilier-vence",
+   "siren": "831230156",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "agence-immobiliere",
+   "siren": "818162802",
+   "statut": "conforme",
+   "date_publiee": "2016-02-01",
+   "date_registre": "2016-02-01",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=818162802&per_page=1",
+   "sha256": "62627862598bd74e50b8b69695dcfd6a54130e39f7f4bfaab50c25100f5964f6"
+  },
+  {
+   "agence": "agence-immobiliere-century-21-villas-d-azur",
+   "siren": "892210998",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "agence-immobiliere-horizon-immo",
+   "siren": "818162802",
+   "statut": "conforme",
+   "date_publiee": "2016-02-01",
+   "date_registre": "2016-02-01",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=818162802&per_page=1",
+   "sha256": "62627862598bd74e50b8b69695dcfd6a54130e39f7f4bfaab50c25100f5964f6"
+  },
+  {
+   "agence": "agence-immobiliere-lamy-prom-de-la-plage",
+   "siren": "487530099",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "agence-immobiliere-loic-simeone-immobilier-saint-laurent-du-var",
+   "siren": "818162802",
+   "statut": "conforme",
+   "date_publiee": "2016-02-01",
+   "date_registre": "2016-02-01",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=818162802&per_page=1",
+   "sha256": "62627862598bd74e50b8b69695dcfd6a54130e39f7f4bfaab50c25100f5964f6"
+  },
+  {
+   "agence": "agence-port-immo",
+   "siren": "522005586",
+   "statut": "conforme",
+   "date_publiee": "2010-04-14",
+   "date_registre": "2010-04-14",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=522005586&per_page=1",
+   "sha256": "dbe9589d2e77f3a3f8f5b7f06c322e354fc91b34244b01e82514cea483bbf4d7"
+  },
+  {
+   "agence": "agence-real-immobilier-agence-immobiliere-a-vence",
+   "siren": "831230156",
+   "statut": "conforme",
+   "date_publiee": "2017-08-01",
+   "date_registre": "2017-08-01",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=831230156&per_page=1",
+   "sha256": "fb7001e9b537a2e3aae461d22bf21419960701aeab756d0dbc4060eebc880bfe"
+  },
+  {
+   "agence": "agences-vence-immo",
+   "siren": "502722960",
+   "statut": "conforme",
+   "date_publiee": "2008-02-06",
+   "date_registre": "2008-02-06",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=502722960&per_page=1",
+   "sha256": "683dbcaf770778b1ea9c9633eb55c5f8f3cef8950ddc83743d4b81cb060509ad"
+  },
+  {
+   "agence": "angelique-agency-agence-immobiliere-vence",
+   "siren": "929102838",
+   "statut": "conforme",
+   "date_publiee": "2024-05-10",
+   "date_registre": "2024-05-10",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=929102838&per_page=1",
+   "sha256": "17e973122691374ce2a8001552b0bb11a29b2336be9d83bc38f60492c0fa7d65"
+  },
+  {
+   "agence": "atrio-immobilier-cagnes-sur-mer",
+   "siren": "794457184",
+   "statut": "conforme",
+   "date_publiee": "2013-07-18",
+   "date_registre": "2013-07-18",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=794457184&per_page=1",
+   "sha256": "2a5d94078978087834d855f701e1b901093bc20e7624374d4588703b08f4c12b"
+  },
+  {
+   "agence": "atrio-immobilier-cagnes-sur-mer-centre-ville",
+   "siren": "794457184",
+   "statut": "conforme",
+   "date_publiee": "2013-07-18",
+   "date_registre": "2013-07-18",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=794457184&per_page=1",
+   "sha256": "2a5d94078978087834d855f701e1b901093bc20e7624374d4588703b08f4c12b"
+  },
+  {
+   "agence": "atrio-immobilier-neuf",
+   "siren": "794457184",
+   "statut": "conforme",
+   "date_publiee": "2013-07-18",
+   "date_registre": "2013-07-18",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=794457184&per_page=1",
+   "sha256": "2a5d94078978087834d855f701e1b901093bc20e7624374d4588703b08f4c12b"
+  },
+  {
+   "agence": "atrio-immobilier-saint-laurent-du-var",
+   "siren": "794457184",
+   "statut": "conforme",
+   "date_publiee": "2013-07-18",
+   "date_registre": "2013-07-18",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=794457184&per_page=1",
+   "sha256": "2a5d94078978087834d855f701e1b901093bc20e7624374d4588703b08f4c12b"
+  },
+  {
+   "agence": "cabinet-europazur-av-de-nice",
+   "siren": "958804866",
+   "statut": "conforme",
+   "date_publiee": "1958-01-01",
+   "date_registre": "1958-01-01",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=958804866&per_page=1",
+   "sha256": "1a0ca10f582a8280fbfa64ad3d5ed96480d3bcbe99b8e8c1d63f95f5107ea67c"
+  },
+  {
+   "agence": "cabinet-roulland-cagnes-sur-mer",
+   "siren": "438200032",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "cabinet-roulland-vence",
+   "siren": "438200032",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "century-21-villas-d-azur",
+   "siren": "892210998",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "chez-soi-immo-a-cagnes-sur-mer",
+   "siren": "823414644",
+   "statut": "conforme",
+   "date_publiee": "2016-10-13",
+   "date_registre": "2016-10-13",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=823414644&per_page=1",
+   "sha256": "a0ffe8acc9d4ec904215d8168af96f1ef8ecce9deb010484f9bb2b89dcfc5db2"
+  },
+  {
+   "agence": "delain-immobilier-cagnes-sur-mer",
+   "siren": "402768543",
+   "statut": "conforme",
+   "date_publiee": "1995-09-28",
+   "date_registre": "1995-09-28",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=402768543&per_page=1",
+   "sha256": "743183465d146129149a2b85e00da53639094069c55b4c2d3db711c18b6934b2"
+  },
+  {
+   "agence": "home-immo",
+   "siren": "528622772",
+   "statut": "conforme",
+   "date_publiee": "2010-11-15",
+   "date_registre": "2010-11-15",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=528622772&per_page=1",
+   "sha256": "17cb45b218cabd9a9971f5e3d152b6d54b8be5e8df16a25c216653c8033264b0"
+  },
+  {
+   "agence": "home-immo-cagnes-sur-mer",
+   "siren": "528622772",
+   "statut": "conforme",
+   "date_publiee": "2010-11-15",
+   "date_registre": "2010-11-15",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=528622772&per_page=1",
+   "sha256": "17cb45b218cabd9a9971f5e3d152b6d54b8be5e8df16a25c216653c8033264b0"
+  },
+  {
+   "agence": "immobiliere-villette",
+   "statut": "siren_non_publie"
+  },
+  {
+   "agence": "immorevel-vence",
+   "siren": "502722960",
+   "statut": "conforme",
+   "date_publiee": "2008-02-06",
+   "date_registre": "2008-02-06",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=502722960&per_page=1",
+   "sha256": "683dbcaf770778b1ea9c9633eb55c5f8f3cef8950ddc83743d4b81cb060509ad"
+  },
+  {
+   "agence": "k-m-commercialisation",
+   "statut": "siren_non_publie"
+  },
+  {
+   "agence": "l-agence-azureenne",
+   "siren": "917864795",
+   "statut": "conforme",
+   "date_publiee": "2022-07-22",
+   "date_registre": "2022-07-22",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=917864795&per_page=1",
+   "sha256": "ad2b6dc3bbb6829ded81e0e768e42c51957ee2f1fda4028e96e29857b98c10b7"
+  },
+  {
+   "agence": "l-agence-privee-immobilier",
+   "siren": "834786493",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "la-pinede-immobilier-cagnes-sur-mer",
+   "siren": "788714418",
+   "statut": "conforme",
+   "date_publiee": "2012-10-09",
+   "date_registre": "2012-10-09",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=788714418&per_page=1",
+   "sha256": "fe28aa8ba2c0ec3d9326bde177bcea31f56425e5614d0d78973f6175b077b8f3"
+  },
+  {
+   "agence": "la-residence-agence-immobiliere-a-cagnes-sur-mer",
+   "siren": "953638392",
+   "statut": "conforme",
+   "date_publiee": "2023-06-16",
+   "date_registre": "2023-06-16",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=953638392&per_page=1",
+   "sha256": "48cdd775edec942d5b8b56e8bd93d87b52393dd699dadcc83519f0e0a0177c5a"
+  },
+  {
+   "agence": "lmnp-immobilier",
+   "siren": "434503462",
+   "statut": "conforme",
+   "date_publiee": "2001-01-01",
+   "date_registre": "2001-01-01",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=434503462&per_page=1",
+   "sha256": "bdf5975b04ba32032eda6c2ece294970f54895ec8ef657421b1090600b28fce9"
+  },
+  {
+   "agence": "martinez-immobilier-cros-de-cagnes",
+   "siren": "488725375",
+   "statut": "conforme",
+   "date_publiee": "2006-02-22",
+   "date_registre": "2006-02-22",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=488725375&per_page=1",
+   "sha256": "befff88392f17bd4576ab7b165dd4db993a1df6d6e5c93d281382b7b7e9f6d96"
+  },
+  {
+   "agence": "mavimo",
+   "statut": "siren_non_publie"
+  },
+  {
+   "agence": "mon-chasseur-immo",
+   "siren": "750668790",
+   "statut": "conforme",
+   "date_publiee": "2012-03-30",
+   "date_registre": "2012-03-30",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=750668790&per_page=1",
+   "sha256": "5d28d0e8d438587e432886db44e96eac895694f15a52bc6dabfde3946188bfc5"
+  },
+  {
+   "agence": "orpi-cagnes-sur-mer-immobiliere-gti-la-plage",
+   "siren": "320597727",
+   "statut": "conforme",
+   "date_publiee": "1981-01-01",
+   "date_registre": "1981-01-01",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=320597727&per_page=1",
+   "sha256": "553454b2d341141672a68e3d87392f70d442b07b225f08d77e1110626cc23ed8"
+  },
+  {
+   "agence": "orpi-vence-immobiliere-gti-caracache",
+   "siren": "320597727",
+   "statut": "conforme",
+   "date_publiee": "1981-01-01",
+   "date_registre": "1981-01-01",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=320597727&per_page=1",
+   "sha256": "553454b2d341141672a68e3d87392f70d442b07b225f08d77e1110626cc23ed8"
+  },
+  {
+   "agence": "ovimmo-consulting",
+   "siren": "401368998",
+   "statut": "conforme",
+   "date_publiee": "1995-05-15",
+   "date_registre": "1995-05-15",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=401368998&per_page=1",
+   "sha256": "301c73d63b8456c3516e25f8321ac631302932b64cad2c1e1fae1e436e504ad7"
+  },
+  {
+   "agence": "portissim-immobilier-cagnes-sur-mer",
+   "siren": "401368998",
+   "statut": "conforme",
+   "date_publiee": "1995-05-15",
+   "date_registre": "1995-05-15",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=401368998&per_page=1",
+   "sha256": "301c73d63b8456c3516e25f8321ac631302932b64cad2c1e1fae1e436e504ad7"
+  },
+  {
+   "agence": "portissim-immobilier-saint-laurent-du-var",
+   "siren": "401368998",
+   "statut": "conforme",
+   "date_publiee": "1995-05-15",
+   "date_registre": "1995-05-15",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=401368998&per_page=1",
+   "sha256": "301c73d63b8456c3516e25f8321ac631302932b64cad2c1e1fae1e436e504ad7"
+  },
+  {
+   "agence": "puccetti-vence-immobilier",
+   "siren": "449554682",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "tourrettes-sur-loup-immobilier",
+   "siren": "441195377",
+   "statut": "conforme",
+   "date_publiee": "2002-03-01",
+   "date_registre": "2002-03-01",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=441195377&per_page=1",
+   "sha256": "5e44bef8141c030c309627c6e9a7eeda998785801c4d68fe0656a194bcb05374"
+  }
+ ],
+ "counts": {
+  "conforme": 30,
+  "siren_non_publie": 4,
+  "registre_injoignable": 10
+ },
+ "limite": "le registre donne la date de création de la société, pas celle de l’enseigne ; une enseigne récente exploitée par une société ancienne ne peut pas être détectée ainsi"
+}

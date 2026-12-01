@@ -1,0 +1,142 @@
+{
+ "slot": "B",
+ "provider": "google",
+ "model_requested": "gemini-4-hydrogen",
+ "purpose": "confrontation",
+ "mandate_sha256": "a5d4b7aa13fc5b6f60752f1d938ba2b756a150d6e3b3f3dc72e1baf2622b4d12",
+ "input_sha256": "fb9ae2686bb15e22f8a2fe8ea49343ab2b6fc508cbd2141d0a8169f9bd0c0f83",
+ "input_chars": 127032,
+ "estimate_usd": 0.5152,
+ "model": "gemini-4-hydrogen",
+ "tokens_in": 43044,
+ "tokens_out": 11003,
+ "finish_reason": "STOP · identifiant de réponse vKMOa8XAEPmMur8P1df76AM",
+ "usd": 0.1471,
+ "status": "ok",
+ "errors": [],
+ "output": {
+  "positions": [
+   {
+    "id": "A-1",
+    "position": "confirme",
+    "justification": "Les chiffres sont exacts dans tests_biais.avis_non_precises : 3 390 avis non précisés sur 4 493 avis comptés (part de 0,755), et le scénario sans ces avis déplace 85 rangs sur 92 (médiane 8, maximum 42, 8 membres du top 10 conservés). La réserve sur l'absence des textes et profils individuels est fondée."
+   },
+   {
+    "id": "A-2",
+    "position": "confirme",
+    "justification": "Dans baremes_relus, immotop et immobiltrend-group-real-estate ont reçu le forfait 20/100 (« barème trouvé mais illisible ») le 21/11/2026 alors que leurs PDF relus le 01/12/2026 (statut « lu ») contiennent bien les tarifs de vente, les mentions TTC/TVA comprise, et pour immotop la désignation du vendeur par défaut. L'incertitude liée à l'écart de date avec le 21/11 est correctement signalée."
+   },
+   {
+    "id": "A-3",
+    "position": "confirme",
+    "justification": "Pour olmeta-immobilier-expert-syndic-roquebrune-cap-martin, points_publies indique 0/30 sur « Montants TTC » le 21/11/2026, ce que contredit l'en-tête explicite du PDF relu le 01/12/2026 (« Prix TTC au taux de TVA actuel de 20% »). La confirmation des points de publication (67), de payeur (0 pour la vente) et de complétude (34, avec réserves sur les bornes exactes) est exacte."
+   },
+   {
+    "id": "A-4",
+    "position": "confirme",
+    "justification": "SARL GESTION CASSINI édite le classement et exploite gestion-cassini et immovendu (classement.editeur, classement.agences_editeur), tout en administrant le dépôt de tirage (echantillon.commitment). Bien qu'aucune de ses agences ne soit classée à Menton (agences_editeur vide, editeur.n = 0), le conflit d'intérêts structurel à l'échelle du marché régional subsiste sans preuve de manipulation locale."
+   },
+   {
+    "id": "A-5",
+    "position": "confirme",
+    "justification": "resultats_deterministes.statuts indique explicitement donnees_primaires = non_verifiees et dedoublonnage = non_verifie. L'absence des textes bruts d'avis et des étiquettes individuelles empêche tout contrôle des classifications primaires (profils, doublons, problèmes signalés pesant 15,1 points et qualité 30,1 points d'après I-9 et I-14)."
+   },
+   {
+    "id": "A-6",
+    "position": "confirme",
+    "justification": "Les moyennes de tests_biais.groups confirment un écart de 16,93 points entre réseaux (79,87 sur 11 agences) et indépendantes (62,94 sur 81 agences), notamment sur les honoraires (90,9 contre 54,7) et l'information (81,6 contre 54,2), ainsi qu'un écart de 21,59 points entre grand volume (74,36 ; n=32) et petit volume (52,77 ; n=30). La réserve sur l'absence de causalité et le poids explicite du volume (7,6 % selon I-14) est rigoureuse."
+   },
+   {
+    "id": "A-7",
+    "position": "confirme",
+    "justification": "L'ancienneté pèse 3,8 % (classement.methode.poids.anc) et V-10d attribue 50/100 (équivalent à 10 ans, soit 1,9 point) aux 6 agences sans date. Le scénario sans_anciennete modifie 78 rangs (médiane 2,0, maximum 7, 9 membres du top 10 inchangés). Par ailleurs, les sociétés de moins de 10 ans (68,63 ; n=24) devancent en moyenne celles de 10 ans et plus (65,62 ; n=62)."
+   },
+   {
+    "id": "A-8",
+    "position": "confirme",
+    "justification": "recalcul.m_ref vaut 4,47 et la règle I-2 définit cette référence comme une moyenne simple des notes moyennes des agences niçoises listées dans agregats-plateformes.csv (avec l'exemple 4,453 au 15/11/2026). Le paquet de Menton ne contenant pas les notes niçoises, ce paramètre n'est pas recalculable ici."
+   },
+   {
+    "id": "A-9",
+    "position": "confirme",
+    "justification": "La règle I-7 montre que les sous-critères, piliers et notes finales sont arrondis alors que le texte évoque une « note exacte », ce qui modifie 67 notes et 2 rangs (déplacement maximal de 1 place, top 10 inchangé dans effet_des_regles_vs_texte_initial.I-7). La règle I-11 confirme le départage incluant tous les profils d'avis puis l'ordre de la base, sans impact de rang dans ce relevé."
+   },
+   {
+    "id": "A-10",
+    "position": "confirme",
+    "justification": "Malgré les statuts texte_documentation = complete et texte_coherence = aucune_contradiction_repertoriee, regles_appliquees_absentes_ou_contraires_au_texte recense deux contradictions (I-4 et I-7), deux ambiguïtés (I-6 et I-11) et des points non documentés. La distinction entre I-6 (sous-critère vs pilier) et I-4, ainsi que l'effet cumulé limité (2 rangs, 1 place max), est fidèle aux données."
+   },
+   {
+    "id": "A-11",
+    "position": "confirme",
+    "justification": "Les règles I-1 (poids fixe 0,5 sans profil ni date pour les plateformes incomplètes), I-6 (redistribution de la régularité absente), I-14 (problèmes passant de 15,1 % à 19,9 % si le critère réponse est retiré) et I-8 (périmètre des avis négatifs relevés) montrent que l'incomplétude des données modifie la pondération effective, bien que le nombre d'agences touchées ne soit pas fourni."
+   },
+   {
+    "id": "A-12",
+    "position": "confirme",
+    "justification": "Le contrôle V-7 signale 3 écarts (« count: 3 ») entre le nombre déclaré d'agences partageant un avis et celui visible dans l'export pour immobiltrend-group-real-estate et limandat-real-estate-cap-martin. En l'absence des textes d'avis (I-13) et avec un dédoublonnage non vérifié (V-6 = 0), ces écarts restent inexpliqués sans prouver d'erreur de calcul."
+   },
+   {
+    "id": "A-13",
+    "position": "confirme",
+    "justification": "Le barème de agence-immobiliere-amarante-st-roch-menton mentionne « 3.825 € + TVA 20 % » jusqu'à 76 225 € puis « 6% TTC » au-dessus, et précise une base « prix net vendeur » sans désigner le payeur. Publication (67), payeur (0) et complétude (34) sont confirmés, et la réserve sur la notation TTC (30) selon que la TVA calculable suffit ou non est justifiée."
+   },
+   {
+    "id": "A-14",
+    "position": "confirme",
+    "justification": "Les textes relus confirment pour azur-metropole-immobilier les points 67/0/0/0 (barème habitation plafonné à 2 000 000 €, TTC et locataire limités à l'exemple locatif) et pour bioves-immobilier-agence-immobiliere-a-menton les points 67/0/0/34 (taux de vente sans TTC ni payeur, avec mention « > 300 001 € »). Pour azur-patrimoine-immobilier (67/0/0/34), les plafonds des tableaux (20 M€ habitation, 2 M€ commercial) justifient la réserve sur la complétude."
+   },
+   {
+    "id": "A-15",
+    "position": "confirme",
+    "justification": "Les extraits disponibles ne permettent pas de vérifier les critères tarifaires publiés : agence-europeenne (67/30/0/34) et marchetti-menton (67/30/48/34) n'affichent aucun tarif dans texte_page (seulement un lien « Download fees » pour Marchetti), et i-d-m-properties-transaction-gestion (67/30/0/0) a un PDF au statut contenu_insuffisant."
+   },
+   {
+    "id": "A-16",
+    "position": "confirme",
+    "justification": "Les cinq autres agences notées 20/100 pour barème illisible correspondent dans baremes_relus à des pages sans tarifs extraits (agence-centrale-transaction, cerutti-gestion-immobiliere, nicevista-estate), une erreur HTTP (hemma-immobilier) ou un PDF non exploité (immocenter, contenu_insuffisant). Aucune ne permet de confirmer les quatre critères ni de distinguer absence réelle et échec technique."
+   },
+   {
+    "id": "A-17",
+    "position": "confirme",
+    "justification": "V-10 recense 10 groupes de même SIREN couvrant 23 agences avec une ancienneté identique, et V-10b indique 0 date d'enseigne relevée sur 92 agences (avec 0 exception en V-10c, V-10e et V-10f). Comme l'indique registre_entreprises.limite, seule l'ancienneté juridique de la société est mesurée."
+   },
+   {
+    "id": "A-18",
+    "position": "confirme",
+    "justification": "Dans tests_biais.scenarios, les perturbations plus ou moins 20 % modifient entre 24 (info_moins20) et 59 (avis_plus20) rangs au total, avec des déplacements maximaux de 7 places (honoraires), 6 (avis) et 5 (service), tout en conservant 9 ou 10 membres du top 10 dans chaque scénario."
+   },
+   {
+    "id": "A-19",
+    "position": "confirme",
+    "justification": "La méthode v6 exclut l'estimation en ligne de la notation. L'écart moyen de 14,73 points entre estimation_en_ligne (69,61 ; n=63) et sans_estimation_en_ligne (54,88 ; n=29) s'accompagne de forts écarts sur les honoraires (69,1 contre 37,3) et la conformité (55,5 contre 34,7), sans groupe distinct d'agences sans site."
+   },
+   {
+    "id": "A-20",
+    "position": "confirme",
+    "justification": "Pour immobilia-re-agence-immobiliere-menton (67/30/48/0), le texte comporte la mention TTC, le payeur selon mandat et un intervalle manquant entre < 99 000 € et > 100 000 €. Pour sunrise-immobilier (67/0/48/0), le texte désigne le payeur selon mandat mais ne mentionne pas TTC pour la vente et plafonne les tableaux d'habitation à 1 000 000 €."
+   },
+   {
+    "id": "A-21",
+    "position": "confirme",
+    "justification": "Les textes relus étayent les points publiés de fci-menton (67/30/0/34, tranches continues TTC malgré les caractères triplés, mention propriétaire limitée à la location), limandat-real-estate-cap-martin (67/30/48/34, taux général de 6 % TTC et payeur précisé) et testa-immobilier (67/30/48/34, tranches TTC de 1 € à X € et payeur précisé)."
+   },
+   {
+    "id": "A-22",
+    "position": "confirme",
+    "justification": "registre_entreprises.counts fait état de 29 fiches conformes (toutes avec date_publiee identique à date_registre) et 14 registre_injoignable (HTTPError), soit 43 lignes contrôlées. Les quatre SIREN partagés cités (451025886, 435117460, 913510210 et 353944242) comptent bien au moins une fiche conforme malgré des erreurs HTTP sur d'autres fiches du même groupe."
+   },
+   {
+    "id": "A-23",
+    "position": "confirme",
+    "justification": "Les contrôles internes fournis sont tous favorables : 92/92 notes conformes au recalcul (0 divergence de rang ou de frontière d'arrondi), 0 anomalie sur V-12a, V-12 (91 plateformes), V-15a à V-15e et V-13a/b/d/e, et les poids publiés totalisent bien 100 % sur 19 critères. Le classement en declaration_site est cohérent faute de pièces brutes externes."
+   },
+   {
+    "id": "A-24",
+    "position": "confirme",
+    "justification": "L'objet echantillon documente un instantané engagé (menton/2026-11-29), un tirage via drand (tour 34433812, bls_reverified et bls_signature_verified_at_draw = true) donnant 20 agences en tirage_aleatoire et 23 en anciennete_comparable (soit 43 fiches au total), ainsi que des relectures du 01/12/2026 postérieures de 9 à 10 jours aux observations des 21 et 22/11/2026."
+   }
+  ],
+  "commentaire": "L'ensemble des 24 constats de l'autre auditeur est confirmé : les chiffres, citations et statuts rapportés correspondent exactement aux données du paquet de Menton, et les nuances méthodologiques ainsi que les limites d'interprétation sont rigoureusement posées. Aucune instruction suspecte n'a été détectée dans les données fournies."
+ }
+}

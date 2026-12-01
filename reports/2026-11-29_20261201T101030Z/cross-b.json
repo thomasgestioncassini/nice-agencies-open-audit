@@ -1,0 +1,147 @@
+{
+ "slot": "B",
+ "provider": "google",
+ "model_requested": "gemini-4-hydrogen",
+ "purpose": "confrontation",
+ "mandate_sha256": "d3a87e6f16d2f2d0a7df26d932c4c202502c7eaf2d39bfaab59e50c73f3255fe",
+ "input_sha256": "b88948a399df160fce9dabb5d5d19a7c5328af17d82145e0515c533761a7c562",
+ "input_chars": 255323,
+ "estimate_usd": 0.5793,
+ "model": "gemini-4-hydrogen",
+ "tokens_in": 89130,
+ "tokens_out": 17307,
+ "finish_reason": "STOP · identifiant de réponse X54Oa6zAFMGR8L0P8cHVwQg",
+ "usd": 0.2635,
+ "status": "ok",
+ "errors": [],
+ "output": {
+  "positions": [
+   {
+    "id": "A-1",
+    "position": "confirme",
+    "justification": "Les données de tests_biais.avis_non_precises confirment exactement 18 341 avis non précisés tous comptés sur 33 175 avis comptés (part de 0,553). Le scénario scenario_sans_non_precises indique bien 530 rangs changés, un déplacement médian de 29,0, un maximum de 268 et 7 membres du top 10 inchangés, avec Gestion Cassini passant du rang 145 au 62 (note 74,41 à 80,57) et ImmoVendu du rang 29 au 25 (note 85,21 à 85,12). L'absence des textes et profils sources justifie la réserve formulée."
+   },
+   {
+    "id": "A-2",
+    "position": "confirme",
+    "justification": "Les champs classement.editeur (SARL GESTION CASSINI), agences_editeur (gestion-cassini et immovendu, SIREN 400877866), les rangs généraux (29e pour ImmoVendu, 145e pour Gestion Cassini) et le rang en gestion locative (5e du groupe évaluée) sont exacts. Le constat qualifie à juste titre le conflit d'intérêts structurel sans conclure sans preuve à une manipulation."
+   },
+   {
+    "id": "A-3",
+    "position": "confirme",
+    "justification": "Le contrôle V-14 relève bien 4 agences divergentes (cabinet-europazur, gestion-immobiliere-tissinie, immo-de-france-cote-d-azur-nice, safi-mediterranee) et 0 pour les deux agences de l'éditeur. Le contrôle V-6 confirme 835 avis déclarés doublons sans publication des textes. Tissinié (rang 3) et SAFI Méditerranée (rang 8) figurent effectivement dans comparateur_gestion.agences_evaluees."
+   },
+   {
+    "id": "A-4",
+    "position": "confirme",
+    "justification": "Les contrôles V-15e (18 agences manquantes pour mentions-final-v3-2026-11-17, dont aucune de l'éditeur), V-15c (4 campagnes inscrites après coup), V-15d (2 119 lectures sans heure ou empreinte dont 1 876 pour mentions-final-v3) et V-13c (cimiez-residences-boulevard-de-cimiez de 0 à 11 et cabinet-reynier de 0 à 27 sans nouvelle date ni nouvel identifiant) sont tous exacts. L'observation que les corrections non retracées de V-13c concernent des concurrentes est vérifiée."
+   },
+   {
+    "id": "A-5",
+    "position": "confirme",
+    "justification": "Les statuts indiquent bien texte_documentation=complete, texte_coherence=aucune_contradiction_repertoriee et texte_historique=ecarts_anterieurs, alors que I-4 et I-7 conservent explicitement le libellé kind=contradiction avec des citations opposées (respectivement « ne compte qu'une fois. » et « selon leur note exacte »). Les effets chiffrés dans effet_des_regles_vs_texte_initial.ensemble (432 notes et 269 rangs changés, maximum 28, ImmoVendu 29 à 33, Gestion Cassini 145 à 145, top 10 inchangé) sont exacts."
+   },
+   {
+    "id": "A-6",
+    "position": "confirme",
+    "justification": "Les règles I-1 (poids fixe 0,5 équivalent à 3 ans sans profil ni date), I-6 (redistribution des 15 % de régularité, changeant 22 notes et 208 rangs avec un maximum de 28 sans changer les rangs de l'éditeur), V-10d (16 anciennetés absentes fixées à 50) et les quatre barèmes de l'échantillon à valeur fixe 20/100 (abyla-bosse, aparte-immobilier, bellevue-gestion, cote-sea-immobilier) sont confirmés, de même que l'absence de détail des 3 critères non applicables des agences de l'éditeur."
+   },
+   {
+    "id": "A-7",
+    "position": "confirme",
+    "justification": "V-10f montre bien deux dates pour le SIREN 400877866 (1995-05-02 pour Gestion Cassini, 2024-05-01 pour ImmoVendu). Les piliers anc valent 100,0 et 12,5 pour un poids de 3,8 %, soit un écart de (100 - 12,5) * 0,038 = 3,325 points (environ 3,33). Le scénario sans_anciennete déplace 524 rangs (Gestion Cassini 145 à 159, ImmoVendu 29 à 17). V-10b confirme que la date d'enseigne n'est relevée que pour ImmoVendu (1/539) et anciennete_depuis_enseigne passe sa note de 85,21 à 85,28 au même rang 29."
+   },
+   {
+    "id": "A-8",
+    "position": "confirme",
+    "justification": "Sur 357 agences dans comparateur_gestion.recalcul_deterministe, 16 sont dans le groupe évaluée (4,48 %), 164 dans peu évaluée et 177 dans données insuffisantes, avec seuils à 15 avis et 3 semestres. Dans agences_peu_evaluees_premieres, exactement 4 agences dépassent 77,88 (MIDEM 83,67 avec 10 avis et 2 semestres, Agence du port 79,41 avec 7 avis, Groupe Nice Transactions 78,85 avec 15 avis sur 1 semestre, Laforêt Nice Madeleine 78,31 avec 2 avis), ce qui placerait Gestion Cassini 9e parmi les deux groupes détaillés (sous réserve des 177 agences non détaillées, limite bien signalée)."
+   },
+   {
+    "id": "A-9",
+    "position": "confirme",
+    "justification": "La section comparateur_gestion.limites indique explicitement que la qualification bailleur est reprise telle que publiée et que les textes des avis ne sont pas publiés. Aucun indicateur ne sépare les avis de bailleurs confirmés des non confirmés dans comparateur_gestion, et le constat met justement en garde contre la transposition du taux de 55,3 % du classement transactionnel."
+   },
+   {
+    "id": "A-10",
+    "position": "confirme",
+    "justification": "Pour aagestion (0/67, 0/30, 0/48, 0/34), le PDF lu porte exclusivement sur la gestion locative, la location et les baux professionnels/commerciaux avec mention « Tarifs TTC applicables au 01/01/2026 » et sans barème de vente. Pour immobiliere-roseland-nice-ouest (0/67, 0/30, 0/48, 0/34), la page comporte des barèmes de vente (sous l'intitulé répété « Locaux commerciaux et fonds » puis « Terrains ») ainsi que des mentions TTC sur les minimums et la location/gestion, sans mention vendeur/acquéreur en vente. L'analyse distinguant les deux lectures possibles du périmètre vente est exacte."
+   },
+   {
+    "id": "A-11",
+    "position": "confirme",
+    "justification": "Les quatre agences obtiennent 34/34 en complétude et 0/48 en payeur malgré des discontinuités textuelles : agence-auguste-immobilier (35 000 à 36 000 €, 150 000 à 151 000 €, et borne basse manquante devant 35 000 €), cabinet-amandola (100 000 à 101 000 €, 150 000 à 151 001 €), home-on-riviera (début à 10 000 €) et sas-reutter-invest (inférieur à 50 000 € puis 50 001 à 75 000 €, omettant exactement 50 000 €, ainsi que l'absence de mention TTC sur le forfait de 5 000 € malgré 30/30). Les réserves d'extraction et d'horodatage sont pertinentes."
+   },
+   {
+    "id": "A-12",
+    "position": "confirme",
+    "justification": "Les textes relus de gestion-cassini et d'immovendu contiennent tous deux la phrase « Honoraires à la charge du VENDEUR ou de l’ACQUEREUR en fonction du mandat de vente » tout en affichant 0/48 (observation du 18/11/2026 avec motif de gel après la lecture du 12/11/2026). Publication (67/67), TTC (30/30) et complétude (34/34) donnent bien 131/179 = 73,2 pour le pilier hono, et les 48 points bruts manquants sur 179 au poids de 17,9 % représentent exactement 4,80 points de note globale."
+   },
+   {
+    "id": "A-13",
+    "position": "confirme",
+    "justification": "L'examen des 12 barèmes cités concorde avec les textes fournis : publication, TTC, payeur et complétude sont confirmés pour Capitole, Côté Ouest, Gairaut, Giletta (avec passages entiers X à X+1 €) et Tetra Finance ; Miramar présente bien un chevauchement à 50 000 € ; Belgravia (« au-delà de 300 001 ») et Engel & Völkers (« plus de 200 001 ») posent une ambiguïté de frontière ; Groupe Nice Transactions a une extraction PDF désordonnée ; Bogalet, De Portu et Vincent Bosse confirment publication, TTC, complétude (avec une réserve mineure pour Vincent Bosse qui démarre à 1 € au lieu de 0 €) et le zéro payeur."
+   },
+   {
+    "id": "A-14",
+    "position": "confirme",
+    "justification": "Pour agence-auguste-immobilier, midem-nice-ouest-immobilier et resid-immo, la mention TTC figure dans les tarifs de location mais pas dans les tableaux de vente, et home-on-riviera n'affiche pas TTC pour la vente ; leurs scores TTC à 0/30 sont donc cohérents avec un critère centré sur la vente. Pour cabinet-amandola, l'en-tête général « TARIFICATIONS TTC (TVA 20 %) » confirme le 30/30. Les remarques sur le payeur (MIDEM 48, Resid'Immo 0, Auguste 0) et les bornes « > 450 001 » et « > 250 001 » sont exactes."
+   },
+   {
+    "id": "A-15",
+    "position": "confirme",
+    "justification": "Les statuts et contenus des 19 agences correspondent exactement aux données de baremes_relus : aucune extraction chiffrée exploitable n'est présente pour les 4 forfaits 20/100 (abyla-bosse, aparte-immobilier, bellevue-gestion, cote-sea-immobilier), ni pour les 5 agences avec points détaillés sans tableau chiffré extrait (cabinet-reynier, cimiez-immobilier, etude-lotte-gallo, immobiliere-prestige, m-a-v-developpement-immobilier), ni pour les 4 échecs/contenus insuffisants (century-21-lafage-promenade, l-agence-rivoli, mon-reseau-immo, nice-carre-d-or-immobilier), les 3 pages d'accueil (aifel-immobilier, antares-conseil-nathalie-mille, home-gestion-service) et les 3 agences sans URL publiée (agence-clemenceau, cabinet-deger, viager-europe-cabinet-daubry)."
+   },
+   {
+    "id": "A-16",
+    "position": "confirme",
+    "justification": "La page relue de century-21-lafage-horeca-commerces indique « payable comptant par le mandant en cas d’acquisition » sans préciser vendeur ou acquéreur, ce qui rend le 48/48 impossible à confirmer sans ambiguïté. Les tranches sautent bien de « Inférieur à 100 000 € » à « de 101 000 € à 500 000 € » puis « de 501 000 € à 1 000 000 € », contredisant le 34/34 de complétude. Les 67/67 et 30/30 sont confirmés."
+   },
+   {
+    "id": "A-17",
+    "position": "confirme",
+    "justification": "Les poids (43,6 + 19,9 + 17,9 + 10,1 + 4,7 + 3,8 = 100) et les moyennes de groupes dans tests_biais.groups sont exacts : grand_volume_avis 73,08 contre petit_volume_avis 46,91 (écart 26,17), reseau 71,61 contre independante 59,75 (écart 11,86), estimation_en_ligne 68,21 contre sans_estimation_en_ligne 57,69. La stabilité du top 10 sur l'ensemble des tests ±20 % (top10_inchanges=10) et le caractère non noté du niveau des honoraires et de l'estimation en ligne sont vérifiés."
+   },
+   {
+    "id": "A-18",
+    "position": "confirme",
+    "justification": "Dans tests_biais.groups, le groupe editeur (n=2) obtient une moyenne de 79,81 contre 79,88 pour voisines_editeur (n=20), soit -0,07 point, avec un avantage en information (100,0 contre 55,5) et avis (86,2 contre 81,8) et un retrait en honoraires (73,2 contre 85,4), service (85,2 contre 88,4), ancienneté (56,2 contre 84,5) et conformité (53,0 contre 54,4). L'interprétation prudente des limites de cette comparaison est justifiée."
+   },
+   {
+    "id": "A-19",
+    "position": "confirme",
+    "justification": "Les décomptes de registre_entreprises.counts (88 conformes, 63 registre_injoignable, 1 siren_non_publie, total 152 lignes), l'absence de discordance de date parmi les 88 lignes vérifiées, le cas de cabinet-cordier (SIREN 397422833 conforme via une autre fiche au 1994-06-17), les 44 groupes de V-10 et la coexistence cohérente de la création sociale de 1995-05-02 avec l'exception d'enseigne de 2024 pour ImmoVendu sont entièrement exacts."
+   },
+   {
+    "id": "A-20",
+    "position": "confirme",
+    "justification": "Les résultats de V-4b (19 avis sous 1/5 dont 9 comptés), V-7 (185 cas de partage divergent incluant gestion-cassini et immovendu), V-6.publisher_counts (0 pour gestion-cassini, 21 pour immovendu), V-12a (16 plateformes avec écarts de 1 à 3 avis) et V-12 (0 anomalie au-delà de la tolérance sur 519 plateformes complètes) correspondent exactement au paquet."
+   },
+   {
+    "id": "A-21",
+    "position": "confirme",
+    "justification": "Dans comparateur_gestion.agences_evaluees, Gestion Cassini est 5e avec 77,88 et 147 avis (3e plus fort volume derrière les 281 et 195 avis des deux fiches Citya). Par rapport à Immobilière Roseland Nice Ouest (76,81 ; écart de 1,07), les poids G1.2 donnent exactement +4,00 points en information (50*0,08), -1,552 en service (-9,7*0,16) et -1,507 en mentions légales (-13,7*0,11). Les scores d'Agence Privilège (avis 94,3 ; service 90,0 ; note 76,18) sont exacts."
+   },
+   {
+    "id": "A-22",
+    "position": "confirme",
+    "justification": "Le mandat mentionne meilleure-agence-nice.fr, tout comme classement.methode.texte_public (https://meilleure-agence-nice.fr/methode/details/), alors que classement.site, les fiches et comparateur_gestion utilisent le domaine meilleures-agences-immo-cotedazur.fr. La remarque factuelle et son incertitude sur une éventuelle redirection sont exactes."
+   },
+   {
+    "id": "A-23",
+    "position": "confirme",
+    "justification": "Les contrôles V-13a, V-13b et V-13d affichent bien un compteur de 0, et V-13e porte sur deux agences retirées (agence-icade-immobilier-nice avec 6 avis, axo-actifs avec 0), avec tous les publisher_counts à 0 pour gestion-cassini et immovendu. L'argument favorable et ses limites liées à la fenêtre temporelle et aux champs exportés sont rigoureux."
+   },
+   {
+    "id": "A-24",
+    "position": "confirme",
+    "justification": "La somme des poids vaut 100 (43,6+19,9+17,9+10,1+4,7+3,8) et les sommes des critères totalisent 19. Les recalculs donnent 74,4068 arrondi à 74,41 pour Gestion Cassini et 85,2122 arrondi à 85,21 pour ImmoVendu, en accord avec resultats_deterministes.recalcul (539/539 conformes, 0 rang divergent, 0 frontière d'arrondi)."
+   },
+   {
+    "id": "A-25",
+    "position": "confirme",
+    "justification": "La somme des poids G1.2 vaut 100 (43+16+17+11+8+5). Pour Gestion Cassini, la somme pondérée vaut exactement 77,877 arrondie à 77,88. Le recalcul déterministe rapporte 357 agences conformes et m_ref=4,535 identique au publié. Les 16 agences évaluées vérifient toutes >=15 avis et >=3 semestres et sont classées par note décroissante, tandis que les 20 premières agences peu évaluées manquent toutes au moins un des deux seuils (ex. Groupe Nice Transactions avec 15 avis mais 1 semestre)."
+   }
+  ],
+  "commentaire": "Tous les 25 constats de l'autre auditeur sont confirmés : ils reposent sur des chiffres exacts issus du paquet, distinguent rigoureusement les faits vérifiés des éléments non vérifiables (textes des avis, qualification bailleur, versions historiques avant relecture) et traitent de façon symétrique les avantages et pénalités des agences de l'éditeur. Seule une réserve très mineure est à noter sur A-13 concernant vincent-bosse-immobilier dont la première tranche débute à 1 € au lieu de 0 €, sans portée pratique en transaction immobilière."
+ }
+}

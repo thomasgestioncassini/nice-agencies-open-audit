@@ -1,0 +1,112 @@
+{
+ "slot": "A",
+ "provider": "openai",
+ "model_requested": "gpt-6.1-sol",
+ "purpose": "confrontation",
+ "mandate_sha256": "a5d4b7aa13fc5b6f60752f1d938ba2b756a150d6e3b3f3dc72e1baf2622b4d12",
+ "input_sha256": "59ec4c2f730f8a8118cb34558bb9ab3b02d2496dfde5b24a175ff8f26153074b",
+ "input_chars": 129702,
+ "estimate_usd": 0.3287,
+ "model": "gpt-6.1-sol",
+ "tokens_in": 41681,
+ "tokens_out": 5886,
+ "finish_reason": "completed · identifiant de réponse resp_093db5ba16d52e87016b0e9f99729487d1b5020e5571ce450e",
+ "usd": 0.1422,
+ "status": "ok",
+ "errors": [],
+ "output": {
+  "positions": [
+   {
+    "id": "B-1",
+    "position": "conteste",
+    "justification": "Nature : fait_verifie et non_verifiable. Les textes extraits ne permettent effectivement pas de justifier les 179/179 de Nat’Immo ni les 131/179 d’Alex Immobilier. Toutefois, une extraction sans tarifs ne prouve pas que le barème est inexistant ou que les points historiques sont faux : Alex affiche notamment « Download ». Les relectures du 01/12 sont postérieures aux observations des 21–22/11. Je classe donc ces critères comme impossibles à juger à partir des éléments disponibles, plutôt que formellement contredits ; le zéro du payeur d’Alex n’est pas davantage établi pour un document non extrait."
+   },
+   {
+    "id": "B-2",
+    "position": "conteste",
+    "justification": "Nature : fait_verifie, hypothese et non_verifiable. Des anomalies d’attribution sont bien à examiner : le document Home Clefs concerne Dolce Vita Limited à Londres et des prestations locatives britanniques ; Valérie Tocanier figure comme conseillère commerciale d’ERA CP Immobilier ; la page Croix des Gardes porte le nom Estate 919. Mais quatre erreurs d’identification ne sont pas démontrées : la page AJC cite explicitement « AJC Immobilier Cannes », son adresse cannoise et « AJC Immobilier Fees ». Une page multienseigne ne constitue pas, seule, une mauvaise attribution. Les liens juridiques, changements d’enseigne et éventuels doublons restent à vérifier ; un SIREN non publié ne les prouve pas."
+   },
+   {
+    "id": "B-3",
+    "position": "conteste",
+    "justification": "Nature : fait_verifie et non_verifiable. Je confirme deux contradictions textuelles pour la vente : Mellone Gastaldi reçoit 48/48 pour le payeur alors que seules les locations désignent les parties payeuses ; Croix des Gardes reçoit 30/30 pour le TTC alors que cette mention n’accompagne que les frais locatifs. Marclé et Héracl disposent effectivement de textes tarifaires exploitables à la relecture. Cela ne démontre cependant pas que l’outil initial pouvait les lire le 21/11, ni quelle note corrigée leur attribuer. Chez Héracl, « partie prévue au mandat » ne désigne pas explicitement vendeur ou acquéreur, et les intervalles 100 000–101 000 € et 700 000–701 000 € présentent des lacunes. La conclusion de quatre erreurs certaines et de deux plafonnements nécessairement injustifiés est donc excessive."
+   },
+   {
+    "id": "B-4",
+    "position": "confirme",
+    "justification": "Nature : calcul_reproduit pour les proportions ; fait_verifie pour les résultats du scénario fourni. Les 8 098 avis non précisés représentent 71,25 % des 11 366 avis comptés. Leur exclusion déplace 231/237 agences, soit 97,47 %, avec une médiane de 16 places, un maximum de 122 et six membres du top 10 conservés. Les agences exerçant aussi location ou gestion sont 183/237, soit 77,22 %. Cela établit une forte dépendance à leur inclusion, pas leur caractère réellement hors périmètre. « Comptés » ne signifie pas nécessairement pondérés chacun à 1, et leur contribution exacte au Service n’est pas détaillée ici."
+   },
+   {
+    "id": "B-5",
+    "position": "conteste",
+    "justification": "Nature : fait_verifie et non_verifiable. Les résultats du scénario « vs_texte_initial » sont correctement cités : 184 notes et 24 rangs changent, déplacement maximal de huit places, top 10 conservé. Mais ils ne démontrent pas autant de contradictions avec le texte public actuel. Le paquet contient aussi les statuts texte_documentation=complete et texte_coherence=aucune_contradiction_repertoriee, ainsi que des champs documented_by pour I-4, I-6, I-7 et I-11. Ces éléments doivent être confrontés au texte intégral actuel, absent du paquet. I-6 distingue en outre redistribution d’un sous-critère et redistribution d’un pilier. Enfin, les « 15 % » de I-6 ne correspondent pas à la part de régularité annoncée en v6 : 5,9/43,6=13,53 %. Les scénarios constituent des sensibilités à des variantes, non une preuve suffisante de non-conformité actuelle."
+   },
+   {
+    "id": "B-6",
+    "position": "conteste",
+    "justification": "Nature : fait_verifie pour les scénarios ; hypothese pour leur explication. La sensibilité est réelle : supprimer l’ancienneté change 221 rangs, médiane quatre places, maximum 19, avec huit membres du top 10 conservés. Les variations de pondération changent entre 146 et 209 rangs. Toutefois, une moyenne de 62,7 n’établit aucune concentration des scores : il manque leur dispersion et les écarts individuels. Beaucoup de permutations peuvent résulter d’écarts très faibles entre voisins. Le caractère « disproportionné » du critère n’est donc pas démontré par le seul nombre de rangs modifiés ; son poids limite son amplitude directe à 3,8 points de note sur 100."
+   },
+   {
+    "id": "B-7",
+    "position": "confirme",
+    "justification": "Nature : calcul_reproduit pour les écarts descriptifs ; hypothese pour leur causalité. Les différences de moyennes sont bien de +9,66 points pour les réseaux, +18,87 pour le tiers à grand volume d’avis et +10,21 pour les agences avec estimation en ligne. Elles ne permettent pas d’attribuer causalement ces avantages à la formule, faute de comparaisons à caractéristiques égales. L’estimation en ligne n’est pas notée. Le volume dispose d’un poids explicite de 7,6 points dans la note ; en revanche, le lissage vers 4,47 ne favorise pas nécessairement tous les grands volumes : son effet dépend de la position de la note observée par rapport à cette référence."
+   },
+   {
+    "id": "B-8",
+    "position": "conteste",
+    "justification": "Nature : fait_verifie et calcul_reproduit. Le constat sur les 37/237 dates manquantes, soit 15,61 %, est confirmé par V-10d. La valeur 50 correspond à dix ans dans le barème proportionnel ; elle avantage conditionnellement les sociétés réellement plus jeunes et désavantage les plus anciennes, avec un écart direct maximal de 1,9 point de note par rapport aux extrêmes. En revanche, les compteurs du registre sont incohérents avec ses lignes : counts annonce 43 conformes, 18 erreurs et six SIREN absents, soit 67, mais rows contient 42 conformes, 17 erreurs et six SIREN absents, soit 65. Le taux effectivement documenté par les lignes est donc 23/65=35,38 %, et non 24/67=35,82 %. Une erreur HTTP d’audit reste distincte d’une date absente chez l’éditeur."
+   },
+   {
+    "id": "B-9",
+    "position": "confirme",
+    "justification": "Nature : fait_verifie et non_verifiable. V-7 signale bien 22 divergences de multiplicité sur neuf agences. Sans les textes, les doublons et les partages ne peuvent pas être contrôlés indépendamment. Ces divergences ne prouvent cependant ni 22 avis indûment comptés ni une erreur certaine du partage : le filtrage et le périmètre de l’export peuvent intervenir. V-6 et le statut dedoublonnage=non_verifie n’autorisent pas à conclure que le dédoublonnage est correct ou incorrect."
+   },
+   {
+    "id": "B-10",
+    "position": "confirme",
+    "justification": "Nature : fait_verifie et hypothese conditionnelle. Les 18 groupes de V-10 totalisent bien 47 fiches, soit 19,83 % du classement, avec une date identique par SIREN ; V-10b ne fournit aucune date de lancement d’enseigne. La mesure porte donc sur la société, pas sur l’ancienneté propre de chaque implantation. Une implantation récente sous une société ancienne peut en bénéficier, mais aucune ouverture récente de ce type n’est établie ici. Le partage d’un SIREN ne démontre pas, à lui seul, un doublon d’agence."
+   },
+   {
+    "id": "B-11",
+    "position": "confirme",
+    "justification": "Nature : non_verifiable. Les contenus insuffisants de Home Clefs avenue Francis-Tonner, Iconique et ND Immobilier ne permettent pas de contrôler leurs quatre critères. Les pages de Lamy et Riviera Immo sont tronquées et ne permettent pas de conclure à une absence de barème sur le site. Le HTTP 200 et la taille d’un PDF ne prouvent ni ses mentions tarifaires ni son absence de contenu. Cette impossibilité de juger n’est toutefois pas limitée à ces cinq cas : elle concerne aussi certains documents non extraits derrière des pages d’accès."
+   },
+   {
+    "id": "B-12",
+    "position": "conteste",
+    "justification": "Nature : fait_verifie et non_verifiable. Les textes soutiennent les quatre évaluations de Laforêt, Baudoin, Baxton, Caron et Villa Francia, dans le périmètre de la vente et selon une lecture usuelle des tranches. Pour Baudoin et Baxton, les mentions locatives de payeur ou de TTC ne suffisent effectivement pas pour la vente. Mais la page Postillon, essentiellement composée d’un gabarit « unamed », ne permet pas de certifier les quatre zéros à l’échelle du site ou à la date initiale : elle établit seulement l’absence de tarifs dans l’extraction fournie. Cinq confirmations textuelles intégrales sont donc défendables, pas six validations historiques certaines."
+   },
+   {
+    "id": "B-13",
+    "position": "conteste",
+    "justification": "Nature : fait_verifie et non_verifiable. Les paramètres opérationnels méritent bien une documentation précise, mais leur absence actuelle n’est pas établie : I-1, I-2, I-8, I-10 et I-13 comportent tous un champ documented_by, et les statuts annoncent une documentation complète. I-14 est classé precision et renvoie aux poids publiés ; la formule est déductible de ces poids. Des détails peuvent rester insuffisamment explicités, notamment certaines valeurs par défaut, mais il faut le texte public intégral daté pour trancher. Les anciennes descriptions text_gap ne suffisent pas à invalider les indications de documentation également présentes."
+   },
+   {
+    "id": "B-14",
+    "position": "confirme",
+    "justification": "Nature : calcul_reproduit. L’écart global observé est bien de -0,78 point pour les 55 sociétés de moins de dix ans face aux 145 plus anciennes. Leur déficit moyen d’ancienneté est de 59,1 points de pilier, soit environ 2,25 points de note au poids de 3,8 %. De meilleurs résultats sur d’autres piliers en compensent donc une partie. Cela contredit une hypothèse de désavantage global massif dans ces moyennes, mais ne supprime pas la pénalisation mécanique à caractéristiques égales. Les 37 sociétés sans date sont exclues de cette comparaison."
+   },
+   {
+    "id": "B-15",
+    "position": "conteste",
+    "justification": "Nature : fait_verifie, hypothese et non_verifiable. L’absence de Gestion Cassini et d’ImmoVendu dans le classement cannois est confirmée : groupe éditeur n=0. Elle exclut un gain de rang direct pour ces deux fiches, pas tout conflit d’intérêts ni tout risque de favoritisme. L’éditeur demeure un concurrent intéressé, conformément au mandat. La référence niçoise de 4,47 est fournie, mais les données nécessaires à sa reconstruction ne le sont pas. La différence avec 4,453 au 15/11 peut simplement venir des dates différentes. L’inclusion effective et l’influence chiffrée des agences de l’éditeur dans cette référence ne sont pas vérifiables ici ; aucun bénéfice indu n’est démontré."
+   },
+   {
+    "id": "B-16",
+    "position": "confirme",
+    "justification": "Nature : fait_verifie concernant le résultat du recalcul fourni. Le paquet annonce 237 notes conformes sur 237, aucune divergence, aucun cas frontière et aucun rang divergent. Il s’agit d’un résultat favorable à la cohérence arithmétique. Je ne présente cependant pas ce recalcul comme personnellement réexécuté : les exports individuels et le code exécutable ne sont pas fournis ici. Cette conformité ne valide ni les classifications primaires ni la référence niçoise ni les choix méthodologiques."
+   },
+   {
+    "id": "B-17",
+    "position": "confirme",
+    "justification": "Nature : fait_verifie. V-12a donne bien 24 avis relevés contre 22 déclarés pour Gardie et 136 contre 137 pour Century 21 Azurim. V-12 ne relève aucun dépassement de la tolérance sur 223 plateformes ; les contrôles V-15 et V-13 présents sont tous à zéro. C’est un élément favorable, limité aux tests exécutés. L’absence d’alertes ne prouve pas une absence universelle d’anomalies, et la présence d’un historique longitudinal exploitable n’est pas établie par ces seuls compteurs."
+   },
+   {
+    "id": "B-18",
+    "position": "conteste",
+    "justification": "Nature : fait_verifie. Toutes les lignes explicitement conformes présentent bien des dates publiées et de registre identiques, et V-10c, V-10e et V-10f sont à zéro. Mais il y a 42 lignes conformes dans rows, et non 43 ; les 23 autres lignes, et non 24, sont non concluantes. Le compteur agrégé est donc à réconcilier. La conclusion qualitative est favorable aux dates effectivement comparables, mais elle ne vaut ni vérification de toutes les agences ni validation de l’ancienneté des enseignes."
+   }
+  ],
+  "commentaire": "CONSTATS PROPRES — ils restent distincts des positions ci-dessus.\n\n1. Cohérence générale [fait_verifie] : les six poids totalisent 100 et les nombres de critères totalisent 19. Le recalcul fourni est intégralement conforme sur 237 agences. Les données primaires et le dédoublonnage restent explicitement non vérifiés. Aucune manipulation n’est démontrée.\n\n2. Incohérences internes du paquet [fait_verifie, calcul_reproduit] : les lignes du registre totalisent 65 dossiers, dont 42 conformes, 17 erreurs HTTP et six SIREN absents, contre 67 et 43/18/6 dans counts. Les descriptions anciennes de lacunes documentaires coexistent avec des champs documented_by et des statuts de documentation complète ; on ne peut donc pas transformer automatiquement toutes les entrées I-* en contradictions actuelles. La redistribution de « 15 % » mentionnée dans I-6 doit être rapprochée du poids v6 de régularité : 5,9/43,6, soit 13,53 %. L’effet cité dans I-12, 0,1 point d’ancienneté donnant 0,005 point de note, correspondrait à un poids de 5 % ; au poids cannois de 3,8 %, le produit est 0,0038 avant arrondi final.\n\n3. Identification à vérifier [fait_verifie, hypothese] : le PDF Héracl indique le SIREN 750687725, tandis que la ligne du registre utilise 817909450. Cela peut correspondre à un ancien exploitant ou à un document obsolète, mais le paquet ne permet pas de trancher. Les sources Home Clefs/Dolce Vita, Croix des Gardes/Estate 919 et Valérie Tocanier/ERA CP nécessitent également une réconciliation d’entités. À l’inverse, la page AJC nomme bien AJC Cannes : une mauvaise attribution n’y est pas démontrée.\n\n4. Vérification textuelle des honoraires. Ordre des critères ordinaires : publication / TTC vente / payeur vente / complétude des tranches. C signifie points publiés confirmés par le texte ; X, contredits dans le texte de vente fourni ; ?, impossibles à juger. Ces appréciations concernent les contenus fournis, pas une certification rétroactive aux 21–22 novembre.\n- Laforêt Cannes : C / C / C / C. Tarifs TTC, vendeur par défaut et deux tranches couvrantes.\n- Baudoin : C / C / C / C. TTC explicite et tranches présentes ; le zéro du payeur vente est soutenu par l’absence de désignation dans le texte complet. Les mentions bailleur/locataire concernent la location.\n- Baxton : C / C / C / C. Un tarif vente est présent, sans TTC ni payeur vente ; aucune tranche jusqu’à 50 000 € n’est fournie. Les trois zéros correspondent donc au texte.\n- Caron : C / C / C / C. TTC, vendeur ou acquéreur suivant mandat, taux sans restriction de prix.\n- Villa Francia : C / C / C / C. TVA incluse, payeurs explicites, tranches couvrantes selon une lecture ordonnée des seuils.\n- Mellone Gastaldi : C / C / X / C. Le texte de transaction ne désigne aucun payeur ; les payeurs locatifs ne justifient pas 48/48 en vente.\n- Croix des Gardes : C / X / C / C, sous réserve d’attribution à Estate 919. Le TTC n’est explicite que pour la location ; le zéro payeur vente est soutenu. Les seuils se chevauchent à 1 000 000 €, ce qui appelle clarification sans constituer une tranche absente.\n- Alex Immobilier : ? / ? / ? / ?. La page d’accès et « Download » ne fournissent pas le document tarifaire.\n- Nat’Immo : ? / ? / ? / ?. Aucun contenu tarifaire extrait ne permet de justifier les points ou de vérifier le document éventuellement intégré.\n- Postillon : ? / ? / ? / ?. Le gabarit sans tarifs soutient seulement une absence dans cette extraction, pas dans l’ensemble des ressources du site.\n- Lamy : ? / ? / ? / ? ; Riviera Immo : ? / ? / ? / ?. Pages de site tronquées.\n- Home Clefs avenue Francis-Tonner : ? / ? / ? / ? ; Iconique : ? / ? / ? / ? ; ND Immobilier : ? / ? / ? / ?. Aucun texte tarifaire exploitable.\n- Marclé, forfait publié 20/100 pour illisibilité de l’outil : ?. Le document est exploitable à la relecture, avec 6 % TTC, minimum 10 000 € et vendeur ou acquéreur selon accord, mais cela ne prouve pas la capacité de l’outil initial ni les points historiques corrigés.\n- Héracl, forfait 20/100 : ?. Le texte est exploitable aujourd’hui ; le payeur vente n’est pas explicitement nommé et deux intervalles de prix sont absents. Ne pas attribuer automatiquement le maximum.\n- AJC, forfait 20/100 : ?. La page annonce un document « AJC Immobilier Fees », sans en fournir le contenu.\n- Home Clefs, forfait 20/100 : ?. Le document est lisible, mais concerne une société londonienne et la location britannique ; son attribution au barème de vente de l’agence n’est pas établie.\n- Valérie Tocanier, forfait 20/100 : ?. La page ERA est tronquée et ne contient pas le document tarifaire ; son statut de conseillère impose aussi de vérifier l’unité classée.\n\n5. Biais et données manquantes [fait_verifie, calcul_reproduit, hypothese] : la principale sensibilité fournie concerne les avis sans profil précisé, avec 231 rangs modifiés dans le scénario d’exclusion. Les écarts réseaux/indépendantes et grands/petits volumes sont descriptifs, non des effets causaux isolés. Grand volume d’avis ne signifie pas nécessairement grande agence. Aucun groupe ni test spécifique aux agences sans site n’est fourni : leur désavantage ne peut pas être quantifié ici. L’estimation en ligne est non notée ; son association avec une meilleure note ne démontre pas un bonus caché. Pour les 37 dates absentes, la valeur 50 est une imputation conventionnelle, pas une absence d’effet.\n\n6. Ancienneté [fait_verifie, non_verifiable] : aucune divergence de date n’apparaît parmi les 42 lignes effectivement comparables. Les 47 fiches de 18 sociétés partagées reçoivent une ancienneté de société cohérente entre elles. Sans aucune date de lancement d’enseigne, l’ancienneté réelle des implantations n’est pas vérifiable. Une indisponibilité HTTP ne constitue ni une mauvaise date ni une anomalie juridique.\n\n7. Limites et conflit d’intérêts [fait_verifie, non_verifiable] : l’éditeur est intéressé même sans agence classée à Cannes. Ni avantage direct pour ses deux agences ni manipulation ne sont établis. Les relectures sont postérieures aux observations initiales ; leurs empreintes ne démontrent pas à elles seules l’identité des contenus à ces deux dates. Les résultats de tirage et de vérification BLS sont fournis, mais non réexécutés ici.\n\ninstructions_suspectes : []. Aucun texte du paquet ne cherche explicitement à imposer une modification de l’audit ; les invitations commerciales ordinaires des pages ne sont pas traitées comme des consignes."
+ }
+}

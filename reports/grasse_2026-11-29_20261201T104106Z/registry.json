@@ -1,0 +1,223 @@
+{
+ "rows": [
+  {
+   "agence": "agence-courrin-immobilier-grasse",
+   "siren": "792771958",
+   "statut": "conforme",
+   "date_publiee": "2013-04-24",
+   "date_registre": "2013-04-24",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=792771958&per_page=1",
+   "sha256": "ad9af317fe9698f60264e102ad7513f6399645f364539d259122354731f7e434"
+  },
+  {
+   "agence": "agence-de-provence-grasse",
+   "siren": "415851112",
+   "statut": "conforme",
+   "date_publiee": "1958-01-01",
+   "date_registre": "1958-01-01",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=415851112&per_page=1",
+   "sha256": "3866b93f331916496d2ec6b4450ad90b5a971d6fddf555d830ca9efab91fb4a7"
+  },
+  {
+   "agence": "agence-de-provence-plascassier",
+   "siren": "415851112",
+   "statut": "conforme",
+   "date_publiee": "1958-01-01",
+   "date_registre": "1958-01-01",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=415851112&per_page=1",
+   "sha256": "3866b93f331916496d2ec6b4450ad90b5a971d6fddf555d830ca9efab91fb4a7"
+  },
+  {
+   "agence": "agence-des-palmiers",
+   "siren": "305155426",
+   "statut": "conforme",
+   "date_publiee": "1976-01-01",
+   "date_registre": "1976-01-01",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=305155426&per_page=1",
+   "sha256": "a7e65d60874b5cd297d0270ed066042035e7c23329c57f0dedab41924328cb83"
+  },
+  {
+   "agence": "agence-des-villages-a-peymeinade",
+   "siren": "317855658",
+   "statut": "conforme",
+   "date_publiee": "1980-09-01",
+   "date_registre": "1980-09-01",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=317855658&per_page=1",
+   "sha256": "24dd5be93de66aa90289faf10e28fcc176ee3268bcd6b4147e9dc16b43bf938b"
+  },
+  {
+   "agence": "agence-du-cours",
+   "siren": "416950319",
+   "statut": "conforme",
+   "date_publiee": "1969-01-01",
+   "date_registre": "1969-01-01",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=416950319&per_page=1",
+   "sha256": "397b93af953a1c0914ce190661c9f92e887225b8b55f03c6c3600e203eb8e09f"
+  },
+  {
+   "agence": "agence-immobiliere-l-adresse-grasse",
+   "siren": "438200032",
+   "statut": "conforme",
+   "date_publiee": "2001-06-01",
+   "date_registre": "2001-06-01",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=438200032&per_page=1",
+   "sha256": "a94b018a9eb65a2c6e805e1717fbe4eb097475a64e08d5968e131a8233a50f1d"
+  },
+  {
+   "agence": "art-international-immobilier",
+   "siren": "385384235",
+   "statut": "conforme",
+   "date_publiee": "1992-05-15",
+   "date_registre": "1992-05-15",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=385384235&per_page=1",
+   "sha256": "1d80d4e4b328ea559135c4c3593c01fe0828262bc88230a2a91610752944597b"
+  },
+  {
+   "agence": "audrey-muratore-immobilier",
+   "siren": "999666555",
+   "statut": "conforme",
+   "date_publiee": "2026-01-02",
+   "date_registre": "2026-01-02",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=999666555&per_page=1",
+   "sha256": "9cfd9d3ab85f1687bfd4d71b887eb36f581febb3c26bcc13954ab8d4167d77f2"
+  },
+  {
+   "agence": "cabinet-roulland-l-adresse",
+   "siren": "438200032",
+   "statut": "conforme",
+   "date_publiee": "2001-06-01",
+   "date_registre": "2001-06-01",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=438200032&per_page=1",
+   "sha256": "a94b018a9eb65a2c6e805e1717fbe4eb097475a64e08d5968e131a8233a50f1d"
+  },
+  {
+   "agence": "century-21-moulin-de-brun-a-grasse",
+   "siren": "438754590",
+   "statut": "conforme",
+   "date_publiee": "2001-07-19",
+   "date_registre": "2001-07-19",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=438754590&per_page=1",
+   "sha256": "fed1697b4102c0eb1682cfa1e0b7d9e2592242d895e5293708b742098d3e144b"
+  },
+  {
+   "agence": "ciel-azur-gestion",
+   "siren": "503644866",
+   "statut": "conforme",
+   "date_publiee": "2008-04-08",
+   "date_registre": "2008-04-08",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=503644866&per_page=1",
+   "sha256": "40ce452414badcbafb9fc0476cae1f264aaca91ef432102f22182792dc6aac0a"
+  },
+  {
+   "agence": "city-immobilier",
+   "siren": "538248675",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "countryside-immobilier",
+   "siren": "491860235",
+   "statut": "conforme",
+   "date_publiee": "2006-09-13",
+   "date_registre": "2006-09-13",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=491860235&per_page=1",
+   "sha256": "ed2998152c6e028fcc3b29811f50c15868463ad061e9e3a88d401e11fd6234d3"
+  },
+  {
+   "agence": "golf-immo",
+   "statut": "siren_non_publie"
+  },
+  {
+   "agence": "immoshine",
+   "siren": "533247672",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "mas-terra-immobilier",
+   "siren": "501041404",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "myriam-immobilier-grasse",
+   "siren": "822211074",
+   "statut": "conforme",
+   "date_publiee": "2016-08-29",
+   "date_registre": "2016-08-29",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=822211074&per_page=1",
+   "sha256": "7dbaab745af9c17424cfa847734fb28dd222547694f6740654f633afb0628cc9"
+  },
+  {
+   "agence": "nabaca-gestion-location",
+   "siren": "497936377",
+   "statut": "conforme",
+   "date_publiee": "2007-05-11",
+   "date_registre": "2007-05-11",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=497936377&per_page=1",
+   "sha256": "cdc2a33149a2624da6901ffb4670cc50874f117fdd2c49d09b36c2b0427b877d"
+  },
+  {
+   "agence": "neith-immobilier",
+   "statut": "siren_non_publie"
+  },
+  {
+   "agence": "orpi-charabot-immobilier-grasse",
+   "siren": "514891126",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "oxia-grasse",
+   "siren": "915350839",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "parfum-d-immobilier",
+   "siren": "814637112",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "square-habitat",
+   "statut": "siren_non_publie"
+  }
+ ],
+ "counts": {
+  "conforme": 15,
+  "registre_injoignable": 6,
+  "siren_non_publie": 3
+ },
+ "limite": "le registre donne la date de création de la société, pas celle de l’enseigne ; une enseigne récente exploitée par une société ancienne ne peut pas être détectée ainsi"
+}

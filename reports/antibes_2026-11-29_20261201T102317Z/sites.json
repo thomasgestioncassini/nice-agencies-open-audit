@@ -1,0 +1,772 @@
+{
+ "counts": {
+  "lu": 16,
+  "contenu_insuffisant (page dynamique ?)": 2,
+  "echec": 2
+ },
+ "rows": [
+  {
+   "agence": "access-properties",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "48",
+     "max": "48",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://assets.adaptimmo.com/bareme/06023/bareme.pdf",
+   "utc": "2026-12-01T10:23:40+00:00",
+   "http": 200,
+   "sha256": "bad72a8552242836ba74355b0e1f0678eada0de9a2cd8644ad3bd638eae26fb8",
+   "bytes": 288490,
+   "format": "pdf",
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "HONORAIRES AGENCE LA VENTE Immeubles à usage d’habitation ou personnel Appartements – Villas – Propriétés – Cession de parts dans les sociétés Immobilières – Viagers (sur…",
+    "…ation ou personnel Appartements – Villas – Propriétés – Cession de parts dans les sociétés Immobilières – Viagers (sur valeur vénale et globale de l’immeuble). Honoraires à la charge du vendeur sauf conventions contraires stipulées au mandat de vente - Prix de vente jusqu’à 80 000 € C.C : 8,33 % HT soit 10 % TTC du prix de vente…",
+    "… la charge du vendeur sauf conventions contraires stipulées au mandat de vente - Prix de vente jusqu’à 80 000 € C.C : 8,33 % HT soit 10 % TTC du prix de vente (honoraires inclus) - Prix de vente de 80 001 € C.C. À 135 000€ C.C. : forfait 10 000.00 € TTC sur prix de vente (honoraires inclus) - Prix de vente supérieur à 135 001 € …"
+   ]
+  },
+  {
+   "agence": "activ-immo",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "0",
+     "max": "30",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://www.activimmo06.com/honoraires",
+   "utc": "2026-12-01T10:23:44+00:00",
+   "http": 200,
+   "sha256": "59b344f16cf92b25cfa6c1b3109a753718ede222ef573f42a09916755c2f2a79",
+   "bytes": 92723,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "Honoraires | Activ'Immo Se connecter 0 fr en it Menu Fermer Accueil Vente Location Gestion Estimation Contact Agence immobilière à Antibes Honoraires Vente Type de mandat…",
+    "…cation Gestion Estimation Contact Agence immobilière à Antibes Honoraires Vente Type de mandat: Tous types de mandat POUR LA VENTE: En cas d'inter-cabinet, nos honoraires ne dépasseront pas les valeurs exprimées au présent barème ainsi que la valeur indiquée sur le mandat de vente et/ou de recherche consenti par le mandant. POUR…",
+    "… pas les valeurs exprimées au présent barème ainsi que la valeur indiquée sur le mandat de vente et/ou de recherche consenti par le mandant. POUR LA LOCATION : Honoraires à la charge du locataire : Honoraires de visite du preneur, constitution de son dossier et rédaction du bail :10.09 €TTC du m2 Honoraires de réalisation de l'é…"
+   ]
+  },
+  {
+   "agence": "agence-central-office",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème trouvé mais illisible par notre outil : 20 sur 100 (valeur fixe)",
+     "points": "20",
+     "max": "100",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://centraloffice-realestate.com/en/legals/fees",
+   "utc": "2026-12-01T10:23:45+00:00",
+   "http": 200,
+   "sha256": "63569d88122d6f44231cc14fc4b40f18ec7ed9ece44c1e887cb64ca3cd9f56fb",
+   "bytes": 13149,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": []
+  },
+  {
+   "agence": "agence-du-tanit-residence-mas-de-tanit",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "48",
+     "max": "48",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://cdn.website-editor.net/s/66202006d6484c988725469d336451af/files/uploaded/HONORAIRES%2520DE%2520TRANSACTIONS%2520version%252001-2024_sOkwK1ALSwOPXNIQZrMp.pdf?Expires=1797369965&Signature=FVaL2poW-d6GeIOkgHgj-uY5G58xNZMqU92gyKO8ddSGtuvwxBqvMgUeaS~HPdO5Vcj3Q6VLWFj4zpaQS86RRziKuSIn5lXTMhBMnfSMJC2CuxDHlCe2F1c~Y~knXapqMc8CPUrUkwDQUg1Qw96Ak6Ilntc6RSRA6Js2yra2FOXCtXiGGQV75UaG75rIJxkP3HKh55MINW1G-k0oNEz1zXivgpgNhyMeSUGtQ3zSX1TNNqnmDDQkMtF86hL5AHFO1kHGAaLq5Kzf2kromxRpif4hB2osxZHEGNl11iid2y1QE-kB8KKdYe9V37OB9B94ROvogd8jSbq1Go-pPsdkbw__&Key-Pair-Id=K2NXBXLF010TJW",
+   "utc": "2026-12-01T10:23:46+00:00",
+   "http": 200,
+   "sha256": "7043482b8dcb26592b067123e52de4a8953e0e46cf875b28c1ec559719c99946",
+   "bytes": 155089,
+   "format": "pdf",
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "-HONORAIRES DE TRANSACTIONS SUR IMMEUBLES ET FONDS DE COMMERCE- AGENCE DU TANIT Honoraires TTC transactions applicables à compter du 01 er Janvier 2024 . TAUX TVA 20.00% i…",
+    "… ET FONDS DE COMMERCE- AGENCE DU TANIT Honoraires TTC transactions applicables à compter du 01 er Janvier 2024 . TAUX TVA 20.00% inclus. La remise d’une note d’honoraires est obligatoire. PRESTATIONS PROPOSEES : HONORAIRES MAXIMUMS : HONORAIRES MAXIMUMS : VENTE (Mandat de vente) MODALITES (%, forfait, tranche) A LA CHARGE DE Tou…",
+    "…0 001 €uros à 300 000 €uros. De 300 001 €uros à 600 000 €uros. A partir de 600 001 €uros. Fonds de commerce : Jusqu’à 150 000 €uros. A partir de 150 001 €uros. Honoraires minimums sur ventes : ACHAT (mandat de recherche) : Payables à l’acte authentique par virement Forfait 1 000 €uros TTC Forfait 3000 €uros TTC 7% TTC 6% TTC 5% …"
+   ]
+  },
+  {
+   "agence": "agence-garoupe-cap-d-antibes",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://medias.twimmopro.com/agencetwimmonet/589/589/696a684d161b0e46b202ff95-bareme.pdf",
+   "utc": "2026-12-01T10:23:47+00:00",
+   "http": 200,
+   "sha256": "1a2883694ca583a85f8533610e0f5e934172af597b2f9095d46adb65f76395c2",
+   "bytes": 32815,
+   "format": "pdf",
+   "status": "contenu_insuffisant (page dynamique ?)"
+  },
+  {
+   "agence": "agence-immobiliere-antibes-tamara-immobilier",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://www.infinimmoetpro.com/segments/immo/catalog/images/manufacturers_bareme/352094.pdf",
+   "utc": "2026-12-01T10:23:48+00:00",
+   "http": 200,
+   "sha256": "1603b7afd3e82c8085fd6d00a6b0fc5414d222f71469774f82358b9810b6866d",
+   "bytes": 91295,
+   "format": "pdf",
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "HONNORAIRES D’AGENCE Transaction de 0 à 50.000,00 € 5.000,00 € TTC Transaction de 50.001,00 € à 75.000,00 € 7.000,00 € TTC Transaction de 75.001,00 € à 100.000,00 € 9.000,00 € TTC Transaction de 100.001,00 € à 150.000,00 € 12.…",
+    "…ion de 50.001,00 € à 75.000,00 € 7.000,00 € TTC Transaction de 75.001,00 € à 100.000,00 € 9.000,00 € TTC Transaction de 100.001,00 € à 150.000,00 € 12.000,00 € TTC Transaction de 150.001,00 € à 200.000,00 € 15.000,00 € TTC Transaction de 200.001,00 € à 250.000,00 €. 17.000,00 € TTC Transaction de 250.001,00 € à 300.000,00…",
+    "… 150.001,00 € à 200.000,00 € 15.000,00 € TTC Transaction de 200.001,00 € à 250.000,00 €. 17.000,00 € TTC Transaction de 250.001,00 € à 300.000,00 € 20.000,00 € TTC Transaction de 300.001,00 € à 350.000,00 € 23.000,00 € TTC Transaction de 350.001,00 € à 400.000,00 €. 26.000,00 € TTC Transaction de 400.001,00 € à 450.000,00…"
+   ]
+  },
+  {
+   "agence": "agence-nestenn-immobilier-antibes-juan-les-pins",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "48",
+     "max": "48",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://media-nestenn.immo-facile.com/segments/immo/catalog/images/manufacturers_bareme/58039.pdf?v=1795287472",
+   "utc": "2026-12-01T10:23:48+00:00",
+   "http": 200,
+   "sha256": "ab3ea3e78031c3910c69129fe4ef9c48a98822da29245a6a42911ff2e16c57c8",
+   "bytes": 398556,
+   "format": "pdf",
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "TRANSACTION – VENTE · Pour un prix de vente inférieur ou égal à 100 000 € : 9 % TTC du prix de vente avec une rémunération forfaitaire minimale de 3 000 € TTC · Pour un prix de vente compris entre 100 001 € et 150 000 € : 7 % TTC du prix de ve…",
+    "…TC · Pour un prix de vente compris entre 100 001 € et 150 000 € : 7 % TTC du prix de vente · Pour un prix de vente compris entre 150 001 € et 1 200 000 € : 6 % TTC du prix de vente · Pour un prix de vente supérieur ou égal à 1 200 001 € : 5 % TTC du prix de vente€ Transaction-vente terrain : 10 % TTC du prix de vente Prin…",
+    "…nte supérieur ou égal à 1 200 001 € : 5 % TTC du prix de vente€ Transaction-vente terrain : 10 % TTC du prix de vente Principe de non cumul : l’application des honoraires prévus pour une tranche de prix est exclusive des autres tranches. Nos honoraires sont immédiatement exigibles le jour où la vente est effectivement conclue et…"
+   ]
+  },
+  {
+   "agence": "argent-group-immo",
+   "page": "site",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "0",
+     "max": "67",
+     "date_observation": "2026-11-22"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "0",
+     "max": "30",
+     "date_observation": "2026-11-22"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-22"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "0",
+     "max": "34",
+     "date_observation": "2026-11-22"
+    }
+   ],
+   "url": "https://www.immobiliare.it/fr/agenzie-immobiliari/432227/argent-group-immo/",
+   "utc": "2026-12-01T10:23:50+00:00",
+   "status": "echec",
+   "error": "HTTPError"
+  },
+  {
+   "agence": "avenir-immobilier-international",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "0",
+     "max": "30",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://www.avenirimmobilierinternational.com/i/redac/honoraires",
+   "utc": "2026-12-01T10:23:50+00:00",
+   "http": 200,
+   "sha256": "6a59dff3500e563f00e03012d56d914ae14e6dba2e06541b57aba14b644b7cc8",
+   "bytes": 43026,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "…lités 06160 - Juan les Pins 06220 - Vallauris 06270 - Villeneuve-Loubet 06400 - Cannes 06410 - Biot 06600 - Toutes localités 06600 - La fontonne Rechercher Nos honoraires Accueil Nos honoraires Vente Type de mandat: Tous types de mandat Prix de vente Valeur 100 000 € 6 % 100 000 € - 200 000 € 5 % > 200 000 € 4 % Location Honorai…",
+    "…ueil Nos honoraires Vente Type de mandat: Tous types de mandat Prix de vente Valeur 100 000 € 6 % 100 000 € - 200 000 € 5 % > 200 000 € 4 % Location Honoraires à la charge du locataire : Honoraires de visite du preneur, constitution de son dossier et rédaction du bail : 10 €TTC du m² Honoraires de réalisation de l'état des lieux …",
+    "…ocataire : Honoraires de visite du preneur, constitution de son dossier et rédaction du bail : 10 €TTC du m² Honoraires de réalisation de l'état des lieux : 3€ TTC du m² Honoraires à la charge du bailleur : Honoraires de visite du preneur, constitution de son dossier et rédaction du bail : 10 €TTC du m² Honoraires de réal…"
+   ]
+  },
+  {
+   "agence": "avis-immobilier-juan-les-pins",
+   "page": "site",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "0",
+     "max": "67",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "0",
+     "max": "30",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "0",
+     "max": "34",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "http://www.immobilier-antibes-juanlespins.immo/",
+   "utc": "2026-12-01T10:23:51+00:00",
+   "status": "echec",
+   "error": "HTTPError"
+  },
+  {
+   "agence": "beemmo-agence-immobiliere-cote-d-azur",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-22"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "0",
+     "max": "30",
+     "date_observation": "2026-11-22"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "48",
+     "max": "48",
+     "date_observation": "2026-11-22"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-22"
+    }
+   ],
+   "url": "https://beemmo.fr/offre",
+   "utc": "2026-12-01T10:23:52+00:00",
+   "http": 200,
+   "sha256": "8f3e5bbb390d6bd262ac06ea8b928aae7b6ffc3881c636a845285c1cf0175571",
+   "bytes": 72209,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "…passage chez le notaire. En savoir plus ⌄ Bravo ! Vous venez de vendre votre bien rapidement et au meilleur prix ! Faites des économies Prix de vente 500 000 € Honoraires de l’agence comparée 6 % 5 % 6 % 7 % 8 % 9 % Grâce à Beemmo, vous réalisez une économie de 23 100 € Alors pourquoi payer plus cher ? Simulation indicative selo…"
+   ]
+  },
+  {
+   "agence": "bg-transactions",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://bgtransactions.com/en/legals/fees",
+   "utc": "2026-12-01T10:23:53+00:00",
+   "http": 200,
+   "sha256": "ceffc4b6e3db74d64ce7718dbcae94bf002c8abd271100c8c4a6628432edc260",
+   "bytes": 46451,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "… des consommateurs par les professionnels intervenant dans une transaction immobilière, nous vous informons que : Frais d'agence TYPE DE TRANSACTION PRIX FRAIS TTC Vente d'entreprises et de fonds de commerce > 0 € 10 % Vente de parcelles de terrain > 0 € 10% Appartements, villas, caves, parkings et garages à vendre 0 € ~ …"
+   ]
+  },
+  {
+   "agence": "brun-immobilier-antibes-juan-les-pins",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://medias.twimmopro.com/agencetwimmonet/495/495/594cdb261fef07bc3a00834d-bareme.pdf",
+   "utc": "2026-12-01T10:23:54+00:00",
+   "http": 200,
+   "sha256": "906ac30b95a164c38daafab5ff2b9bc563518ce4beb64dff915f05cf4786f908",
+   "bytes": 3140,
+   "format": "pdf",
+   "status": "contenu_insuffisant (page dynamique ?)"
+  },
+  {
+   "agence": "center-bay-immobilier",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème trouvé mais illisible par notre outil : 20 sur 100 (valeur fixe)",
+     "points": "20",
+     "max": "100",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://centerbayimmobilier.com/en/legals/fees",
+   "utc": "2026-12-01T10:23:55+00:00",
+   "http": 200,
+   "sha256": "fb5267b2286f1b9c33ba110a27a29968e64753921c2fea905830cdf233a32635",
+   "bytes": 42880,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": []
+  },
+  {
+   "agence": "cote-d-azur-immobilier-services",
+   "page": "site",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "0",
+     "max": "67",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "0",
+     "max": "30",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "0",
+     "max": "34",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "http://www.cais-immobilier06.com/",
+   "utc": "2026-12-01T10:23:56+00:00",
+   "http": 200,
+   "sha256": "9dd5b43d9a0f06362519eb0a39f72c567b5fdc788724b5a69009aa033fdc78d7",
+   "bytes": 50169,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": []
+  },
+  {
+   "agence": "huinspect",
+   "page": "site",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "0",
+     "max": "67",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "0",
+     "max": "30",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "0",
+     "max": "34",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "http://www.huinspect.com/",
+   "utc": "2026-12-01T10:23:57+00:00",
+   "http": 200,
+   "sha256": "5bf196176c5611dc2c1226d40ad02c21823e5f9a2e397a26e2ccdbc640a728fe",
+   "bytes": 350931,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": []
+  },
+  {
+   "agence": "lmi-la-mission-immobiliere",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "0",
+     "max": "67",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "0",
+     "max": "30",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "0",
+     "max": "34",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://www.lamission-immo.fr/location",
+   "utc": "2026-12-01T10:23:58+00:00",
+   "http": 200,
+   "sha256": "1451875733372a31a0a00d9d7c679fb31f2d4114427e1aa0b8482fc24640c700",
+   "bytes": 50407,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "…ère Accueil Syndic Transaction Location Espace Copropriétaires Contact Français fr English en Location POUR LES LOCAUX A USAGE D'HABITATION Offre Sérénité: 10% TTC des encaissements, GLI* INCLUSE *GARANTIE DE LOYERS IMPAYES 2.20 % UNE FORMULE POUR SECURISER VOS REVENUS LOCATIFS! Encaissement des loyers et charges avec qui…",
+    "…lissement des devis, commandes et paiements des fournisseurs Etablissement de l'aide à la déclaration de revenus Gestion et suivi des contentieux d'impayés Les honoraires de gestion s'appliquent sur tous les loyers et charges pour le compte du mandant Les honoraires de gestion sont 100% déductibles des revenus fonciers* (*selon …",
+    "… du mandant Les honoraires de gestion sont 100% déductibles des revenus fonciers* (*selon la loi en vigueur) Taux de TVA en vigueur: 20%, sauf TVA DOM-TOM 8,5% HONORAIRES PROPRIETAIRE: ENTREMISE ET MISE EN LOCATION 1 mois de loyer chargé TTC (dont 3€/m² pour état des lieux + 40€ forfaitaire si logement meublé) HONORAIRES LOCATAI…"
+   ]
+  },
+  {
+   "agence": "milan-cip",
+   "page": "site",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "0",
+     "max": "67",
+     "date_observation": "2026-11-22"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "0",
+     "max": "30",
+     "date_observation": "2026-11-22"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-22"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "0",
+     "max": "34",
+     "date_observation": "2026-11-22"
+    }
+   ],
+   "url": "https://www.milancip.com/",
+   "utc": "2026-12-01T10:23:59+00:00",
+   "http": 200,
+   "sha256": "164afe36f29faddcfadc7d41d51e405b821258d78673ca58ff99f8c315b5906b",
+   "bytes": 151128,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "…s Indifférent < 6 mois < 12 mois < 18 mois < 24 mois span]:bg-gold peer-checked:[&>span]:border-gold peer-checked:[&>span]:text-white peer-hover:border-gold-light peer-focus-visible:ring-2 peer-focus-visible:ring-gold-deep peer-focus-visible:ring-offset-1\"> ✓ Piscine Rechercher Carte interactive Ouvrir en grand → Milan C…",
+    "…s Indifférent < 6 mois < 12 mois < 18 mois < 24 mois span]:bg-gold peer-checked:[&>span]:border-gold peer-checked:[&>span]:text-white peer-hover:border-gold-light peer-focus-visible:ring-2 peer-focus-visible:ring-gold-deep peer-focus-visible:ring-offset-1\"> ✓ Piscine Rechercher Antibes Cagnes-sur-Mer Cannes Grasse Menton…"
+   ]
+  },
+  {
+   "agence": "nc-immobilier-antibes",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "48",
+     "max": "48",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://medias.twimmopro.com/agencetwimmonet/674/674/69c13329f226dd1549015d55-bareme.pdf",
+   "utc": "2026-12-01T10:24:01+00:00",
+   "http": 200,
+   "sha256": "f637b2d6b1f4b5d1b8fd0c21902014c7466996b953d14b29b49e1d0a06bb3b35",
+   "bytes": 718537,
+   "format": "pdf",
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "BAREME DES HONORAIRES EN TRANSACTION, VENTE LOCATION, ET GESTION Tarifs applicables au 1er janvier 2026 TRANSACTION VENTE • 10 % TTC avec une rémunération forfaitaire minimale de 36…",
+    "…RANSACTION, VENTE LOCATION, ET GESTION Tarifs applicables au 1er janvier 2026 TRANSACTION VENTE • 10 % TTC avec une rémunération forfaitaire minimale de 3600 € TTC. Les honoraires effectivement appliqués pourront être inférieurs au taux maximum selon les conditions de chaque dossier. Nos honoraires sont immédiatement exig…",
+    "…médiatement exigibles le jour où la vente est effectivement conclue et constatée dans un seul acte écrit contenant l’engagement des parties. Les redevables des honoraires sont le Vendeur et l’Acquéreur selon les modalités prévues au mandat. Dans le cadre d’une délégation de mandat, les honoraires applicables sont ceux du titulai…"
+   ]
+  },
+  {
+   "agence": "portier-immobilier-antibes",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "48",
+     "max": "48",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://medias.twimmopro.com/agencetwimmonet/529/529/60d1bf065d34217e6e00834d-bareme.pdf",
+   "utc": "2026-12-01T10:24:03+00:00",
+   "http": 200,
+   "sha256": "01fee90b42e0943db3c8664ee5df0f70c24dbb5aba87dd402787055c1b884f96",
+   "bytes": 389136,
+   "format": "pdf",
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "BAREME D’HONORAIRES TRANSACTION HONORAIRES TTC (TVA à 20% incluse) PRESTATIONS PROPOSÉES MODALITÉS À LA CHARGE DE Immeubles à usage d’habitation Prix jusqu’à 100.000€ Prix supérie…",
+    "…e vente Vendeur Garages, parkings, et caves Prix jusqu’à 30.000€ Prix supérieur à 30.001€ Forfait 3.000€ 10% sur le prix total de vente Vendeur Vendeur GESTION HONORAIRES TTC (TVA à 20% incluse) PRESTATIONS PRINCIPALES DE GESTION MODALITÉS À LA CHARGE DE Locaux d’habitation ou mixtes (soumis à la loi du 6 juillet 1989) 7.5% sur …",
+    "…rkings 10% sur les quittancements Bailleur Garantie du paiement des loyers impayés et détériorations immobilières 2.5% sur les quittancements Bailleur LOCATION HONORAIRES TTC (TVA à 20% incluse) PRESTATIONS PROPOSÉES MODALITÉS À LA CHARGE DE Locaux d’habitation nus ou meublés (soumis à la loi du 6 juillet 1989, art. 5) Forfait 1…"
+   ]
+  }
+ ]
+}

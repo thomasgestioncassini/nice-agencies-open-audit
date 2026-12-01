@@ -1,0 +1,712 @@
+{
+ "counts": {
+  "lu": 17,
+  "contenu_insuffisant (page dynamique ?)": 3
+ },
+ "rows": [
+  {
+   "agence": "agence-immobiliere-cannes-marcle",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème trouvé mais illisible par notre outil : 20 sur 100 (valeur fixe)",
+     "points": "20",
+     "max": "100",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://api.apimo.pro/document_agency/4624?secret=fdd4ed3037",
+   "utc": "2026-12-01T10:17:51+00:00",
+   "http": 200,
+   "sha256": "69e2e5c4a52e097ab2e567c4596298aad0bbc6a5d20e296ab423090d098b851e",
+   "bytes": 84219,
+   "format": "pdf",
+   "status": "lu",
+   "text_truncated": false,
+   "citations": []
+  },
+  {
+   "agence": "agence-immobiliere-laforet-cannes",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "48",
+     "max": "48",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://laforetbusiness.laforet-intranet.com/segments/immo/catalog/images/manufacturers_bareme/311988.pdf",
+   "utc": "2026-12-01T10:17:52+00:00",
+   "http": 200,
+   "sha256": "017f890a2c09196fbeea9362c74d6b69fa7b7ab310b67d899d3564c249bbaafc",
+   "bytes": 158200,
+   "format": "pdf",
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "…0000 € - RCS Cannes 901037 507 Siège social : 21 bis boulevard Carnot 06400 CANNES Tél : 04 93 28 34 48 - E-mail : cannes-carnot@laforet.com Type Prix de vente Honoraires TTC Appartement et Maison De 0 à 125 000 € 7 500 € Au-delà de 125 000 € 6 % du prix de vente Stationnements et Cave - 10 % du prix de vente, avec un minimum de…",
+    "…ix de vente, avec un minimum de 3 000 € Terrain, Mur, Fonds de Commerce, Droit au Bail - 10 % du prix de vente, avec un minimum de 9 000 € Avis de valeur 180 € TTC (non facturé ou remboursé dans le cadre d’un mandat de vente confié à l’agence) Les honoraires sont à la charge du vendeur, sauf stipulation contraire prévue a…",
+    "…s le cadre d’un mandat de vente confié à l’agence) Les honoraires sont à la charge du vendeur, sauf stipulation contraire prévue au mandat. Cas particulier : ➪ Honoraires au titre d’un mandat de recherche pour un bien identifié chez un confrère : Notre agence est rémunérée par l’agence titulaire du mandat de vente, par voie de r…"
+   ]
+  },
+  {
+   "agence": "agence-immobiliere-lamy-bd-de-lorraine",
+   "page": "site",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "0",
+     "max": "67",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "0",
+     "max": "30",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "0",
+     "max": "34",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://www.lamy-immobilier.fr/nos-agences-immobilieres/alpes-maritimes-06/cannes-06400/lamy-cannes",
+   "utc": "2026-12-01T10:17:53+00:00",
+   "http": 200,
+   "sha256": "68c633dca09589939f2543d9c4cc82bdc48508829512ddf0d1bb782d4d8f4491",
+   "bytes": 109482,
+   "status": "lu",
+   "text_truncated": true,
+   "citations": []
+  },
+  {
+   "agence": "ajc-immobilier-cannes",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème trouvé mais illisible par notre outil : 20 sur 100 (valeur fixe)",
+     "points": "20",
+     "max": "100",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://lerbyrealestate.com/en/legals/fees",
+   "utc": "2026-12-01T10:17:54+00:00",
+   "http": 200,
+   "sha256": "70b622e690e4bba9809dbcdf397cb80ef2cfc0a590e3a120f2991bbeeccb9f25",
+   "bytes": 53692,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "…loadable document. Simply click the button below to access it. Easy Home Riviera Fees AJC Immobilier Fees Subscribe Get early access to our new listings, straight to your inbox. Mrs. Ms. Mr. Sale Life annuity Apartment House Land Garage/Parking Send e-mail alert 118 Avenue de Tournamy 06250 Mougins +33 4 92 92 52 32 info…"
+   ]
+  },
+  {
+   "agence": "alex-immobilier",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-22"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-22"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-22"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-22"
+    }
+   ],
+   "url": "https://alex-immobilier.com/en/legals/fees",
+   "utc": "2026-12-01T10:17:55+00:00",
+   "http": 200,
+   "sha256": "6e16b9e2ed9572e68300d28851351389f5fbb927362461a2f9792d37cd5d1f23",
+   "bytes": 26827,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": []
+  },
+  {
+   "agence": "baudoin-immobilier",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-22"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-22"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-22"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-22"
+    }
+   ],
+   "url": "https://www.baudoin-immo.com/docs/HONORAIRES.pdf",
+   "utc": "2026-12-01T10:17:56+00:00",
+   "http": 200,
+   "sha256": "cd41e63fa29a562e6f5b9450866b4b8c1a6d5074e66d0b1f108eccd7a5594e3e",
+   "bytes": 105163,
+   "format": "pdf",
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "…- Côte d'Azur Caisse de garantie : QBE Insurance (Europe) Limited 12, Place Vendôme 75001 PARIS / Montants garantis : Transaction 175.000 € - Gestion 175.000 € HONORAIRES 2024 Conformément aux dispositions des articles 6-III et 19 de la loi pour la Confiance dans l’Economie Numérique, ainsi que l’arrêté du 10 janvier 2017 relati…",
+    "…té du 10 janvier 2017 relatif à l’information des consommateurs par les professionnels intervenant dans une transaction immobilière, nous vous communiquons nos honoraires qui sont les suivants : HONORAIRES DE VENTE : Frais de publicité compris. Appartements, villas, propriétés : Jusqu’à 2.000 € Forfait 800 € TTC De 2.001 à 15.00…",
+    "…nts : HONORAIRES DE VENTE : Frais de publicité compris. Appartements, villas, propriétés : Jusqu’à 2.000 € Forfait 800 € TTC De 2.001 à 15.000 € Forfait 1600 € TTC De 15.001 à 100.000 € 10% TTC De 100.001 à 500.000 € 9% TTC A partir de 500.001 € 7% TTC HONORAIRES DE LOCATION : Conformément à la loi art 5 de la loi du 6 Ju…"
+   ]
+  },
+  {
+   "agence": "baxton-immobilier-cannes-alsace",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "0",
+     "max": "30",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "0",
+     "max": "34",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://www.baxton-immo.com/honoraires",
+   "utc": "2026-12-01T10:17:58+00:00",
+   "http": 200,
+   "sha256": "783b92effd5c11e36d3b4279c5581ff40d675bf8e8a381d538d832945c23cec5",
+   "bytes": 70503,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "Honoraires | Baxton Immobilier menu 0 Langue fr en Accueil 0 Langue fr en 01 Nos ventes 02 Nos locations 03 Programmes neufs 04 Estimation 05 Contactez-nous Nos honoraire…",
+    "…mmobilier menu 0 Langue fr en Accueil 0 Langue fr en 01 Nos ventes 02 Nos locations 03 Programmes neufs 04 Estimation 05 Contactez-nous Nos honoraires Barème d'honoraires Type de mandat: Tous types de mandat Par exemple pour la vente : En cas d'inter-cabinet, nos honoraires ne dépasseront pas les valeurs exprimées au présent bar…",
+    "…me ainsi que la valeur indiquée sur le mandat de vente et/ou de recherche consenti par le mandant. Prix de vente Valeur > 50 000 € 5.659999847412109 % Barème d'honoraires Par exemple pour la location : Honoraires à la charge du locataire : Honoraires de visite du preneur, constitution de son dossier et rédaction du bail : 10 eur…"
+   ]
+  },
+  {
+   "agence": "caron-immobilier-transaction-location-viager",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "48",
+     "max": "48",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://visuels.twimmo.net/bareme/979/979/6accb53c31be4d5c42006824-bareme.pdf",
+   "utc": "2026-12-01T10:18:00+00:00",
+   "http": 200,
+   "sha256": "c2419ff20b496254cf574a1d3e55faff2f63c0ed97ea0471c286deb74d4700ee",
+   "bytes": 243185,
+   "format": "pdf",
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "BAREMES HONORAIRES VENTES ( * HORS CAS PARTICULIERS ) (En fonction du mandat Charge vendeur ou acquéreur) HONORAIRE HT HONORAIRE TTC Avec Mandat Exclusif 4,17 % 5 % Mandat simple…",
+    "… * HORS CAS PARTICULIERS ) (En fonction du mandat Charge vendeur ou acquéreur) HONORAIRE HT HONORAIRE TTC Avec Mandat Exclusif 4,17 % 5 % Mandat simple 5 % 6 % Honoraires forfaitaires : Annexes : 3 000 TTC Place de Port : forfait 5 000 € TTC Terrains : 10% TTC Murs et fonds de commerce : 10% TTC * Honoraires au titre d’un mandat…",
+    "…erce : 10% TTC * Honoraires au titre d’un mandat de vente détenu par une autre agence Immobilière et pour lequel nous avons reçu une délégation de mandat : les honoraires applicables sont ceux de l’agence ayant signé le mandat initial. Honoraires d’estimation : offerts pour tout projet de mise en vente BAREMES LOCATION TTC Honor…"
+   ]
+  },
+  {
+   "agence": "croix-des-gardes-immobilier",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-22"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-22"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-22"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-22"
+    }
+   ],
+   "url": "https://cannes-realestate.com/en/legals/fees",
+   "utc": "2026-12-01T10:18:01+00:00",
+   "http": 200,
+   "sha256": "9bf68fe52c813221b632b568d353075cbeb57930c2acdf9048dbcf7f9d4b48ee",
+   "bytes": 10432,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "…nts et/ou Villas) Rental 9.90 % Gestion + Assurance Loyer Impayé Rental 13.00 € – Locataire : visites, dossier locataire, rédaction bail, état des lieux : 13 € TTC/m² hab. Rental Bailleur :visites, entremise, dossier locataire, rédaction bail, état des lieux : 1 mois de loyer HC Rental 250.00 € Frais de représentation aux…"
+   ]
+  },
+  {
+   "agence": "heracl-immo",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème trouvé mais illisible par notre outil : 20 sur 100 (valeur fixe)",
+     "points": "20",
+     "max": "100",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://api.apimo.pro/document_agency/10291?secret=a4058cdeb2",
+   "utc": "2026-12-01T10:18:02+00:00",
+   "http": 200,
+   "sha256": "f088c92e3ebe8b482811fcc29eb5eb86e379afd16d6a3b411a68cf79376ae1de",
+   "bytes": 173999,
+   "format": "pdf",
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "…ues auprès de la Préfecture des Alpes-Maritimes Garantie SOCAF : 26 avenue de Suffren – 75015 PARIS – APE 6820B L ’ I M M O B I L I E R P E R S O N N A L I S É HONORAIRES HERACL’IMMO VENTES – Barème au 01/01/2017 Habitation dans l’ancien et terrains : PRIX DE VENTE TTC HONORAIRES TTC De 1 € à 100 000 € 7 % - Mini mum de 5 000 € …",
+    "…e 1 € à 100 000 € 7 % - Mini mum de 5 000 € De 101 000 € à 700 000 € 6 % De 701 000 € à 2 500 000 € 5 % Plus de 2 500 000 € 4 % Facturation minimale de 5 000 € TTC Frais d’estimation de 250 € TTC offerts pour tout m andat signé. Les honoraires sont à la charge de la partie prévue au mandat. En cas de délégation de mandat,…",
+    "…s d’estimation de 250 € TTC offerts pour tout m andat signé. Les honoraires sont à la charge de la partie prévue au mandat. En cas de délégation de mandat, les honoraires appl icables sont ceux de l’agence ayant reçu le mandat in itial. Parkings, Garages, Caves : 10 % TTC du prix de avec un minimum de 2 000 €. Locaux Commerciaux…"
+   ]
+  },
+  {
+   "agence": "home-clefs-properties",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème trouvé mais illisible par notre outil : 20 sur 100 (valeur fixe)",
+     "points": "20",
+     "max": "100",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://homeclefsproperties.com/uploads/websites/918/cms/dolcevita_fees.pdf",
+   "utc": "2026-12-01T10:18:03+00:00",
+   "http": 200,
+   "sha256": "0a8b8784dc94360c5502bf95b5de5cba6ae091464af9210d271cdfc4f4f1858c",
+   "bytes": 457316,
+   "format": "pdf",
+   "status": "lu",
+   "text_truncated": false,
+   "citations": []
+  },
+  {
+   "agence": "home-clefs-properties-av-francis-tonner",
+   "page": "site",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "0",
+     "max": "67",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "0",
+     "max": "30",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "0",
+     "max": "34",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://estimation06.fr/",
+   "utc": "2026-12-01T10:18:04+00:00",
+   "http": 200,
+   "sha256": "9548b9a0aaec81c12911e5f20a145e87a4c69f39b161dccffa1329b39cb3ab83",
+   "bytes": 1235,
+   "status": "contenu_insuffisant (page dynamique ?)"
+  },
+  {
+   "agence": "iconique-agency-agence-immobiliere-a-cannes",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-22"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-22"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "48",
+     "max": "48",
+     "date_observation": "2026-11-22"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-22"
+    }
+   ],
+   "url": "https://www.iconique-agency.com/honoraires.pdf",
+   "utc": "2026-12-01T10:18:05+00:00",
+   "http": 200,
+   "sha256": "3a0e1ebbeeeb37be0a043042c191911e930d63f933c1a8c39e655a4e20927d69",
+   "bytes": 29241,
+   "format": "pdf",
+   "status": "contenu_insuffisant (page dynamique ?)"
+  },
+  {
+   "agence": "mellone-gastaldi-properties",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "48",
+     "max": "48",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://mg-properties.fr/documents/bareme-honoraires.pdf",
+   "utc": "2026-12-01T10:18:06+00:00",
+   "http": 200,
+   "sha256": "db6b2039fee0ee643c18c6cecf277a41e21f594392131fce29a6e3f574a21065",
+   "bytes": 95052,
+   "format": "pdf",
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "…% T T C d u p r i x d e v e n t e H O N O R A I R E S D E L O C A T I O N Locationd’habitationprincipaleoumixte(loi1989) Conformémentàlalégislationenvigueur,leshonorairessepartagentàpartégaleentrelelocataireetlepropriétaire. a)Recherchedulocataire+négociation:12,54%H.Tsoit15%T.T.Cdumontantduloyerannuelhorscharges b)Montagedudoss…",
+    "…opriétaire. a)Recherchedulocataire+négociation:12,54%H.Tsoit15%T.T.Cdumontantduloyerannuelhorscharges b)Montagedudossier+rédactiondesActes:150,51€H.Tsoit180.00€T.T.C Cesfraissontdéductiblesdevosrevenusfonciers ExempledecalculenTTCpourunloyerde500€chargescomprisesavec40€dechargesmensuelles: Honorairesdelocation:460€(loyerhor…",
+    "…s ExempledecalculenTTCpourunloyerde500€chargescomprisesavec40€dechargesmensuelles: Honorairesdelocation:460€(loyerhorscharges)x12moisx15%=828€ lemontanttotaldeshonoraires(a+b)seradoncde:828€+180€=1008€ Conformémentàlaloidu6juillet1989ilserafacturéaupropriétaire50%deceshonoraireset50%aulocataire Lemontantdeshonorairesdelocationex…"
+   ]
+  },
+  {
+   "agence": "nat-immo",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "48",
+     "max": "48",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://natimmo.fr/en/legals/fees",
+   "utc": "2026-12-01T10:18:07+00:00",
+   "http": 200,
+   "sha256": "b96959a65f9c3ce4540805079b8a03d6b2102bf287b77af57137ee019a467882",
+   "bytes": 16541,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": []
+  },
+  {
+   "agence": "nd-immobilier",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-22"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-22"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-22"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-22"
+    }
+   ],
+   "url": "https://visuels.twimmo.net/bareme/693/693/65958902080b1fe7e80a1775-bareme.pdf",
+   "utc": "2026-12-01T10:18:07+00:00",
+   "http": 200,
+   "sha256": "44f5235cda9aeed33c1a8dc487c08aa19580412d70e496c72e4fc21a7ab76daa",
+   "bytes": 23829,
+   "format": "pdf",
+   "status": "contenu_insuffisant (page dynamique ?)"
+  },
+  {
+   "agence": "postillon-immobilier-copropriete-le-beatrice",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "0",
+     "max": "67",
+     "date_observation": "2026-11-22"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "0",
+     "max": "30",
+     "date_observation": "2026-11-22"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-22"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "0",
+     "max": "34",
+     "date_observation": "2026-11-22"
+    }
+   ],
+   "url": "https://www.postillon-immobilier.fr/en/legals/fees",
+   "utc": "2026-12-01T10:18:08+00:00",
+   "http": 200,
+   "sha256": "c157fb2cec065c31f446362cb1c9a8a26c345e7d36eb0f040dbe63848f1d1d40",
+   "bytes": 14839,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": []
+  },
+  {
+   "agence": "riviera-immo",
+   "page": "site",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "0",
+     "max": "67",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "0",
+     "max": "30",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "0",
+     "max": "34",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "http://www.riviera06immo.com/",
+   "utc": "2026-12-01T10:18:09+00:00",
+   "http": 200,
+   "sha256": "958061fdf92e268b17dc5c955ace5e7b18fd274fe2329f114fd29ec284d40798",
+   "bytes": 435962,
+   "status": "lu",
+   "text_truncated": true,
+   "citations": []
+  },
+  {
+   "agence": "valerie-tocanier-immobilier",
+   "page": "site",
+   "points_publies": [
+    {
+     "critere": "Barème trouvé mais illisible par notre outil : 20 sur 100 (valeur fixe)",
+     "points": "20",
+     "max": "100",
+     "date_observation": "2026-11-22"
+    }
+   ],
+   "url": "https://www.erafrance.com/agence-immobiliere-le-cannet-146",
+   "utc": "2026-12-01T10:18:11+00:00",
+   "http": 200,
+   "sha256": "827bba936a7599e4b583f467b913bc04e1285d43728bda9d256a335ba4f615a6",
+   "bytes": 271708,
+   "status": "lu",
+   "text_truncated": true,
+   "citations": []
+  },
+  {
+   "agence": "villa-francia-immobilier-cannes",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "48",
+     "max": "48",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://medias.twimmopro.com/agencetwimmonet/1049/1049/69089a98b54e8e39b70d6fd7-bareme.pdf",
+   "utc": "2026-12-01T10:18:14+00:00",
+   "http": 200,
+   "sha256": "bb1d71d705b0b0e1aa13cbb9fdc202df101366b9e691b44e420381d1d9eda988",
+   "bytes": 328076,
+   "format": "pdf",
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "…IER www.villa-francia-immobilier.com Résidence Villa Francia 33 Avenue Amiral Wester Wemyss 06150 Cannes Tel : 06.75.36.31.97 info@villa-francia-immobilier.com Honoraires TTC * A la charge du APPARTEMENT / VILLA Vente inférieure ou égale à 75 000€ 8% VENDEUR Vente jusqu'à 1 000 000€ 6% VENDEUR Vente > à 1 000 000€ 5% VENDEUR VEN…"
+   ]
+  }
+ ]
+}

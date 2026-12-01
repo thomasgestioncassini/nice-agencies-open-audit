@@ -1,0 +1,468 @@
+{
+ "scenarios": {
+  "sans_anciennete": {
+   "rangs_changes": 524,
+   "deplacement_max": 36,
+   "deplacement_median": 9.0,
+   "top10_inchanges": 9,
+   "agences_suivies": {
+    "gestion-cassini": {
+     "rang": 159,
+     "rang_officiel": 145,
+     "note": 73.4,
+     "note_officielle": 74.41
+    },
+    "immovendu": {
+     "rang": 17,
+     "rang_officiel": 29,
+     "note": 88.08,
+     "note_officielle": 85.21
+    }
+   }
+  },
+  "avis_plus20": {
+   "rangs_changes": 484,
+   "deplacement_max": 27,
+   "deplacement_median": 5.5,
+   "top10_inchanges": 10,
+   "agences_suivies": {
+    "gestion-cassini": {
+     "rang": 145,
+     "rang_officiel": 145,
+     "note": 74.66,
+     "note_officielle": 74.41
+    },
+    "immovendu": {
+     "rang": 25,
+     "rang_officiel": 29,
+     "note": 85.97,
+     "note_officielle": 85.21
+    }
+   }
+  },
+  "avis_moins20": {
+   "rangs_changes": 476,
+   "deplacement_max": 33,
+   "deplacement_median": 6.0,
+   "top10_inchanges": 10,
+   "agences_suivies": {
+    "gestion-cassini": {
+     "rang": 145,
+     "rang_officiel": 145,
+     "note": 74.1,
+     "note_officielle": 74.41
+    },
+    "immovendu": {
+     "rang": 35,
+     "rang_officiel": 29,
+     "note": 84.31,
+     "note_officielle": 85.21
+    }
+   }
+  },
+  "serv_plus20": {
+   "rangs_changes": 462,
+   "deplacement_max": 26,
+   "deplacement_median": 4.0,
+   "top10_inchanges": 10,
+   "agences_suivies": {
+    "gestion-cassini": {
+     "rang": 149,
+     "rang_officiel": 145,
+     "note": 74.36,
+     "note_officielle": 74.41
+    },
+    "immovendu": {
+     "rang": 28,
+     "rang_officiel": 29,
+     "note": 85.67,
+     "note_officielle": 85.21
+    }
+   }
+  },
+  "serv_moins20": {
+   "rangs_changes": 449,
+   "deplacement_max": 23,
+   "deplacement_median": 4,
+   "top10_inchanges": 10,
+   "agences_suivies": {
+    "gestion-cassini": {
+     "rang": 140,
+     "rang_officiel": 145,
+     "note": 74.46,
+     "note_officielle": 74.41
+    },
+    "immovendu": {
+     "rang": 31,
+     "rang_officiel": 29,
+     "note": 84.72,
+     "note_officielle": 85.21
+    }
+   }
+  },
+  "hono_plus20": {
+   "rangs_changes": 460,
+   "deplacement_max": 29,
+   "deplacement_median": 7.0,
+   "top10_inchanges": 10,
+   "agences_suivies": {
+    "gestion-cassini": {
+     "rang": 147,
+     "rang_officiel": 145,
+     "note": 74.37,
+     "note_officielle": 74.41
+    },
+    "immovendu": {
+     "rang": 34,
+     "rang_officiel": 29,
+     "note": 84.8,
+     "note_officielle": 85.21
+    }
+   }
+  },
+  "hono_moins20": {
+   "rangs_changes": 475,
+   "deplacement_max": 31,
+   "deplacement_median": 8,
+   "top10_inchanges": 10,
+   "agences_suivies": {
+    "gestion-cassini": {
+     "rang": 142,
+     "rang_officiel": 145,
+     "note": 74.45,
+     "note_officielle": 74.41
+    },
+    "immovendu": {
+     "rang": 24,
+     "rang_officiel": 29,
+     "note": 85.66,
+     "note_officielle": 85.21
+    }
+   }
+  },
+  "conf_plus20": {
+   "rangs_changes": 460,
+   "deplacement_max": 18,
+   "deplacement_median": 3.0,
+   "top10_inchanges": 10,
+   "agences_suivies": {
+    "gestion-cassini": {
+     "rang": 146,
+     "rang_officiel": 145,
+     "note": 73.8,
+     "note_officielle": 74.41
+    },
+    "immovendu": {
+     "rang": 31,
+     "rang_officiel": 29,
+     "note": 84.76,
+     "note_officielle": 85.21
+    }
+   }
+  },
+  "conf_moins20": {
+   "rangs_changes": 463,
+   "deplacement_max": 19,
+   "deplacement_median": 4,
+   "top10_inchanges": 10,
+   "agences_suivies": {
+    "gestion-cassini": {
+     "rang": 143,
+     "rang_officiel": 145,
+     "note": 75.04,
+     "note_officielle": 74.41
+    },
+    "immovendu": {
+     "rang": 30,
+     "rang_officiel": 29,
+     "note": 85.68,
+     "note_officielle": 85.21
+    }
+   }
+  },
+  "info_plus20": {
+   "rangs_changes": 418,
+   "deplacement_max": 10,
+   "deplacement_median": 2.0,
+   "top10_inchanges": 10,
+   "agences_suivies": {
+    "gestion-cassini": {
+     "rang": 139,
+     "rang_officiel": 145,
+     "note": 74.65,
+     "note_officielle": 74.41
+    },
+    "immovendu": {
+     "rang": 26,
+     "rang_officiel": 29,
+     "note": 85.35,
+     "note_officielle": 85.21
+    }
+   }
+  },
+  "info_moins20": {
+   "rangs_changes": 417,
+   "deplacement_max": 10,
+   "deplacement_median": 2,
+   "top10_inchanges": 10,
+   "agences_suivies": {
+    "gestion-cassini": {
+     "rang": 150,
+     "rang_officiel": 145,
+     "note": 74.16,
+     "note_officielle": 74.41
+    },
+    "immovendu": {
+     "rang": 33,
+     "rang_officiel": 29,
+     "note": 85.07,
+     "note_officielle": 85.21
+    }
+   }
+  },
+  "anc_plus20": {
+   "rangs_changes": 439,
+   "deplacement_max": 10,
+   "deplacement_median": 2,
+   "top10_inchanges": 10,
+   "agences_suivies": {
+    "gestion-cassini": {
+     "rang": 142,
+     "rang_officiel": 145,
+     "note": 74.6,
+     "note_officielle": 74.41
+    },
+    "immovendu": {
+     "rang": 34,
+     "rang_officiel": 29,
+     "note": 84.66,
+     "note_officielle": 85.21
+    }
+   }
+  },
+  "anc_moins20": {
+   "rangs_changes": 424,
+   "deplacement_max": 10,
+   "deplacement_median": 2.0,
+   "top10_inchanges": 10,
+   "agences_suivies": {
+    "gestion-cassini": {
+     "rang": 148,
+     "rang_officiel": 145,
+     "note": 74.21,
+     "note_officielle": 74.41
+    },
+    "immovendu": {
+     "rang": 26,
+     "rang_officiel": 29,
+     "note": 85.77,
+     "note_officielle": 85.21
+    }
+   }
+  }
+ },
+ "publisher_specific": {
+  "anciennete_depuis_enseigne": {
+   "agences_concernees": [
+    "immovendu"
+   ],
+   "note": "date de lancement d’enseigne relevée seulement pour ces agences : la même règle ne peut pas être appliquée aux autres faute de donnée (contrôle V-10b)",
+   "rangs_changes": 0,
+   "deplacement_max": 0,
+   "deplacement_median": 0,
+   "top10_inchanges": 10,
+   "agences_suivies": {
+    "gestion-cassini": {
+     "rang": 145,
+     "rang_officiel": 145,
+     "note": 74.41,
+     "note_officielle": 74.41
+    },
+    "immovendu": {
+     "rang": 29,
+     "rang_officiel": 29,
+     "note": 85.28,
+     "note_officielle": 85.21
+    }
+   }
+  }
+ },
+ "groups": {
+  "editeur": {
+   "n": 2,
+   "note_moyenne": 79.81,
+   "avis": 86.2,
+   "serv": 85.2,
+   "hono": 73.2,
+   "conf": 53.0,
+   "info": 100.0,
+   "anc": 56.2
+  },
+  "voisines_editeur": {
+   "n": 20,
+   "note_moyenne": 79.88,
+   "avis": 81.8,
+   "serv": 88.4,
+   "hono": 85.4,
+   "conf": 54.4,
+   "info": 55.5,
+   "anc": 84.5
+  },
+  "toutes": {
+   "n": 539,
+   "note_moyenne": 61.29,
+   "avis": 67.7,
+   "serv": 65.3,
+   "hono": 54.5,
+   "conf": 42.1,
+   "info": 46.3,
+   "anc": 68.4
+  },
+  "petit_volume_avis": {
+   "n": 179,
+   "note_moyenne": 46.91,
+   "avis": 50.5,
+   "serv": 50.8,
+   "hono": 42.7,
+   "conf": 31.7,
+   "info": 33.8,
+   "anc": 61.8
+  },
+  "volume_moyen": {
+   "n": 179,
+   "note_moyenne": 63.76,
+   "avis": 70.0,
+   "serv": 69.4,
+   "hono": 56.1,
+   "conf": 45.0,
+   "info": 47.1,
+   "anc": 68.8
+  },
+  "grand_volume_avis": {
+   "n": 181,
+   "note_moyenne": 73.08,
+   "avis": 82.3,
+   "serv": 75.7,
+   "hono": 64.8,
+   "conf": 49.4,
+   "info": 57.8,
+   "anc": 74.7
+  },
+  "societe_moins_10_ans": {
+   "n": 158,
+   "note_moyenne": 60.27,
+   "avis": 67.2,
+   "serv": 69.5,
+   "hono": 53.5,
+   "conf": 41.6,
+   "info": 49.4,
+   "anc": 27.3
+  },
+  "societe_10_ans_et_plus": {
+   "n": 365,
+   "note_moyenne": 62.25,
+   "avis": 68.2,
+   "serv": 63.7,
+   "hono": 56.0,
+   "conf": 43.2,
+   "info": 45.6,
+   "anc": 87.1
+  },
+  "reseau": {
+   "n": 70,
+   "note_moyenne": 71.61,
+   "avis": 78.2,
+   "serv": 73.6,
+   "hono": 68.9,
+   "conf": 48.8,
+   "info": 61.0,
+   "anc": 72.2
+  },
+  "independante": {
+   "n": 469,
+   "note_moyenne": 59.75,
+   "avis": 66.1,
+   "serv": 64.1,
+   "hono": 52.4,
+   "conf": 41.1,
+   "info": 44.1,
+   "anc": 67.9
+  },
+  "vente_seule": {
+   "n": 95,
+   "note_moyenne": 63.66,
+   "avis": 67.3,
+   "serv": 69.9,
+   "hono": 62.6,
+   "conf": 43.8,
+   "info": 51.7,
+   "anc": 61.8
+  },
+  "vente_et_location_ou_gestion": {
+   "n": 382,
+   "note_moyenne": 64.85,
+   "avis": 70.3,
+   "serv": 66.4,
+   "hono": 61.4,
+   "conf": 48.1,
+   "info": 52.1,
+   "anc": 70.5
+  },
+  "estimation_en_ligne": {
+   "n": 304,
+   "note_moyenne": 68.21,
+   "avis": 72.8,
+   "serv": 69.3,
+   "hono": 68.3,
+   "conf": 51.5,
+   "info": 55.0,
+   "anc": 70.7
+  },
+  "sans_estimation_en_ligne": {
+   "n": 180,
+   "note_moyenne": 57.69,
+   "avis": 64.2,
+   "serv": 63.0,
+   "hono": 48.0,
+   "conf": 39.0,
+   "info": 45.7,
+   "anc": 65.0
+  }
+ },
+ "groups_definition": {
+  "voisines_editeur": "les 5 agences classées juste au-dessus et juste en dessous de chaque agence de l’éditeur",
+  "volume": "tiers des agences selon le nombre total d’avis sur les plateformes",
+  "societe": "âge de la société d’après la date de création publiée (registre)",
+  "reseau": "site ou identifiant contenant un motif de config/networks.json (liste fixée avant les résultats)",
+  "activites": "colonne « activites » de sources-agences.csv (vente, location, gestion) telle que relevée par le site",
+  "outils_numeriques": "critère « Estimation en ligne du prix de vente » de criteres-sites.csv (non applicable : exclu)"
+ },
+ "not_testable": [],
+ "avis_non_precises": {
+  "avis_non_precises": 18341,
+  "dont_comptes": 18341,
+  "avis_comptes": 33175,
+  "part_dans_les_avis_comptes": 0.553,
+  "exclus_faute_de_profil": 0,
+  "scenario_sans_non_precises": {
+   "rangs_changes": 530,
+   "deplacement_max": 268,
+   "deplacement_median": 29.0,
+   "top10_inchanges": 7,
+   "agences_suivies": {
+    "gestion-cassini": {
+     "rang": 62,
+     "rang_officiel": 145,
+     "note": 80.57,
+     "note_officielle": 74.41
+    },
+    "immovendu": {
+     "rang": 25,
+     "rang_officiel": 29,
+     "note": 85.12,
+     "note_officielle": 85.21
+    }
+   }
+  }
+ }
+}

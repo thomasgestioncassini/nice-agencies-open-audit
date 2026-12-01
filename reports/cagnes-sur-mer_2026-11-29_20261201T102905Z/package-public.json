@@ -1,0 +1,2077 @@
+{
+ "classement": {
+  "site": "https://meilleures-agences-immo-cotedazur.fr/cagnes-sur-mer/",
+  "ville": "Cagnes-sur-Mer",
+  "date_releve": "2026-11-29",
+  "methode": {
+   "version": "v6 du 18/11/2026 (19 critères, poids par critère ; trois statuts Google pour la réponse aux avis négatifs ; niveau des honoraires, confidentialité, HTTPS et estimation en ligne non notés)",
+   "poids": {
+    "avis": 43.6,
+    "serv": 19.9,
+    "hono": 17.9,
+    "conf": 10.1,
+    "info": 4.7,
+    "anc": 3.8
+   },
+   "nombre_criteres": {
+    "avis": 3,
+    "serv": 2,
+    "hono": 4,
+    "conf": 6,
+    "info": 3,
+    "anc": 1
+   },
+   "texte_public": "https://meilleure-agence-nice.fr/methode/details/"
+  },
+  "agences_classees": 111,
+  "editeur": "SARL GESTION CASSINI",
+  "agences_editeur": [
+   "gestion-cassini",
+   "immovendu"
+  ]
+ },
+ "resultats_deterministes": {
+  "statuts": {
+   "calculs_reproduction": "conforme",
+   "texte_documentation": "complete",
+   "texte_coherence": "aucune_contradiction_repertoriee",
+   "texte_historique": "aucun_ecart_anterieur",
+   "donnees_primaires": "non_verifiees",
+   "biais": "non_evalue",
+   "dedoublonnage": "non_verifie"
+  },
+  "recalcul": {
+   "examined": 111,
+   "notes": {
+    "conforme": 111,
+    "divergente": 0,
+    "frontiere_arrondi": 0
+   },
+   "ranks_divergent": 0,
+   "m_ref": 4.47
+  },
+  "controles": [
+   {
+    "code": "V-12a",
+    "severity": "info",
+    "message": "toutes les plateformes relevées en entier dont le nombre d’avis relevés diffère, même d’un avis, du nombre affiché (les deux nombres viennent des exports du site)",
+    "agencies": [
+     "chez-soi-immo-a-cagnes-sur-mer",
+     "era-b-a-immobilier",
+     "square-habitat-transaction-cagnes-sur-mer"
+    ],
+    "count": 3,
+    "detail": {
+     "chez-soi-immo-a-cagnes-sur-mer|google": {
+      "releves": 10,
+      "declares": 11.0
+     },
+     "square-habitat-transaction-cagnes-sur-mer|immodvisor": {
+      "releves": 5,
+      "declares": 4.0
+     },
+     "era-b-a-immobilier|immodvisor": {
+      "releves": 4,
+      "declares": 3.0
+     }
+    },
+    "sans_agregat": []
+   },
+   {
+    "code": "V-12",
+    "severity": "info",
+    "message": "nombre d’avis relevés un par un cohérent avec le nombre affiché par la plateforme pour les 100 plateformes relevées en entier (écart toléré : 10 % ou 2 avis)",
+    "agencies": [],
+    "count": 0
+   },
+   {
+    "code": "V-6",
+    "severity": "info",
+    "message": "avis déclarés doublons par le site (non vérifiable à partir des exports : les textes ne sont pas publiés)",
+    "agencies": [],
+    "count": 0,
+    "publisher_counts": {
+     "gestion-cassini": 0,
+     "immovendu": 0
+    }
+   },
+   {
+    "code": "V-7",
+    "severity": "mineur",
+    "message": "avis déclarés partagés entre k agences, mais présents sur un autre nombre de fiches dans l’export (le partage est détecté sur le texte, que l’export ne contient pas)",
+    "agencies": [
+     "agence-immobiliere-era-immobilier-saint-laurent-du-var",
+     "agence-immobiliere-essentiel-cagnes-sur-mer",
+     "atrio-immobilier-cagnes-sur-mer",
+     "atrio-immobilier-saint-laurent-du-var",
+     "cabinet-europazur-av-de-nice",
+     "orpi-agence-declety-immobilier",
+     "orpi-azur-immobilier-saint-laurent-du-var",
+     "safi-mediterranee-saint-laurent"
+    ],
+    "count": 11
+   },
+   {
+    "code": "V-10",
+    "severity": "info",
+    "message": "agences exploitées par une même société (même SIREN) : même date d’ancienneté",
+    "agencies": [
+     "agence-fonciere",
+     "agence-immobilier-vence",
+     "agence-immobiliere",
+     "agence-immobiliere-century-21-villas-d-azur",
+     "agence-immobiliere-horizon-immo",
+     "agence-immobiliere-loic-simeone-immobilier-saint-laurent-du-var",
+     "agence-real-immobilier-agence-immobiliere-a-vence",
+     "agences-vence-immo",
+     "atrio-immobilier-cagnes-sur-mer",
+     "atrio-immobilier-cagnes-sur-mer-centre-ville",
+     "atrio-immobilier-neuf",
+     "atrio-immobilier-saint-laurent-du-var",
+     "cabinet-roulland-cagnes-sur-mer",
+     "cabinet-roulland-vence",
+     "century-21-villas-d-azur",
+     "home-immo",
+     "home-immo-cagnes-sur-mer",
+     "immorevel-vence",
+     "l-agence-azureenne",
+     "orpi-cagnes-sur-mer-immobiliere-gti-la-plage",
+     "orpi-vence-immobiliere-gti-caracache",
+     "ovimmo-consulting",
+     "portissim-immobilier-cagnes-sur-mer",
+     "portissim-immobilier-saint-laurent-du-var"
+    ],
+    "count": 10,
+    "groups": {
+     "794457184": [
+      "atrio-immobilier-cagnes-sur-mer",
+      "atrio-immobilier-cagnes-sur-mer-centre-ville",
+      "atrio-immobilier-saint-laurent-du-var",
+      "atrio-immobilier-neuf"
+     ],
+     "892210998": [
+      "agence-immobiliere-century-21-villas-d-azur",
+      "century-21-villas-d-azur"
+     ],
+     "917864795": [
+      "l-agence-azureenne",
+      "agence-fonciere"
+     ],
+     "401368998": [
+      "portissim-immobilier-cagnes-sur-mer",
+      "portissim-immobilier-saint-laurent-du-var",
+      "ovimmo-consulting"
+     ],
+     "528622772": [
+      "home-immo-cagnes-sur-mer",
+      "home-immo"
+     ],
+     "320597727": [
+      "orpi-cagnes-sur-mer-immobiliere-gti-la-plage",
+      "orpi-vence-immobiliere-gti-caracache"
+     ],
+     "818162802": [
+      "agence-immobiliere-horizon-immo",
+      "agence-immobiliere-loic-simeone-immobilier-saint-laurent-du-var",
+      "agence-immobiliere"
+     ],
+     "438200032": [
+      "cabinet-roulland-cagnes-sur-mer",
+      "cabinet-roulland-vence"
+     ],
+     "502722960": [
+      "agences-vence-immo",
+      "immorevel-vence"
+     ],
+     "831230156": [
+      "agence-real-immobilier-agence-immobiliere-a-vence",
+      "agence-immobilier-vence"
+     ]
+    }
+   },
+   {
+    "code": "V-10b",
+    "severity": "info",
+    "message": "date de lancement d’enseigne relevée pour seulement 0 agence(s) sur 111 : la comparaison « enseigne récente, société ancienne » ne peut pas être faite pour les concurrentes à partir des exports",
+    "agencies": [],
+    "count": 0,
+    "brands": {}
+   },
+   {
+    "code": "V-10c",
+    "severity": "info",
+    "message": "ancienneté saisie à la main (rachat déclaré prouvé)",
+    "agencies": [],
+    "count": 0
+   },
+   {
+    "code": "V-10e",
+    "severity": "info",
+    "message": "ancienneté fixée par une exception déclarée par l’éditeur (publiée dans la méthode ; à vérifier : elle doit être défavorable à l’agence concernée)",
+    "agencies": [],
+    "count": 0,
+    "sources": {}
+   },
+   {
+    "code": "V-10f",
+    "severity": "info",
+    "message": "sociétés partagées dont les agences ont des dates d’ancienneté différentes (expliquées par une saisie manuelle ou une exception déclarée, sauf mention contraire)",
+    "agencies": [],
+    "count": 0,
+    "groups": {},
+    "sans_explication": []
+   },
+   {
+    "code": "V-10d",
+    "severity": "info",
+    "message": "date de création de la société non relevée (valeur neutre 50)",
+    "agencies": [
+     "agence-de-cagnes",
+     "agence-immobiliere-era-immobilier-saint-laurent-du-var",
+     "alpes-azur-immobilier-cagnes-sur-mer",
+     "era-b-a-immobilier",
+     "expertimo-saint-laurent-du-var",
+     "expertimo-vence",
+     "habitat-06",
+     "immobiliere-villette",
+     "k-m-commercialisation",
+     "la-porte-franche",
+     "maison-alma",
+     "mavimo",
+     "mavimo-cagnes-sur-mer",
+     "ms-groupe-immobilier",
+     "ms-immobilier",
+     "visit-inside"
+    ],
+    "count": 16
+   },
+   {
+    "code": "V-15a",
+    "severity": "info",
+    "message": "critères dont l’identifiant de lecture n’a pas d’entrée au journal des lectures pour cette agence",
+    "agencies": [],
+    "count": 0
+   },
+   {
+    "code": "V-15b",
+    "severity": "info",
+    "message": "relectures absentes du registre des relectures exceptionnelles, ou sans motif",
+    "agencies": [],
+    "count": 0
+   },
+   {
+    "code": "V-15c",
+    "severity": "info",
+    "message": "relectures inscrites au registre après coup",
+    "agencies": [],
+    "count": 0
+   },
+   {
+    "code": "V-15d",
+    "severity": "info",
+    "message": "lectures sans heure ou sans empreinte du texte lu",
+    "agencies": [],
+    "count": 0,
+    "per_reading": {}
+   },
+   {
+    "code": "V-15e",
+    "severity": "info",
+    "message": "relectures annoncées pour toutes les agences mais ne couvrant pas toutes les agences classées ayant un site",
+    "agencies": [],
+    "count": 0,
+    "per_reading": {},
+    "publisher_missing": {}
+   },
+   {
+    "code": "V-13a",
+    "severity": "info",
+    "message": "avis apparus depuis le relevé précédent avec une date antérieure de plus d’un mois, sur une plateforme déjà relevée en entier",
+    "agencies": [],
+    "count": 0,
+    "per_agency": {},
+    "publisher_counts": {
+     "gestion-cassini": 0,
+     "immovendu": 0
+    }
+   },
+   {
+    "code": "V-13b",
+    "severity": "info",
+    "message": "avis disparus depuis le relevé précédent, chez des agences toujours classées",
+    "agencies": [],
+    "count": 0,
+    "per_agency": {},
+    "publisher_counts": {
+     "gestion-cassini": 0,
+     "immovendu": 0
+    }
+   },
+   {
+    "code": "V-13e",
+    "severity": "info",
+    "message": "agences retirées du classement depuis le relevé précédent (leurs avis sortent avec elles)",
+    "agencies": [],
+    "count": 0,
+    "per_agency": {},
+    "publisher_counts": {
+     "gestion-cassini": 0,
+     "immovendu": 0
+    }
+   },
+   {
+    "code": "V-13d",
+    "severity": "info",
+    "message": "avis déjà relevés dont la note, le profil, le problème signalé ou les drapeaux de comptage ont changé depuis le relevé précédent",
+    "agencies": [],
+    "count": 0,
+    "per_agency": {},
+    "fields": {},
+    "publisher_counts": {
+     "gestion-cassini": 0,
+     "immovendu": 0
+    }
+   }
+  ],
+  "regles_appliquees_absentes_ou_contraires_au_texte": [
+   {
+    "id": "I-1",
+    "title": "Plateformes non relevées avis par avis",
+    "rule": "Quand une plateforme n'a pas été relevée en entier, ses avis comptent par sa note globale, chacun avec le poids fixe 0,5 (celui d'un avis de 3 ans), sans profil ni date.",
+    "text_gap": "Le texte ne décrit pas ce cas.",
+    "source": "avis.py : score(), AGG_AGE",
+    "kind": "non_documente",
+    "documented_by": "compte par sa note globale"
+   },
+   {
+    "id": "I-2",
+    "title": "Moyenne de Nice",
+    "rule": "Moyenne simple, sur toutes les agences listées dans agregats-plateformes.csv (classées ou non), de la note moyenne de chaque agence ; arrondie au millième (4,453 au 15/11/2026).",
+    "text_gap": "Le texte dit seulement « la moyenne de Nice ».",
+    "source": "build.py : _avis.M_REF",
+    "kind": "non_documente",
+    "documented_by": "moyenne simple des notes moyennes de toutes les agences"
+   },
+   {
+    "id": "I-3",
+    "title": "Fenêtre de la régularité",
+    "rule": "Les 12 derniers mois calendaires, mois du relevé compris.",
+    "text_gap": "Le texte dit « les 12 derniers mois ».",
+    "source": "avis.py : months_back()",
+    "kind": "precision",
+    "documented_by": "12 derniers mois calendaires"
+   },
+   {
+    "id": "I-4",
+    "title": "Dénominateur de la régularité",
+    "rule": "Nombre de mois actifs divisé par le nombre d'avis de vente ou d'achat des 12 derniers mois, borné entre 3 et 12. Ce nombre compte les doublons entre plateformes et les plateformes incomplètes.",
+    "text_gap": "Le texte annonce que les doublons sont retirés ; ils ne le sont pas pour ce sous-critère.",
+    "source": "avis.py : score(), variable rec",
+    "kind": "contradiction",
+    "text_quote": "« Doublons retirés : un même avis publié sur plusieurs plateformes ne compte qu'une fois. » (section 3, règles de comptage du pilier Avis)",
+    "text_variant": "régularité calculée sur les avis retenus, doublons retirés",
+    "documented_by": "La régularité, qui mesure l'étalement dans le temps, les compte tous",
+    "contradicted_by": [
+     "ne compte qu'une fois."
+    ]
+   },
+   {
+    "id": "I-5",
+    "title": "Âge d'un avis",
+    "rule": "Âge en mois de 30,44 jours ; le poids est divisé par deux tous les 36 mois, de façon continue.",
+    "text_gap": "Le texte dit « il perd la moitié de son poids après 3 ans », sans préciser la forme continue.",
+    "source": "avis.py : age_weight()",
+    "kind": "precision",
+    "documented_by": "mois de 30,44 jours"
+   },
+   {
+    "id": "I-6",
+    "title": "Régularité non vérifiable",
+    "rule": "Si aucun avis n'a été relevé un par un, la régularité est retirée et son poids (15 %) est réparti sur la qualité et le volume.",
+    "text_gap": "Le texte affirme qu'« il n'y a plus de redistribution du poids d'un pilier manquant » ; ici c'est un sous-critère dont le poids est redistribué.",
+    "source": "avis.py : score(), variable total",
+    "kind": "ambiguite",
+    "text_quote": "« Il n'y a plus de redistribution du poids d'un pilier manquant. » (section 10) — le texte parle d'un pilier ; ici, c'est un sous-critère.",
+    "text_variant": "régularité non relevée = valeur neutre 50, sans redistribution",
+    "documented_by": "sont reportés sur la qualité et le volume",
+    "contradicted_by": [
+     "information manque. 11. Contrôles"
+    ]
+   },
+   {
+    "id": "I-7",
+    "title": "Arrondis",
+    "rule": "Chaque sous-critère et chaque pilier sont arrondis au dixième ; la note est calculée à partir des piliers arrondis, puis arrondie au centième.",
+    "text_gap": "Le texte dit que les agences sont « rangées selon leur note exacte » : la note qui sert au rang est en réalité arrondie au centième.",
+    "source": "build.py : r['t'] ; avis.py, service.py : round(…, 1)",
+    "kind": "contradiction",
+    "text_quote": "« Les agences sont rangées selon leur note exacte. » (section 9)",
+    "text_variant": "aucun arrondi intermédiaire ; rang selon la note non arrondie",
+    "documented_by": "puis arrondie au centième",
+    "contradicted_by": [
+     "selon leur note exacte"
+    ]
+   },
+   {
+    "id": "I-8",
+    "title": "Réponses aux avis négatifs",
+    "rule": "Avis Google de vente ou d'achat à 3 étoiles ou moins, doublons compris, dont la présence ou l'absence de réponse a été relevée.",
+    "text_gap": "Le texte ne précise ni le périmètre exact ni le traitement des avis dont la réponse n'est pas relevée.",
+    "source": "service.py : reply_part()",
+    "kind": "non_documente",
+    "documented_by": "parmi ceux dont la présence d'une réponse a été relevée"
+   },
+   {
+    "id": "I-9",
+    "title": "Problèmes signalés",
+    "rule": "Part des avis uniques (doublons retirés) dont le texte a été lu par l'IA.",
+    "text_gap": "Conforme au texte.",
+    "source": "service.py : text_part()",
+    "kind": "precision"
+   },
+   {
+    "id": "I-10",
+    "title": "Ancienneté",
+    "rule": "Années et mois écoulés depuis la date de création (le jour est ignoré ; juin si le mois est inconnu), divisés par 20, × 100, arrondis au dixième.",
+    "text_gap": "Le texte dit « de 0 à 20 ans, proportionnel ».",
+    "source": "build.py : anc_points()",
+    "kind": "non_documente",
+    "documented_by": "le jour étant ignoré"
+   },
+   {
+    "id": "I-11",
+    "title": "Départage des égalités",
+    "rule": "À note égale (au centième), passe devant l'agence qui a le plus d'avis au total sur les plateformes, avis de locataires, de bailleurs et de syndic compris ; puis l'ordre interne de la base.",
+    "text_gap": "Le texte dit « celle qui a le plus d'avis », sans préciser lesquels. L'auditeur utilise l'identifiant stable en dernier recours.",
+    "source": "build.py : order()",
+    "kind": "ambiguite",
+    "text_quote": "« À note égale, celle qui a le plus d'avis passe devant. » (section 9) — sans dire lesquels.",
+    "text_variant": "départage par le nombre d'avis comptés (vente et achat)",
+    "documented_by": "tous profils d'auteurs confondus",
+    "contradicted_by": [
+     "celle qui a le plus d'avis passe devant"
+    ]
+   },
+   {
+    "id": "I-12",
+    "title": "Ordre des opérations de l'ancienneté",
+    "rule": "Années ÷ 20 × 100 (et non 100 × années ÷ 20) : l'ordre décide du dernier chiffre pour 2 agences dont la valeur tombe exactement sur une demi-unité d'arrondi.",
+    "text_gap": "Sans effet de fond (0,1 point d'ancienneté, soit 0,005 point de note).",
+    "source": "build.py : anc_points()",
+    "kind": "precision"
+   },
+   {
+    "id": "I-13",
+    "title": "Reconnaissance des doublons et des avis partagés",
+    "rule": "Deux avis de plateformes différentes sont un même avis s'ils comptent chacun au moins 5 mots (de plus de 2 lettres) et que leurs mots communs représentent au moins 70 % de leurs mots réunis, ou 90 % des mots du plus court ; sinon (avis sans texte), s'ils ont la même note à un demi-point près, le même prénom d'auteur, des initiales compatibles et des dates à 45 jours au plus. La copie conservée est celle d'Opinion System, puis d'Immodvisor, puis de Google. Un avis est partagé entre agences quand les 120 premiers caractères de son texte (s'il en compte au moins 60) se retrouvent sur les fiches de plusieurs agences classées.",
+    "text_gap": "Le texte annonce le retrait des doublons et le partage des avis entre agences, sans dire comment un doublon est reconnu.",
+    "source": "avis.py : same_review(), unique_reviews(), text_key() ; build.py : SHARED",
+    "kind": "non_documente",
+    "documented_by": "au moins 70 % de mots communs"
+   },
+   {
+    "id": "I-14",
+    "title": "Méthode v6 : pilier calculé comme moyenne de ses critères pondérée par leurs poids dans la note",
+    "rule": "Pilier Avis = (30,1 × qualité + 7,6 × volume + 5,9 × régularité) ÷ 43,6 ; pilier Service = (4,8 × réponses + 15,1 × problèmes) ÷ 19,9, ou les seuls problèmes quand le critère « réponse » est retiré ; arrondi au dixième. Calculer avec des parts arrondies (0,690…) au lieu des poids change le dixième d'une agence sur 545 au relevé du 17/11/2026 (frontière d'arrondi).",
+    "text_gap": "Le texte donne le poids de chaque critère dans la note (tableaux des sections 3 et 4), sans écrire la formule du pilier.",
+    "source": "avis.py : score() ; service.py (méthode v6)",
+    "kind": "precision",
+    "documented_by": "Poids dans la note"
+   }
+  ],
+  "effet_des_regles_vs_texte_initial": {
+   "I-4": {
+    "notes_changees": 0,
+    "rangs_changes": 0,
+    "deplacement_median": 0,
+    "deplacement_max": 0,
+    "top10_inchanges": 10,
+    "agences_suivies": {}
+   },
+   "I-6": {
+    "notes_changees": 0,
+    "rangs_changes": 0,
+    "deplacement_median": 0,
+    "deplacement_max": 0,
+    "top10_inchanges": 10,
+    "agences_suivies": {}
+   },
+   "I-7": {
+    "notes_changees": 86,
+    "rangs_changes": 0,
+    "deplacement_median": 0,
+    "deplacement_max": 0,
+    "top10_inchanges": 10,
+    "agences_suivies": {}
+   },
+   "I-11": {
+    "notes_changees": 0,
+    "rangs_changes": 0,
+    "deplacement_median": 0,
+    "deplacement_max": 0,
+    "top10_inchanges": 10,
+    "agences_suivies": {}
+   },
+   "ensemble": {
+    "notes_changees": 86,
+    "rangs_changes": 0,
+    "deplacement_median": 0,
+    "deplacement_max": 0,
+    "top10_inchanges": 10,
+    "agences_suivies": {}
+   }
+  }
+ },
+ "agences_editeur": {},
+ "tests_biais": {
+  "scenarios": {
+   "sans_anciennete": {
+    "rangs_changes": 91,
+    "deplacement_max": 8,
+    "deplacement_median": 3,
+    "top10_inchanges": 9,
+    "agences_suivies": {}
+   },
+   "avis_plus20": {
+    "rangs_changes": 77,
+    "deplacement_max": 7,
+    "deplacement_median": 1,
+    "top10_inchanges": 10,
+    "agences_suivies": {}
+   },
+   "avis_moins20": {
+    "rangs_changes": 77,
+    "deplacement_max": 7,
+    "deplacement_median": 2,
+    "top10_inchanges": 10,
+    "agences_suivies": {}
+   },
+   "serv_plus20": {
+    "rangs_changes": 72,
+    "deplacement_max": 4,
+    "deplacement_median": 1.0,
+    "top10_inchanges": 10,
+    "agences_suivies": {}
+   },
+   "serv_moins20": {
+    "rangs_changes": 63,
+    "deplacement_max": 5,
+    "deplacement_median": 1,
+    "top10_inchanges": 10,
+    "agences_suivies": {}
+   },
+   "hono_plus20": {
+    "rangs_changes": 72,
+    "deplacement_max": 7,
+    "deplacement_median": 2.0,
+    "top10_inchanges": 10,
+    "agences_suivies": {}
+   },
+   "hono_moins20": {
+    "rangs_changes": 73,
+    "deplacement_max": 9,
+    "deplacement_median": 2,
+    "top10_inchanges": 10,
+    "agences_suivies": {}
+   },
+   "conf_plus20": {
+    "rangs_changes": 68,
+    "deplacement_max": 3,
+    "deplacement_median": 1.0,
+    "top10_inchanges": 10,
+    "agences_suivies": {}
+   },
+   "conf_moins20": {
+    "rangs_changes": 68,
+    "deplacement_max": 5,
+    "deplacement_median": 1.0,
+    "top10_inchanges": 10,
+    "agences_suivies": {}
+   },
+   "info_plus20": {
+    "rangs_changes": 42,
+    "deplacement_max": 2,
+    "deplacement_median": 1.0,
+    "top10_inchanges": 10,
+    "agences_suivies": {}
+   },
+   "info_moins20": {
+    "rangs_changes": 37,
+    "deplacement_max": 3,
+    "deplacement_median": 1,
+    "top10_inchanges": 10,
+    "agences_suivies": {}
+   },
+   "anc_plus20": {
+    "rangs_changes": 36,
+    "deplacement_max": 3,
+    "deplacement_median": 1.0,
+    "top10_inchanges": 10,
+    "agences_suivies": {}
+   },
+   "anc_moins20": {
+    "rangs_changes": 37,
+    "deplacement_max": 3,
+    "deplacement_median": 1,
+    "top10_inchanges": 10,
+    "agences_suivies": {}
+   }
+  },
+  "publisher_specific": {
+   "anciennete_depuis_enseigne": {
+    "agences_concernees": [],
+    "note": "date de lancement d’enseigne relevée seulement pour ces agences : la même règle ne peut pas être appliquée aux autres faute de donnée (contrôle V-10b)",
+    "rangs_changes": 0,
+    "deplacement_max": 0,
+    "deplacement_median": 0,
+    "top10_inchanges": 10,
+    "agences_suivies": {}
+   }
+  },
+  "groups": {
+   "editeur": {
+    "n": 0
+   },
+   "voisines_editeur": {
+    "n": 0
+   },
+   "toutes": {
+    "n": 111,
+    "note_moyenne": 64.53,
+    "avis": 67.3,
+    "serv": 63.8,
+    "hono": 67.8,
+    "conf": 49.2,
+    "info": 58.9,
+    "anc": 69.3
+   },
+   "petit_volume_avis": {
+    "n": 37,
+    "note_moyenne": 53.37,
+    "avis": 50.3,
+    "serv": 54.3,
+    "hono": 61.0,
+    "conf": 44.6,
+    "info": 57.7,
+    "anc": 65.4
+   },
+   "volume_moyen": {
+    "n": 37,
+    "note_moyenne": 67.4,
+    "avis": 71.4,
+    "serv": 66.3,
+    "hono": 72.9,
+    "conf": 47.2,
+    "info": 54.1,
+    "anc": 71.1
+   },
+   "grand_volume_avis": {
+    "n": 37,
+    "note_moyenne": 72.83,
+    "avis": 80.1,
+    "serv": 70.8,
+    "hono": 69.5,
+    "conf": 55.7,
+    "info": 65.0,
+    "anc": 71.4
+   },
+   "societe_moins_10_ans": {
+    "n": 24,
+    "note_moyenne": 67.26,
+    "avis": 71.9,
+    "serv": 73.7,
+    "hono": 68.7,
+    "conf": 50.1,
+    "info": 57.9,
+    "anc": 30.8
+   },
+   "societe_10_ans_et_plus": {
+    "n": 71,
+    "note_moyenne": 67.3,
+    "avis": 68.0,
+    "serv": 61.8,
+    "hono": 73.7,
+    "conf": 58.8,
+    "info": 61.8,
+    "anc": 86.7
+   },
+   "reseau": {
+    "n": 14,
+    "note_moyenne": 74.92,
+    "avis": 79.6,
+    "serv": 68.4,
+    "hono": 83.5,
+    "conf": 49.1,
+    "info": 82.7,
+    "anc": 73.9
+   },
+   "independante": {
+    "n": 97,
+    "note_moyenne": 63.03,
+    "avis": 65.5,
+    "serv": 63.1,
+    "hono": 65.5,
+    "conf": 49.2,
+    "info": 55.5,
+    "anc": 68.6
+   },
+   "vente_seule": {
+    "n": 18,
+    "note_moyenne": 56.46,
+    "avis": 64.2,
+    "serv": 61.9,
+    "hono": 38.3,
+    "conf": 44.5,
+    "info": 46.1,
+    "anc": 69.3
+   },
+   "vente_et_location_ou_gestion": {
+    "n": 93,
+    "note_moyenne": 66.09,
+    "avis": 67.9,
+    "serv": 64.2,
+    "hono": 73.5,
+    "conf": 50.1,
+    "info": 61.4,
+    "anc": 69.3
+   },
+   "estimation_en_ligne": {
+    "n": 79,
+    "note_moyenne": 68.03,
+    "avis": 69.9,
+    "serv": 67.1,
+    "hono": 75.9,
+    "conf": 50.1,
+    "info": 64.6,
+    "anc": 66.3
+   },
+   "sans_estimation_en_ligne": {
+    "n": 32,
+    "note_moyenne": 55.88,
+    "avis": 60.8,
+    "serv": 55.6,
+    "hono": 47.8,
+    "conf": 46.9,
+    "info": 45.1,
+    "anc": 76.6
+   }
+  },
+  "groups_definition": {
+   "voisines_editeur": "les 5 agences classées juste au-dessus et juste en dessous de chaque agence de l’éditeur",
+   "volume": "tiers des agences selon le nombre total d’avis sur les plateformes",
+   "societe": "âge de la société d’après la date de création publiée (registre)",
+   "reseau": "site ou identifiant contenant un motif de config/networks.json (liste fixée avant les résultats)",
+   "activites": "colonne « activites » de sources-agences.csv (vente, location, gestion) telle que relevée par le site",
+   "outils_numeriques": "critère « Estimation en ligne du prix de vente » de criteres-sites.csv (non applicable : exclu)"
+  },
+  "not_testable": [],
+  "avis_non_precises": {
+   "avis_non_precises": 3715,
+   "dont_comptes": 3715,
+   "avis_comptes": 5143,
+   "part_dans_les_avis_comptes": 0.722,
+   "exclus_faute_de_profil": 0,
+   "scenario_sans_non_precises": {
+    "rangs_changes": 100,
+    "deplacement_max": 58,
+    "deplacement_median": 9.0,
+    "top10_inchanges": 6,
+    "agences_suivies": {}
+   }
+  }
+ },
+ "registre_entreprises": {
+  "rows": [
+   {
+    "agence": "aequalis-immobilier-a-saint-laurent-du-var",
+    "siren": "391409810",
+    "statut": "conforme",
+    "date_publiee": "1993-01-29",
+    "date_registre": "1993-01-29",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=391409810&per_page=1",
+    "sha256": "70cb693e8cb6b55bc9da555fed8d25cfd388d2c8c6771a7a32468015ce3be1bb"
+   },
+   {
+    "agence": "agence-de-cagnes",
+    "statut": "siren_non_publie"
+   },
+   {
+    "agence": "agence-fonciere",
+    "siren": "917864795",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "agence-immo-sud-av-des-oliviers",
+    "siren": "935219964",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "agence-immobilier-vence",
+    "siren": "831230156",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "agence-immobiliere",
+    "siren": "818162802",
+    "statut": "conforme",
+    "date_publiee": "2016-02-01",
+    "date_registre": "2016-02-01",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=818162802&per_page=1",
+    "sha256": "62627862598bd74e50b8b69695dcfd6a54130e39f7f4bfaab50c25100f5964f6"
+   },
+   {
+    "agence": "agence-immobiliere-century-21-villas-d-azur",
+    "siren": "892210998",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "agence-immobiliere-horizon-immo",
+    "siren": "818162802",
+    "statut": "conforme",
+    "date_publiee": "2016-02-01",
+    "date_registre": "2016-02-01",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=818162802&per_page=1",
+    "sha256": "62627862598bd74e50b8b69695dcfd6a54130e39f7f4bfaab50c25100f5964f6"
+   },
+   {
+    "agence": "agence-immobiliere-lamy-prom-de-la-plage",
+    "siren": "487530099",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "agence-immobiliere-loic-simeone-immobilier-saint-laurent-du-var",
+    "siren": "818162802",
+    "statut": "conforme",
+    "date_publiee": "2016-02-01",
+    "date_registre": "2016-02-01",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=818162802&per_page=1",
+    "sha256": "62627862598bd74e50b8b69695dcfd6a54130e39f7f4bfaab50c25100f5964f6"
+   },
+   {
+    "agence": "agence-port-immo",
+    "siren": "522005586",
+    "statut": "conforme",
+    "date_publiee": "2010-04-14",
+    "date_registre": "2010-04-14",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=522005586&per_page=1",
+    "sha256": "dbe9589d2e77f3a3f8f5b7f06c322e354fc91b34244b01e82514cea483bbf4d7"
+   },
+   {
+    "agence": "agence-real-immobilier-agence-immobiliere-a-vence",
+    "siren": "831230156",
+    "statut": "conforme",
+    "date_publiee": "2017-08-01",
+    "date_registre": "2017-08-01",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=831230156&per_page=1",
+    "sha256": "fb7001e9b537a2e3aae461d22bf21419960701aeab756d0dbc4060eebc880bfe"
+   },
+   {
+    "agence": "agences-vence-immo",
+    "siren": "502722960",
+    "statut": "conforme",
+    "date_publiee": "2008-02-06",
+    "date_registre": "2008-02-06",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=502722960&per_page=1",
+    "sha256": "683dbcaf770778b1ea9c9633eb55c5f8f3cef8950ddc83743d4b81cb060509ad"
+   },
+   {
+    "agence": "angelique-agency-agence-immobiliere-vence",
+    "siren": "929102838",
+    "statut": "conforme",
+    "date_publiee": "2024-05-10",
+    "date_registre": "2024-05-10",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=929102838&per_page=1",
+    "sha256": "17e973122691374ce2a8001552b0bb11a29b2336be9d83bc38f60492c0fa7d65"
+   },
+   {
+    "agence": "atrio-immobilier-cagnes-sur-mer",
+    "siren": "794457184",
+    "statut": "conforme",
+    "date_publiee": "2013-07-18",
+    "date_registre": "2013-07-18",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=794457184&per_page=1",
+    "sha256": "2a5d94078978087834d855f701e1b901093bc20e7624374d4588703b08f4c12b"
+   },
+   {
+    "agence": "atrio-immobilier-cagnes-sur-mer-centre-ville",
+    "siren": "794457184",
+    "statut": "conforme",
+    "date_publiee": "2013-07-18",
+    "date_registre": "2013-07-18",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=794457184&per_page=1",
+    "sha256": "2a5d94078978087834d855f701e1b901093bc20e7624374d4588703b08f4c12b"
+   },
+   {
+    "agence": "atrio-immobilier-neuf",
+    "siren": "794457184",
+    "statut": "conforme",
+    "date_publiee": "2013-07-18",
+    "date_registre": "2013-07-18",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=794457184&per_page=1",
+    "sha256": "2a5d94078978087834d855f701e1b901093bc20e7624374d4588703b08f4c12b"
+   },
+   {
+    "agence": "atrio-immobilier-saint-laurent-du-var",
+    "siren": "794457184",
+    "statut": "conforme",
+    "date_publiee": "2013-07-18",
+    "date_registre": "2013-07-18",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=794457184&per_page=1",
+    "sha256": "2a5d94078978087834d855f701e1b901093bc20e7624374d4588703b08f4c12b"
+   },
+   {
+    "agence": "cabinet-europazur-av-de-nice",
+    "siren": "958804866",
+    "statut": "conforme",
+    "date_publiee": "1958-01-01",
+    "date_registre": "1958-01-01",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=958804866&per_page=1",
+    "sha256": "1a0ca10f582a8280fbfa64ad3d5ed96480d3bcbe99b8e8c1d63f95f5107ea67c"
+   },
+   {
+    "agence": "cabinet-roulland-cagnes-sur-mer",
+    "siren": "438200032",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "cabinet-roulland-vence",
+    "siren": "438200032",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "century-21-villas-d-azur",
+    "siren": "892210998",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "chez-soi-immo-a-cagnes-sur-mer",
+    "siren": "823414644",
+    "statut": "conforme",
+    "date_publiee": "2016-10-13",
+    "date_registre": "2016-10-13",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=823414644&per_page=1",
+    "sha256": "a0ffe8acc9d4ec904215d8168af96f1ef8ecce9deb010484f9bb2b89dcfc5db2"
+   },
+   {
+    "agence": "delain-immobilier-cagnes-sur-mer",
+    "siren": "402768543",
+    "statut": "conforme",
+    "date_publiee": "1995-09-28",
+    "date_registre": "1995-09-28",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=402768543&per_page=1",
+    "sha256": "743183465d146129149a2b85e00da53639094069c55b4c2d3db711c18b6934b2"
+   },
+   {
+    "agence": "home-immo",
+    "siren": "528622772",
+    "statut": "conforme",
+    "date_publiee": "2010-11-15",
+    "date_registre": "2010-11-15",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=528622772&per_page=1",
+    "sha256": "17cb45b218cabd9a9971f5e3d152b6d54b8be5e8df16a25c216653c8033264b0"
+   },
+   {
+    "agence": "home-immo-cagnes-sur-mer",
+    "siren": "528622772",
+    "statut": "conforme",
+    "date_publiee": "2010-11-15",
+    "date_registre": "2010-11-15",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=528622772&per_page=1",
+    "sha256": "17cb45b218cabd9a9971f5e3d152b6d54b8be5e8df16a25c216653c8033264b0"
+   },
+   {
+    "agence": "immobiliere-villette",
+    "statut": "siren_non_publie"
+   },
+   {
+    "agence": "immorevel-vence",
+    "siren": "502722960",
+    "statut": "conforme",
+    "date_publiee": "2008-02-06",
+    "date_registre": "2008-02-06",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=502722960&per_page=1",
+    "sha256": "683dbcaf770778b1ea9c9633eb55c5f8f3cef8950ddc83743d4b81cb060509ad"
+   },
+   {
+    "agence": "k-m-commercialisation",
+    "statut": "siren_non_publie"
+   },
+   {
+    "agence": "l-agence-azureenne",
+    "siren": "917864795",
+    "statut": "conforme",
+    "date_publiee": "2022-07-22",
+    "date_registre": "2022-07-22",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=917864795&per_page=1",
+    "sha256": "ad2b6dc3bbb6829ded81e0e768e42c51957ee2f1fda4028e96e29857b98c10b7"
+   },
+   {
+    "agence": "l-agence-privee-immobilier",
+    "siren": "834786493",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "la-pinede-immobilier-cagnes-sur-mer",
+    "siren": "788714418",
+    "statut": "conforme",
+    "date_publiee": "2012-10-09",
+    "date_registre": "2012-10-09",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=788714418&per_page=1",
+    "sha256": "fe28aa8ba2c0ec3d9326bde177bcea31f56425e5614d0d78973f6175b077b8f3"
+   },
+   {
+    "agence": "la-residence-agence-immobiliere-a-cagnes-sur-mer",
+    "siren": "953638392",
+    "statut": "conforme",
+    "date_publiee": "2023-06-16",
+    "date_registre": "2023-06-16",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=953638392&per_page=1",
+    "sha256": "48cdd775edec942d5b8b56e8bd93d87b52393dd699dadcc83519f0e0a0177c5a"
+   },
+   {
+    "agence": "lmnp-immobilier",
+    "siren": "434503462",
+    "statut": "conforme",
+    "date_publiee": "2001-01-01",
+    "date_registre": "2001-01-01",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=434503462&per_page=1",
+    "sha256": "bdf5975b04ba32032eda6c2ece294970f54895ec8ef657421b1090600b28fce9"
+   },
+   {
+    "agence": "martinez-immobilier-cros-de-cagnes",
+    "siren": "488725375",
+    "statut": "conforme",
+    "date_publiee": "2006-02-22",
+    "date_registre": "2006-02-22",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=488725375&per_page=1",
+    "sha256": "befff88392f17bd4576ab7b165dd4db993a1df6d6e5c93d281382b7b7e9f6d96"
+   },
+   {
+    "agence": "mavimo",
+    "statut": "siren_non_publie"
+   },
+   {
+    "agence": "mon-chasseur-immo",
+    "siren": "750668790",
+    "statut": "conforme",
+    "date_publiee": "2012-03-30",
+    "date_registre": "2012-03-30",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=750668790&per_page=1",
+    "sha256": "5d28d0e8d438587e432886db44e96eac895694f15a52bc6dabfde3946188bfc5"
+   },
+   {
+    "agence": "orpi-cagnes-sur-mer-immobiliere-gti-la-plage",
+    "siren": "320597727",
+    "statut": "conforme",
+    "date_publiee": "1981-01-01",
+    "date_registre": "1981-01-01",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=320597727&per_page=1",
+    "sha256": "553454b2d341141672a68e3d87392f70d442b07b225f08d77e1110626cc23ed8"
+   },
+   {
+    "agence": "orpi-vence-immobiliere-gti-caracache",
+    "siren": "320597727",
+    "statut": "conforme",
+    "date_publiee": "1981-01-01",
+    "date_registre": "1981-01-01",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=320597727&per_page=1",
+    "sha256": "553454b2d341141672a68e3d87392f70d442b07b225f08d77e1110626cc23ed8"
+   },
+   {
+    "agence": "ovimmo-consulting",
+    "siren": "401368998",
+    "statut": "conforme",
+    "date_publiee": "1995-05-15",
+    "date_registre": "1995-05-15",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=401368998&per_page=1",
+    "sha256": "301c73d63b8456c3516e25f8321ac631302932b64cad2c1e1fae1e436e504ad7"
+   },
+   {
+    "agence": "portissim-immobilier-cagnes-sur-mer",
+    "siren": "401368998",
+    "statut": "conforme",
+    "date_publiee": "1995-05-15",
+    "date_registre": "1995-05-15",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=401368998&per_page=1",
+    "sha256": "301c73d63b8456c3516e25f8321ac631302932b64cad2c1e1fae1e436e504ad7"
+   },
+   {
+    "agence": "portissim-immobilier-saint-laurent-du-var",
+    "siren": "401368998",
+    "statut": "conforme",
+    "date_publiee": "1995-05-15",
+    "date_registre": "1995-05-15",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=401368998&per_page=1",
+    "sha256": "301c73d63b8456c3516e25f8321ac631302932b64cad2c1e1fae1e436e504ad7"
+   },
+   {
+    "agence": "puccetti-vence-immobilier",
+    "siren": "449554682",
+    "statut": "registre_injoignable",
+    "erreur": "HTTPError"
+   },
+   {
+    "agence": "tourrettes-sur-loup-immobilier",
+    "siren": "441195377",
+    "statut": "conforme",
+    "date_publiee": "2002-03-01",
+    "date_registre": "2002-03-01",
+    "source_anciennete": "registre_des_entreprises",
+    "enseigne_depuis": null,
+    "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=441195377&per_page=1",
+    "sha256": "5e44bef8141c030c309627c6e9a7eeda998785801c4d68fe0656a194bcb05374"
+   }
+  ],
+  "counts": {
+   "conforme": 30,
+   "siren_non_publie": 4,
+   "registre_injoignable": 10
+  },
+  "limite": "le registre donne la date de création de la société, pas celle de l’enseigne ; une enseigne récente exploitée par une société ancienne ne peut pas être détectée ainsi"
+ },
+ "baremes_relus": [
+  {
+   "agence": "aequalis-immobilier-a-saint-laurent-du-var",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://medias.twimmopro.com/agencetwimmonet/378/378/5e4283b19b793ab85500834e-bareme.pdf",
+   "utc": "2026-12-01T10:29:27+00:00",
+   "http": 200,
+   "sha256": "671fb177f44fe6ed2fadd65f70d664143ec4cc6231005545ba058d3ebe52d23e",
+   "bytes": 97513,
+   "format": "pdf",
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "AEQUALIS IMMOBILIER TARIFS DES HONORAIRES Saint Laurent du Var le, 01/01/2020 LOCATION DE LOCAUX COMMERCIAUX : 15% HT soit 18% TTC du loyer triennal hors taxes à la charge du preneur. Honoraires de réd…",
+    "…e, 01/01/2020 LOCATION DE LOCAUX COMMERCIAUX : 15% HT soit 18% TTC du loyer triennal hors taxes à la charge du preneur. Honoraires de rédaction de bail : 500 € HT soit 6000 € TTC à la charge exclusive de preneur. LOCATION DE LOCAUX PROFESSIONNELS 16% HT soit 19.2% TTC du loyer annuel hors taxes. Honoraires de rédaction d…",
+    "…C à la charge exclusive de preneur. LOCATION DE LOCAUX PROFESSIONNELS 16% HT soit 19.2% TTC du loyer annuel hors taxes. Honoraires de rédaction de bail : 500 € HT soit 600 € TTC à la charge exclusive du preneur. LOCATION A USAGE D’HABITATION A la charge du locataire : - Prestations de visite, de constitution du dossier e…"
+   ],
+   "texte_page": ""
+  },
+  {
+   "agence": "agence-de-cagnes",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème trouvé mais illisible par notre outil : 20 sur 100 (valeur fixe)",
+     "points": "20",
+     "max": "100",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://www.agencedecagnes.com/en/legals/fees",
+   "utc": "2026-12-01T10:29:28+00:00",
+   "http": 200,
+   "sha256": "9c0037815967a590158213d981b908f2d01b620633ea551cbe12f6233987d994",
+   "bytes": 32435,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [],
+   "texte_page": ""
+  },
+  {
+   "agence": "agence-immo-sud-av-des-oliviers",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "0",
+     "max": "30",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://www.agenceimmo-sud.com/honoraires",
+   "utc": "2026-12-01T10:29:29+00:00",
+   "http": 200,
+   "sha256": "13787864c565abb71b6623130d856cfc10be004d8ea20a14471a199db1f30a89",
+   "bytes": 185285,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "Honoraires | Agence Immo-Sud Espace propriétaire 0 fr Menu Accueil ACHETER Retour Appartements Maisons & Villas Terrains Garages / Parkings Locaux commerciaux Neuf Louer …",
+    "…MBERANNONCES% annonces\"> Voir les 30 annonces Réinitialiser Faites estimer votre bien par un professionnel Estimer votre bien Agence immobilière Cagnes-sur-Mer Honoraires Maison Appartement Type de mandat: Tous types de mandat Prix de vente Valeur 149 000 € 9 000 € 150 000 € - 999 999 € 6 % > 1 000 000 € 5 % Parking/Garage/Box T…",
+    "…ue de Nice 06800 Cagnes-sur-Mer Restons connectés Agence membre Adhérents Nos partenaires Mentions légales Admin POLITIQUE DE PROTECTION DES DONNÉES - RGPD Nos honoraires Politique RGPD Cookies © 2026 | Tous droits réservés Réalisé par Comme beaucoup, notre site utilise les cookies On aimerait vous accompagner pendant votre visi…"
+   ],
+   "texte_page": ""
+  },
+  {
+   "agence": "agence-immobiliere-lamy-prom-de-la-plage",
+   "page": "site",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "0",
+     "max": "67",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "0",
+     "max": "30",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "0",
+     "max": "34",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://www.lamy-immobilier.fr/nos-agences-immobilieres/alpes-maritimes-06/cagnes-sur-mer-06800/lamy-cagnes-sur-mer",
+   "utc": "2026-12-01T10:29:30+00:00",
+   "http": 200,
+   "sha256": "95b04b58c279d705ffd70a55775f29ec2fef34afde602afac43814d6c70aae86",
+   "bytes": 79563,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [],
+   "texte_page": ""
+  },
+  {
+   "agence": "agence-port-immo",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "48",
+     "max": "48",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://medias.twimmopro.com/agencetwimmonet/653/653/67bf298aa113f0e7170c6b25-bareme.pdf",
+   "utc": "2026-12-01T10:29:31+00:00",
+   "http": 200,
+   "sha256": "05c96997ff21271e73dfb2d1aa5a8ffe20c1925a19836faf2047e467111608de",
+   "bytes": 52910,
+   "format": "pdf",
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "BAREME DES HONORAIRES DE L'AGENCE BAREME DES HONORAIRES DE L'AGENCE TRANSACTION VENTE, LOCATION ET LOCAUX COMMERCIAUX TRANSACTION VENTE, LOCATION ET LOCAUX COMMERCIAUX Tarifs applic…",
+    "… LOCAUX COMMERCIAUX TRANSACTION VENTE, LOCATION ET LOCAUX COMMERCIAUX Tarifs applicables au 01/01/2025 Pour un prix de vente inférieur ou égal à 130000 € : 6 % TTC avec une rémunération forfaitaire minimale de 8000 € TTC. Pour un prix de vente supérieur ou égal à 130000 € : 6 % TTC du prix de vente. Principe du non-cumul …",
+    "…on forfaitaire minimale de 8000 € TTC. Pour un prix de vente supérieur ou égal à 130000 € : 6 % TTC du prix de vente. Principe du non-cumul : l'application des honoraires prévus pour une tranche de prix est exclusive des autres tranches. Nos honoraires sont immédiatement exigibles le jour où la vente est eﬀectivement conclue et …"
+   ],
+   "texte_page": ""
+  },
+  {
+   "agence": "angelique-agency-agence-immobiliere-vence",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://medias.twimmopro.com/agencetwimmonet/977/977/67e3db716b549ab97504f6b7-bareme.pdf",
+   "utc": "2026-12-01T10:29:32+00:00",
+   "http": 200,
+   "sha256": "2ae010c151d2583bd633fd13ab19befac432838cb0228a8fef912e7c9c9149e7",
+   "bytes": 189907,
+   "format": "pdf",
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "… 91 20 - P . 06 01 57 24 44 - info@angeliqueagency.com - www.angeliqueagency.com RCS Grasse B 929 102 838 - Code NAF 6831Z - SIRET 929 102 838 00018 Barème des Honoraires Transactions Remplace et annule le barème précédent pour tous les nouveaux mandats de vente qui commencent au 01-08-2024 ou ultérieur HONORAIRES DE VENTES DE B…",
+    "…écédent pour tous les nouveaux mandats de vente qui commencent au 01-08-2024 ou ultérieur HONORAIRES DE VENTES DE BIENS IMMOBILIERS DANS L’ ANCIEN PRIX DU BIEN HT TTC Jusqu’à 80 000 € 7% Avec un minima de 6 000 Euros 8,4% De 80 001 € à 100 000 € 6,4% Avec un minima de 6 000 Euros 8% De 100 001 € à 250 000 € 4,8% Avec un …",
+    "…es taux s’entendent TVA Comprise 10% Vente Terrain € Ces taux s’entendent TVA Comprise 10% • Avis de valeur comprenant : Etude du marché avec Mandat de Vente : Honoraires offerts • Avis de valeur comprenant Etude du marché sans Mandat de Vente : Honoraires 150 €TTC Note : les avis de valeurs sont proposés dans un rayon de 15km a…"
+   ],
+   "texte_page": ""
+  },
+  {
+   "agence": "cabinet-europazur-av-de-nice",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème trouvé mais illisible par notre outil : 20 sur 100 (valeur fixe)",
+     "points": "20",
+     "max": "100",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://api.apimo.pro/document_agency/21153?secret=0829c88b65",
+   "utc": "2026-12-01T10:29:33+00:00",
+   "http": 200,
+   "sha256": "1fb90d239678fef60b1aa24cd784eae623884d06370661fec18a2231e48e37fc",
+   "bytes": 199797,
+   "format": "pdf",
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "Barème des honoraires de transaction (Immeubles et fonds de commerce) Pour un prix de vente inférieur à 120 000 € TTC : 7.5% TTC du prix de vente avec un minimum de 5 500 € TTC 7 % …",
+    "… de transaction (Immeubles et fonds de commerce) Pour un prix de vente inférieur à 120 000 € TTC : 7.5% TTC du prix de vente avec un minimum de 5 500 € TTC 7 % TTC pour les copropriétaires EUROPAZUR Pour un prix de vente compris entre 120 000 € TTC et 149 999 € TTC : 7% TTC du prix de vente 6,5% TTC pour les copropriétair…",
+    "…ompris entre 120 000 € TTC et 149 999 € TTC : 7% TTC du prix de vente 6,5% TTC pour les copropriétaires EUROPAZUR Pour un prix de vente compris entre 150 000 € TTC et 199 999 € TTC : 6.5% TTC du prix de vente 6% TTC pour les copropriétaires EUROPAZUR Pour un prix de vente compris entre 200 000 € TTC et 399 999 € TTC : 6 %…"
+   ],
+   "texte_page": ""
+  },
+  {
+   "agence": "chez-soi-immo-a-cagnes-sur-mer",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "48",
+     "max": "48",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://medias.twimmopro.com/agencetwimmonet/633/633/64efacb147541100690e5ac7-bareme.pdf",
+   "utc": "2026-12-01T10:29:34+00:00",
+   "http": 200,
+   "sha256": "bbc6232f7497585463b737159a209745451abfca255cc459664e90be73a228c9",
+   "bytes": 157290,
+   "format": "pdf",
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "TABLEAU D’HONORAIRES D’AGENCE TTC Au 01 Août 2020, T.V.A. en vigueur 20% Vente appartement, Villa, Vente Viager Vente Terrain Vente Parking, garage, cave Vente Droit au bail ou Fon…",
+    "…² Bailleur + 3 € /m²Locataire Location garage (bail et état des lieux compris) Forfait de 150 € pour le locataire Forfait de 150 € pour le propriétaire (1) Les honoraires affichés sont à la charge du vendeur, cependant, dans certains cas, à la demande du mandant, les honoraires pourront être à la signature du mandat à la charge …",
+    "…t, les honoraires pourront être à la signature du mandat à la charge de l’acquéreur, ils seront précisés dans ce sens sur le mandat de vente.(2) Le montant des honoraires pourra être arrondi au millier.(3) Il est précisé ici, qu’après c oncertation de la mission, le mandant et le ou les mandataires conviennent librement de la ba…"
+   ],
+   "texte_page": ""
+  },
+  {
+   "agence": "delain-immobilier-cagnes-sur-mer",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://medias.twimmopro.com/agencetwimmonet/515/515/63653fe25d34210e6500834d-bareme.pdf",
+   "utc": "2026-12-01T10:29:36+00:00",
+   "http": 200,
+   "sha256": "7bd46ccc4959ac7c8bea71698f376d94b6620d90929bb2f5b7085afaf357b809",
+   "bytes": 79274,
+   "format": "pdf",
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "HONORAIRES D’AGENCE 2022 SERVICE LOCATION GESTION. Honoraires de gestion saisonnières : 25% TTC du Loyer. SERVICE TRANSACTIONS. Pour les appartements et villas De 0 à 60.…",
+    "…RVICE LOCATION GESTION. Honoraires de gestion saisonnières : 25% TTC du Loyer. SERVICE TRANSACTIONS. Pour les appartements et villas De 0 à 60.000 €uros :8,40% TTC. De 60.001 à 150.000 €uros : 7,20%TTC. Au delà de 150.000 €uros : 5%TTC. Pour Les Terrains : 10% TTC."
+   ],
+   "texte_page": ""
+  },
+  {
+   "agence": "immobiliere-villette",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "48",
+     "max": "48",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://visuels.twimmo.net/bareme/1026/1026/688c6948852287dfe907c923-bareme.pdf",
+   "utc": "2026-12-01T10:29:38+00:00",
+   "http": 200,
+   "sha256": "50b214a450d6eb37e2aabef2139865182d8c9f5d32b1ff54e7140b0af61218c3",
+   "bytes": 228952,
+   "format": "pdf",
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "HONORAIRES DE L'AGENCE TRANSACTION Tarifs applicables au 01 janvier 2025 TRANSACTION VENTE Principe du non-cumul : l'application des honoraires prévus pour une tranche de…",
+    "…u 01 janvier 2025 TRANSACTION VENTE Principe du non-cumul : l'application des honoraires prévus pour une tranche de prix est exclusive des autres tranches. Nos honoraires sont immédiatement exigibles le jour où la vente est effectivement conclue et constatée dans un seul acte écrit contenant l’engagement des parties. Le redevabl…",
+    "…immédiatement exigibles le jour où la vente est effectivement conclue et constatée dans un seul acte écrit contenant l’engagement des parties. Le redevable des honoraires est le Mandant (vendeur) ou l'acquéreur selon ce qui est prévu au mandat. Prestations Proposées : Honoraires TTC : Vente : Modalités (%, forfait, tranches) : A…"
+   ],
+   "texte_page": ""
+  },
+  {
+   "agence": "k-m-commercialisation",
+   "page": "site",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "0",
+     "max": "67",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "0",
+     "max": "30",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "0",
+     "max": "34",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://www.km-immobilier.fr/",
+   "utc": "2026-12-01T10:29:39+00:00",
+   "http": 200,
+   "sha256": "3a532e46f70bad830efbc6e385598b363c89b323eb48afca7f2f33963e86d386",
+   "bytes": 69883,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [],
+   "texte_page": ""
+  },
+  {
+   "agence": "l-agence-privee-immobilier",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "48",
+     "max": "48",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://files.netty.immo/file/company55874oif/1446/48oY4/bareme_honoraires_lagenceprivee_01_02_2025_1.pdf",
+   "utc": "2026-12-01T10:29:40+00:00",
+   "http": 200,
+   "sha256": "47fbcc2f78c7c78ad54cad7d027a4d71f8235f5de40101511be4759adc4611e6",
+   "bytes": 280056,
+   "format": "pdf",
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "HONORAIRES DE TRANSACTION (honoraires au 01/02/2025) *TVA au taux en vigueur de 20% incluse. En cas d'inter-cabinet, nos honoraires ne dépasseront pas les valeurs exprimé…",
+    "… ne dépasseront pas les valeurs exprimées au présent barème ainsi que la valeur indiquée sur le mandat de vente et/ou de recherche consenti par le mandant. Ces honoraires comprennent les prestations de visite, de négociation et de construction de dossier de vente. TYPE DE BIEN PRIX DE VENTE HONORAIRES maximums pratiqués TTC* EN …",
+    "…estations de visite, de négociation et de construction de dossier de vente. TYPE DE BIEN PRIX DE VENTE HONORAIRES maximums pratiqués TTC* EN % DU PRIX DE VENTE A LA CHARGE DU FORFAIT MINIMUM Appartements / Maisons 0 € 700 000 € 6 % VENDEUR ou ACQUEREUR 7 000 € > 700 000 € 5 % VENDEUR ou ACQUEREUR Caves, Parkings, Garages 10 % VEN…"
+   ],
+   "texte_page": ""
+  },
+  {
+   "agence": "la-pinede-immobilier-cagnes-sur-mer",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "48",
+     "max": "48",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://medias.twimmopro.com/agencetwimmonet/852/852/60b8ac5a5d34213cdd00834d-bareme.pdf",
+   "utc": "2026-12-01T10:29:41+00:00",
+   "http": 200,
+   "sha256": "007402d45c2b66aadf37fcb708de502a4bb704982742fe49b6182e44f4bf6b8a",
+   "bytes": 186305,
+   "format": "pdf",
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "…2 84 info@pinede-immobilier.com www.pinede-immobilier.com R.C.S. Antibes 788 714 418 – CPI : 0605 2018 000 026 128 délivrée par la CCI Nice Côte d’Azur TABLEAU HONORAIRES D’AGENCE Au 1er Avril 2017. TVA en vigueur 20% TRANSACTION REMUNERATION -VENTE APPARTEMENT ET VILLA 5% TTC DU PRIX DE VENTE AVEC UN FORFAIT MINIMUM DE 7.000 EU…",
+    "…GENCE Au 1er Avril 2017. TVA en vigueur 20% TRANSACTION REMUNERATION -VENTE APPARTEMENT ET VILLA 5% TTC DU PRIX DE VENTE AVEC UN FORFAIT MINIMUM DE 7.000 EUROS TTC -VENTE TERRAIN 10% TTC DU PRIX DE VENTE -VENTE MURS COMMERCIAUX 10% TTC DU PRIX DE VENTE -VENTE GARAGE 15% TTC OU UN FORFAIT MINIMUM DE 2.500 EUROS TTC Les Man…",
+    "… DU PRIX DE VENTE -VENTE MURS COMMERCIAUX 10% TTC DU PRIX DE VENTE -VENTE GARAGE 15% TTC OU UN FORFAIT MINIMUM DE 2.500 EUROS TTC Les Mandats de vente dont les honoraires sont à la charge de l’acquéreur apparaîtront en pourcentage sur les publicités. LOCATION REMUNERATION LOCATION D’HABITATION VIDE OU MEUBLES (soumis à la loi du…"
+   ],
+   "texte_page": ""
+  },
+  {
+   "agence": "la-residence-agence-immobiliere-a-cagnes-sur-mer",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "48",
+     "max": "48",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://www.laresidence.fr/agences-immobilieres/cagnes-sur-mer/bareme",
+   "utc": "2026-12-01T10:29:42+00:00",
+   "http": 200,
+   "sha256": "277fc3fa15d9920f6ac0f22e3ec224e39b73481a0d49a1214dc6807d862c74f6",
+   "bytes": 3000001,
+   "format": "pdf",
+   "status": "contenu_insuffisant (page dynamique ?)"
+  },
+  {
+   "agence": "lmnp-immobilier",
+   "page": "site",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "0",
+     "max": "67",
+     "date_observation": "2026-11-22"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "0",
+     "max": "30",
+     "date_observation": "2026-11-22"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-22"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "0",
+     "max": "34",
+     "date_observation": "2026-11-22"
+    }
+   ],
+   "url": "http://lmnp-immobilier.com/",
+   "utc": "2026-12-01T10:29:44+00:00",
+   "http": 200,
+   "sha256": "d05f2c9ab17b83e99ea5dbabd71ab79ccfcf540e450bddb680b62c5bb64de757",
+   "bytes": 207004,
+   "status": "lu",
+   "text_truncated": true,
+   "citations": [
+    "…us contacter par Téléphone 0.782.478.675 contact@lmnp-immobilier.com Besoin d'un conseil ou d'informations. EN SAVOIR PLUS RÉSIDENCES SENIORS Rendement de 4,3% HT/HT FRAIS NOTAIRE OFFERTS OVÉLIA NÎMES EN SAVOIR PLUS OVÉLIA MAUGUIO EN SAVOIR PLUS OVÉLIA NARBONNE EN SAVOIR PLUS RÉSIDENCE CONVERGENCE Rendement de 4,6% HT/HT…"
+   ],
+   "texte_page": ""
+  },
+  {
+   "agence": "martinez-immobilier-cros-de-cagnes",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "48",
+     "max": "48",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://www.martinezimmobilier.com/docs/honoraires.pdf",
+   "utc": "2026-12-01T10:29:46+00:00",
+   "http": 200,
+   "sha256": "5f31b74bcb820549f07ed551607c8a8d545fbe4c48c18a9849ef42e8680e8042",
+   "bytes": 190072,
+   "format": "pdf",
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "…n°CPI 0605 2016 000 005 981 Nos estimations dans le cadre de successions, donations et tous autres dont le bien est non confié à l'agence sont fixées à 200,00€ TTC. Nos honoraires VEFA-Promotion immobilière sont calculés selon le tarif promoteur en vigueur. CONDITIONS GENERALES DES PRESTATIONS Décret du 10/01/2017 Nos hon…",
+    "…eur en vigueur. CONDITIONS GENERALES DES PRESTATIONS Décret du 10/01/2017 Nos honoraires d'agence \"Ventes\"sont toutes taxes comprises (TVA au taux en vigueur). A la charge du VENDEUR sauf convention expresse indiquée au mandat de vente. Nos honoraires sont perçus uniquement en cas de vente réalisée par notre agence à la signature…",
+    "…nte confié à l'agence. ACHAT - VENTE Ancien et Programmes neufs SARL au capital de 8 000,00 € Caisse de garantie SMA Paris n°28465Q RCS Antibes 488 725 375 10% TTC Maximum du prix de vente avec un minimum forfaitaire de 10.000,00€ TTC HONORAIRES DE VENTE BAREME D'HONORAIRES DE NEGOCIATION VENTE En vigueur à compter du 01/…"
+   ],
+   "texte_page": ""
+  },
+  {
+   "agence": "mavimo",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://www.mavimo.net/estimer/",
+   "utc": "2026-12-01T10:29:48+00:00",
+   "http": 200,
+   "sha256": "371e9425150c35f52bc7934326ff2fad39ab1b88f889f4b330360d54a2ec5cd2",
+   "bytes": 56954,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "…de son expérience depuis plus de 15 ans sur le marché local MAVIMO vous garantit une évaluation rapide et juste de la valeur de votre bien et du marché actuel. HONORAIRES DE TRANSACTIONS Biens < à 25 00 Euros Forfait 3 000 Euros TTC Biens dont le prix est compris entre 25 000 et 65 000 euros Forfait 4 500 Euros TTC Biens dont le…",
+    "…s dont le prix est compris entre 25 000 et 65 000 euros Forfait 4 500 Euros TTC Biens dont le prix est compris entre 65 000 et 80 000 euros Forfait 6 500 Euros TTC Biens dont le prix est compris entre 80 000 et 120 000 euros Forfait 7 200 Euros TTC Biens dont le prix est à partir de 120 000 euros 6 % TTC Vos coordonnées N…"
+   ],
+   "texte_page": ""
+  },
+  {
+   "agence": "mon-chasseur-immo",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-22"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-22"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "48",
+     "max": "48",
+     "date_observation": "2026-11-22"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-22"
+    }
+   ],
+   "url": "https://www.monchasseurimmo.com/achat-immobilier/tarifs",
+   "utc": "2026-12-01T10:30:03+00:00",
+   "http": 200,
+   "sha256": "e628ea90f5a82631f258bd1ecd7c9b9287f6e4e93f5ca127965085b113fad06e",
+   "bytes": 83922,
+   "status": "lu",
+   "text_truncated": true,
+   "citations": [
+    "Achat Immobilier : Combien coûte un chasseur immobilier ? | Mon Chasseur Immo Acheter Notre service Une offre dédiée 100% aux acquéreurs Nos honoraires Un paiement au succès de la mission Les étapes de l'achat Les conseils de nos experts Investir Notre service Une offre dédiée aux investisseurs Nos honoraires …",
+    "…é pour sécuriser votre achat, vous faire gagner du temps et vous aider à acheter au bon prix. Parlez-nous de votre projet Vu dans les médias Pas de frais caché Honoraires au succès Des honoraires transparents, parce que la confiance, ça compte Notre engagement est total : pas de bien trouvé, pas d'honoraires. C'est notre façon d…",
+    "…as d'honoraires. C'est notre façon de vous garantir que nous sommes pleinement investis dans la réussite de votre projet immobilier. Budget de votre projet Nos honoraires (TTC) Jusqu'à 250 000 € 7 900 € De 250 001 € à 1 200 000 € 3,15 % De 1 200 001 € à 1 800 000 € 2,65 % Plus de 1 800 001 € 2,5 % + bonus négociation : nous part…"
+   ],
+   "texte_page": ""
+  },
+  {
+   "agence": "puccetti-vence-immobilier",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "48",
+     "max": "48",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://medias.twimmopro.com/agencetwimmonet/513/513/695e622597087c8fcb0787d3-bareme.pdf",
+   "utc": "2026-12-01T10:30:03+00:00",
+   "http": 200,
+   "sha256": "4769ee9be9bbe8782800a2550c516a0a37867e9877f3ac0ed609fd948ce6e8bf",
+   "bytes": 192029,
+   "format": "pdf",
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "HONORAIRES VENTES GESTION LOCATIVE MAISONS ET APPARTEMENTS : 6,00 % TTC Prix de vente inf érieur à 80.000 € Forfait de 5.000 € TTC TERRAINS : 9,00 % TTC MURS LOCAUX COMME…",
+    "…€ TTC TERRAINS : 9,00 % TTC MURS LOCAUX COMMERCIAUX : 10,00 % TT C BAUX D’HABITATION soumis à la loi du 6 juillet 1989 Visite, constitution de dossier, 10 .09€ TTC/m² surface habitable à charge du bailleur +Rédaction de bail et entremise négociation 10 .09€ TTC/m² surface habitable à charge du locataire Etat des lieux 3.0…",
+    "… surface habitable à charge du bailleur +Rédaction de bail et entremise négociation 10 .09€ TTC/m² surface habitable à charge du locataire Etat des lieux 3.03€ TTC /m² surface habitable à charge du bailleur et 3.03€ TTC /m² surface habitable à charge du bailleur Frais d’entremise inclus BAUX PROFESSIONNEL S Visite, consti…"
+   ],
+   "texte_page": ""
+  },
+  {
+   "agence": "tourrettes-sur-loup-immobilier",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://www.tsl-immo.com/i/redac/honoraires",
+   "utc": "2026-12-01T10:30:04+00:00",
+   "http": 200,
+   "sha256": "f4f854abc692e6761772a0543878d4e04b4ac399c73efdbf5fb0b1a391ce4862",
+   "bytes": 42951,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "…os Maisons de Village Appartements Terrains immobilier professionnel Estimer L'agence Présentation L'équipe VIVRE À TOURRETTES Avis clients Contact Accueil Nos Honoraires Nos honoraires Fonds de commerces Type de mandat: Tous types de mandat Nos tarifs TTC (taux actuel TVA) à compter du 01 Avril 2017 - Villas : 6% du prix de ven…",
+    "…om Nous suivre Se connecter Espace propriétaire site réalisé par © 2026 | Tous droits réservés | Traduction powered by Google Plan du site Mentions légales Nos honoraires Liens Admin Politique RGPD Site internet compatible multi-supports, un seul site adaptable à tous les types d'écrans. On en reste là Comme beaucoup, notre site…"
+   ],
+   "texte_page": ""
+  }
+ ],
+ "echantillon": {
+  "status": "tire",
+  "planned": {
+   "utc": "2026-12-01T06:00:00+00:00",
+   "drand_round": 34433812,
+   "rule": "premier mardi 06:00 UTC après la date du relevé"
+  },
+  "committed_snapshot": "cagnes-sur-mer/2026-11-29",
+  "commitment": "https://github.com/thomasgestioncassini/nice-agencies-open-audit/actions/runs/46369304387",
+  "bls_reverified": true,
+  "seed": "7d76e7e7281aa72e704645423f5c40dba26218228323350d7e2a5930d1020606",
+  "rule_version": "1.0",
+  "agencies": {
+   "aequalis-immobilier-a-saint-laurent-du-var": "tirage_aleatoire",
+   "agence-de-cagnes": "tirage_aleatoire",
+   "agence-fonciere": "anciennete_comparable",
+   "agence-immo-sud-av-des-oliviers": "tirage_aleatoire",
+   "agence-immobilier-vence": "anciennete_comparable",
+   "agence-immobiliere": "anciennete_comparable",
+   "agence-immobiliere-century-21-villas-d-azur": "anciennete_comparable",
+   "agence-immobiliere-horizon-immo": "anciennete_comparable",
+   "agence-immobiliere-lamy-prom-de-la-plage": "tirage_aleatoire",
+   "agence-immobiliere-loic-simeone-immobilier-saint-laurent-du-var": "anciennete_comparable",
+   "agence-port-immo": "tirage_aleatoire",
+   "agence-real-immobilier-agence-immobiliere-a-vence": "anciennete_comparable",
+   "agences-vence-immo": "anciennete_comparable",
+   "angelique-agency-agence-immobiliere-vence": "tirage_aleatoire",
+   "atrio-immobilier-cagnes-sur-mer": "anciennete_comparable",
+   "atrio-immobilier-cagnes-sur-mer-centre-ville": "anciennete_comparable",
+   "atrio-immobilier-neuf": "anciennete_comparable",
+   "atrio-immobilier-saint-laurent-du-var": "anciennete_comparable",
+   "cabinet-europazur-av-de-nice": "tirage_aleatoire",
+   "cabinet-roulland-cagnes-sur-mer": "anciennete_comparable",
+   "cabinet-roulland-vence": "anciennete_comparable",
+   "century-21-villas-d-azur": "anciennete_comparable",
+   "chez-soi-immo-a-cagnes-sur-mer": "tirage_aleatoire",
+   "delain-immobilier-cagnes-sur-mer": "tirage_aleatoire",
+   "home-immo": "anciennete_comparable",
+   "home-immo-cagnes-sur-mer": "anciennete_comparable",
+   "immobiliere-villette": "tirage_aleatoire",
+   "immorevel-vence": "anciennete_comparable",
+   "k-m-commercialisation": "tirage_aleatoire",
+   "l-agence-azureenne": "anciennete_comparable",
+   "l-agence-privee-immobilier": "tirage_aleatoire",
+   "la-pinede-immobilier-cagnes-sur-mer": "tirage_aleatoire",
+   "la-residence-agence-immobiliere-a-cagnes-sur-mer": "tirage_aleatoire",
+   "lmnp-immobilier": "tirage_aleatoire",
+   "martinez-immobilier-cros-de-cagnes": "tirage_aleatoire",
+   "mavimo": "tirage_aleatoire",
+   "mon-chasseur-immo": "tirage_aleatoire",
+   "orpi-cagnes-sur-mer-immobiliere-gti-la-plage": "anciennete_comparable",
+   "orpi-vence-immobiliere-gti-caracache": "anciennete_comparable",
+   "ovimmo-consulting": "anciennete_comparable",
+   "portissim-immobilier-cagnes-sur-mer": "anciennete_comparable",
+   "portissim-immobilier-saint-laurent-du-var": "anciennete_comparable",
+   "puccetti-vence-immobilier": "tirage_aleatoire",
+   "tourrettes-sur-loup-immobilier": "tirage_aleatoire"
+  },
+  "drand": {
+   "round": 34433812,
+   "url": "https://api.drand.sh/52db9ba70e0cc0f6eaf7803dd07447a1f5477735fd3f661792ba94600c84e971/public/34433812"
+  },
+  "bls_signature_verified_at_draw": true
+ }
+}

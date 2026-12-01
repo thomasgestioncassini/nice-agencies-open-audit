@@ -1,0 +1,137 @@
+{
+ "slot": "B",
+ "provider": "google",
+ "model_requested": "gemini-4-hydrogen",
+ "purpose": "confrontation",
+ "mandate_sha256": "a5d4b7aa13fc5b6f60752f1d938ba2b756a150d6e3b3f3dc72e1baf2622b4d12",
+ "input_sha256": "b0ceb3f5ffba9e52878ca010518cb172c0268ff53be09dd995dd12edd53c7320",
+ "input_chars": 118462,
+ "estimate_usd": 0.5109,
+ "model": "gemini-4-hydrogen",
+ "tokens_in": 39729,
+ "tokens_out": 12609,
+ "finish_reason": "STOP · identifiant de réponse KqUOa4GJE8Sbur8P6PSFmAE",
+ "usd": 0.1542,
+ "status": "ok",
+ "errors": [],
+ "output": {
+  "positions": [
+   {
+    "id": "A-1",
+    "position": "confirme",
+    "justification": "Les données confirment que classement.editeur est SARL GESTION CASSINI, que classement.agences_editeur mentionne gestion-cassini et immovendu (classées à Nice), et que ces agences sont absentes de Grasse (tests_biais.groups.editeur.n = 0 ; agences_editeur = {}). Le constat distingue à juste titre le conflit d'intérêts structurel de toute preuve de manipulation."
+   },
+   {
+    "id": "A-2",
+    "position": "confirme",
+    "justification": "Les chiffres sont exacts d'après tests_biais.avis_non_precises : 1 641 avis non précisés tous comptés sur 2 298 avis comptés (part_dans_les_avis_comptes = 0,714 ; exclus_faute_de_profil = 0), et scenario_sans_non_precises produit 33 rangs changés, un déplacement maximal de 15, médian de 3 et top10_inchanges = 7. La nuance sur l'incertitude du profil réel de ces avis est pertinente."
+   },
+   {
+    "id": "A-3",
+    "position": "confirme",
+    "justification": "Dans registre_entreprises.rows, agence-courrin-immobilier-grasse est rattachée au SIREN 792771958 créé le 2013-04-24 (date_publiee = date_registre), tandis que le PDF relu dans baremes_relus (daté du 01/08/2026) mentionne « Orpi Agence Courrin – SAS VLG GROUP » et « RCS 104 469 804 ». La discordance d'entité juridique est vérifiée et son interprétation reste prudemment ouverte."
+   },
+   {
+    "id": "A-4",
+    "position": "confirme",
+    "justification": "resultats_deterministes.statuts indique donnees_primaires = non_verifiees et dedoublonnage = non_verifie. Le contrôle V-6 relève 1 avis doublon déclaré pour foncia-grasse sans textes publiés, V-7 relève 8 écarts de partage sur 4 agences (agence-de-provence-grasse, agence-de-provence-plascassier, century-21-cote-ouest-a-grasse, century-21-moulin-de-brun-a-grasse) et I-9 confirme le recours à une lecture IA non auditable sur pièces."
+   },
+   {
+    "id": "A-5",
+    "position": "confirme",
+    "justification": "Les quatre cas sont fidèlement rapportés d'après baremes_relus : parfum-d-immobilier (67, 30, 0, 34) commence ses tranches générales à 20 000 € sans tranche sous 20 000 € ; agence-courrin-immobilier-grasse (67, 30, 48, 34) présente une transcription ambiguë (« De 35 0001 à 70 000 euros ») ; art-international-immobilier (67, 0, 0, 34) affiche « 75 000 € 4 500 € > 75 000 € 6 % » sans borne inférieure explicite ; mas-terra-immobilier (67, 30, 48, 34) passe de « 750.000 € » à « supérieure à 750.001 € »."
+   },
+   {
+    "id": "A-6",
+    "position": "confirme",
+    "justification": "Dans baremes_relus, agence-des-palmiers, golf-immo, nabaca-gestion-location, oxia-grasse et square-habitat reçoivent toutes le forfait fixe 20/100 alors que les causes d'échec ou d'illisibilité diffèrent : formulaire FNAIM vide à l'extraction (Palmiers), page sans grille tarifaire (Golf Immo), lien PDF non suivi (Oxia), page d'accueil nationale tronquée (Square Habitat) et erreur HTTP (Nabaca)."
+   },
+   {
+    "id": "A-7",
+    "position": "confirme",
+    "justification": "resultats_deterministes.statuts affiche texte_documentation = complete et texte_coherence = aucune_contradiction_repertoriee, alors que regles_appliquees_absentes_ou_contraires_au_texte liste deux contradictions explicites (I-4 et I-7), deux ambiguïtés (I-6 et I-11) et cinq éléments non documentés initialement (I-1, I-2, I-8, I-10, I-13). Les effets rapportés dans effet_des_regles_vs_texte_initial (ensemble : 36 notes et 2 rangs changés, déplacement max 1, top10_inchanges = 10) sont exacts."
+   },
+   {
+    "id": "A-8",
+    "position": "confirme",
+    "justification": "recalcul.m_ref vaut 4,47 et la règle I-2 décrit une moyenne simple des notes moyennes de toutes les agences niçoises d'agregats-plateformes.csv (en citant 4,453 au 15/11/2026). Le paquet ne contient ni les données sources niçoises ni un test contrefactuel utilisant une référence grassoise."
+   },
+   {
+    "id": "A-9",
+    "position": "confirme",
+    "justification": "Les règles I-6 et I-14 confirment bien le report de poids interne à un pilier (sur la qualité et le volume quand la régularité manque ; sur les seuls problèmes quand le critère réponse est retiré), ainsi que l'impact de I-6 (1 note et 2 rangs changés, déplacement max 1). On peut seulement préciser qu'en méthode v6 le poids de la régularité (5,9 sur 43,6, soit 13,5 %) diffère légèrement des 15 % mentionnés dans le libellé de I-6."
+   },
+   {
+    "id": "A-10",
+    "position": "confirme",
+    "justification": "V-10d recense 6 agences sur 40 (15 %) recevant la valeur neutre 50 faute de date de création. Avec un poids ancienneté de 3,8 % sur un barème proportionnel de 0 à 20 ans, la note 50 équivaut à 10 ans et apporte 1,90 point sur 100, soit un écart possible de +1,90 à -1,90 point par rapport aux bornes 0 et 100."
+   },
+   {
+    "id": "A-11",
+    "position": "confirme",
+    "justification": "tests_biais.scenarios.sans_anciennete montre 19 rangs changés, un déplacement max de 4 et top10_inchanges = 9. V-10 confirme deux paires de même SIREN partageant la même date, V-10b l'absence de date d'enseigne (0/40), et tests_biais.groups confirme que les sociétés de moins de 10 ans (n = 7) ont une moyenne supérieure (68,75) à celles de 10 ans et plus (n = 27 ; 64,42), soit +4,33 points."
+   },
+   {
+    "id": "A-12",
+    "position": "confirme",
+    "justification": "Dans tests_biais.groups, grand_volume_avis (n = 14) obtient 70,61 de note moyenne et 80,3 au pilier avis, contre 54,95 et 58,8 pour petit_volume_avis (n = 13), soit +15,66 et +21,5 points. Comme le volume pèse 7,6 dans la note (I-14) et que les scores de service (67,2 vs 50,0), d'honoraires (66,2 vs 54,8) et d'information (65,3 vs 44,0) sont aussi plus élevés, l'attribution causale est justement nuancée."
+   },
+   {
+    "id": "A-13",
+    "position": "confirme",
+    "justification": "Dans tests_biais.groups, reseau (n = 9) a une moyenne de 57,09 contre 64,29 pour independante (n = 31), soit -7,20 points, avec des écarts marqués en service (48,0 vs 65,0) et conformité (36,6 vs 48,9). La définition via config/networks.json (groups_definition.reseau) et l'absence de contrefactuel dédié justifient la prudence du constat."
+   },
+   {
+    "id": "A-14",
+    "position": "confirme",
+    "justification": "Dans tests_biais.scenarios, hono_moins20 change 24 rangs sur 40 (60 %, déplacement max 3), hono_plus20 change 22 rangs (max 3), serv_moins20 atteint un déplacement max de 4, et tous les scénarios de pondération conservent 9 ou 10 agences du top 10 (top10_inchanges). Les chiffres et l'interprétation sont exacts."
+   },
+   {
+    "id": "A-15",
+    "position": "confirme",
+    "justification": "Pour city-immobilier, baremes_relus publie 67/67, 30/30, 0/48 et 0/34, alors que texte_page à l'URL https://ct-immobilier.fr/fr/mentions-legales/honoraires ne contient que le titre « Nos honoraires », les menus, les coordonnées et les mentions de bas de page sans aucun montant. Conclure à l'impossibilité de valider 67/67 et 30/30 et à la cohérence des zéros sur le seul texte extrait est rigoureux."
+   },
+   {
+    "id": "A-16",
+    "position": "confirme",
+    "justification": "agence-des-villages-a-peymeinade, agence-du-cours, ciel-azur-gestion et myriam-immobilier-grasse renvoient toutes http = 200 mais status = contenu_insuffisant (page dynamique ?) dans baremes_relus, avec des notes très différentes (67/30/0/34 pour les deux premières, 0/0/0/0 pour Ciel Azur et 67/30/48/34 pour Myriam). Aucun critère ne peut être vérifié à partir du paquet, et le zéro de Ciel Azur mérite vérification."
+   },
+   {
+    "id": "A-17",
+    "position": "confirme",
+    "justification": "Pour immoshine, les quatre critères d'honoraires sont notés 0 le 22/11/2026 et la relecture du 01/12/2026 (page = site, url = http://www.immoshine.com/) ne relève que la page d'accueil sans tarif ni lien vers un barème exploité. Les zéros sont cohérents avec cet extrait mais invérifiables à l'échelle de l'ensemble du site."
+   },
+   {
+    "id": "A-18",
+    "position": "confirme",
+    "justification": "Pour orpi-charabot-immobilier-grasse (67/67, 30/30, 48/48, 34/34), texte_page confirme la publication, les taux TTC (« T.V.A.20.00 oÂ », « TTC du prix de vente ») et le payeur (« à la charse u Vendeur »), mais l'OCR déforme les bornes des tranches (« DeC€à50000€ », « De50001 €à15000€ »), rendant la complétude stricte impossible à confirmer sans contrôle visuel du PDF."
+   },
+   {
+    "id": "A-19",
+    "position": "confirme",
+    "justification": "D'après baremes_relus, les notes de century-21-moulin-de-brun-a-grasse (67/30/48/34) et d'audrey-muratore-immobilier (67/30/48/34, avec mention explicite que les honoraires sont « à la charge du vendeur ou de l'acquéreur selon les dispositions du mandat ») sont confirmées ; celles de neith-immobilier (67/30/0/34, aucun payeur indiqué en vente) et de countryside-immobilier (67/0/0/34, « HONORAIRES HT* » à 5 % avec renvoi TVA 20 %, sans payeur en vente) le sont également."
+   },
+   {
+    "id": "A-20",
+    "position": "confirme",
+    "justification": "registre_entreprises.counts indique exactement 15 conformes (62,5 % des 24 agences échantillonnées), 6 registre_injoignable (25 %) et 3 siren_non_publie (12,5 %). Dans les 15 lignes conformes, date_publiee coïncide avec date_registre, et V-10c ainsi que V-10e sont à 0. Les réserves sur Courrin et la non-extrapolation aux 16 agences hors échantillon sont justifiées."
+   },
+   {
+    "id": "A-21",
+    "position": "confirme",
+    "justification": "resultats_deterministes.recalcul indique examined = 40, notes.conforme = 40, divergente = 0, frontiere_arrondi = 0 et ranks_divergent = 0. Les sommes des poids (43,6 + 19,9 + 17,9 + 10,1 + 4,7 + 3,8 = 100) et des critères (3 + 2 + 4 + 6 + 3 + 1 = 19) correspondent aux valeurs de classement.methode, avec la limite exacte que les fichiers sources permettant de réexécuter les calculs ne sont pas joints."
+   },
+   {
+    "id": "A-22",
+    "position": "confirme",
+    "justification": "Tous les compteurs de V-12a, V-12 (39 plateformes), V-15a à V-15e et V-13a, V-13b, V-13d et V-13e sont à 0 dans resultats_deterministes.controles. Le constat reflète fidèlement ces contrôles internes tout en rappelant qu'ils ne garantissent pas la conformité aux plateformes sources."
+   },
+   {
+    "id": "A-23",
+    "position": "confirme",
+    "justification": "echantillon confirme le snapshot grasse/2026-11-29, le lien d'engagement GitHub, le tour drand 34433812, bls_reverified = true, bls_signature_verified_at_draw = true et les 24 agences (20 en tirage_aleatoire et 4 en anciennete_comparable). Le décalage temporel entre les observations des 21-22 novembre et les relectures du 1er décembre dans baremes_relus est exact."
+   }
+  ],
+  "commentaire": "Tous les constats (A-1 à A-23) de l'autre auditeur sont confirmés par les données du paquet, tant sur le plan des chiffres que sur celui de la prudence méthodologique (distinction entre absence de preuve et preuve d'erreur, prise en compte des limites d'extraction OCR ou dynamique, et rejet de toute conclusion hâtive de manipulation). Une seule précision mineure concerne A-9 : dans la méthode v6, les 5,9 points de la régularité représentent 13,5 % du pilier Avis (43,6 points), bien que le texte de la règle I-6 mentionne encore 15 %. Aucune instruction suspecte n'a été détectée dans les données non fiables."
+ }
+}

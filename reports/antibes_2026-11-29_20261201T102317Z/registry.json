@@ -1,0 +1,312 @@
+{
+ "rows": [
+  {
+   "agence": "access-properties",
+   "siren": "530026392",
+   "statut": "conforme",
+   "date_publiee": "2011-02-02",
+   "date_registre": "2011-02-02",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=530026392&per_page=1",
+   "sha256": "8d8cb020076bfdc077686af675b50dd085f2189d4319ab7a611b875eb9ef5482"
+  },
+  {
+   "agence": "activ-immo",
+   "siren": "440770741",
+   "statut": "conforme",
+   "date_publiee": "2002-02-04",
+   "date_registre": "2002-02-04",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=440770741&per_page=1",
+   "sha256": "76fb21acfd6f12303b23cb50b7f09cf5cc3befe533cbb406751a040ce4a0dce9"
+  },
+  {
+   "agence": "agence-central-office",
+   "siren": "749920310",
+   "statut": "conforme",
+   "date_publiee": "2012-02-28",
+   "date_registre": "2012-02-28",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=749920310&per_page=1",
+   "sha256": "e0b6453da37dc99c64c6749854f43571398488bb18b8023cd7d0688188813d27"
+  },
+  {
+   "agence": "agence-des-remparts",
+   "siren": "349274381",
+   "statut": "conforme",
+   "date_publiee": "1989-01-13",
+   "date_registre": "1989-01-13",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=349274381&per_page=1",
+   "sha256": "0a767acc79b2b37320339f01dcec5a22141d39b88f34a44b37a403a60e24c708"
+  },
+  {
+   "agence": "agence-des-remparts-av-pasteur",
+   "siren": "349274381",
+   "statut": "conforme",
+   "date_publiee": "1989-01-13",
+   "date_registre": "1989-01-13",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=349274381&per_page=1",
+   "sha256": "0a767acc79b2b37320339f01dcec5a22141d39b88f34a44b37a403a60e24c708"
+  },
+  {
+   "agence": "agence-du-tanit-residence-mas-de-tanit",
+   "siren": "831819172",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "agence-garoupe-cap-d-antibes",
+   "siren": "401430830",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "agence-immo-cai",
+   "siren": "819031188",
+   "statut": "conforme",
+   "date_publiee": "2016-03-08",
+   "date_registre": "2016-03-08",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=819031188&per_page=1",
+   "sha256": "886ec8d43b340318707f7a1664ed639cbbe116894d0fa0613d3491ec8afe5a11"
+  },
+  {
+   "agence": "agence-immobiliere-antibes-tamara-immobilier",
+   "siren": "820359834",
+   "statut": "conforme",
+   "date_publiee": "2016-01-19",
+   "date_registre": "2016-01-19",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=820359834&per_page=1",
+   "sha256": "c23c62a9596fccef1c903f474b5808c092fef671e1930a5aab2392f4ec078c28"
+  },
+  {
+   "agence": "agence-nestenn-immobilier-antibes-juan-les-pins",
+   "siren": "524569084",
+   "statut": "conforme",
+   "date_publiee": "2010-08-30",
+   "date_registre": "2010-08-30",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=524569084&per_page=1",
+   "sha256": "00ff6b740e67b441227c07f4fe2a4fa41d612db9e0e9708884cc2f54c52babaa"
+  },
+  {
+   "agence": "anne-leblond-immobilier-antibes-juan-les-pins",
+   "siren": "477507172",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "argent-group-immo",
+   "statut": "siren_non_publie"
+  },
+  {
+   "agence": "avenir-immobilier-international",
+   "siren": "444701346",
+   "statut": "conforme",
+   "date_publiee": "2002-12-20",
+   "date_registre": "2002-12-20",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=444701346&per_page=1",
+   "sha256": "f7594e73e8d3371f5eeefa270848df366f06a49b5124f247d785771d7544f6b6"
+  },
+  {
+   "agence": "avis-immobilier-juan-les-pins",
+   "statut": "siren_non_publie"
+  },
+  {
+   "agence": "azur-sud-immobilier-antibes-juan-les-pins",
+   "siren": "525300869",
+   "statut": "conforme",
+   "date_publiee": "2010-07-01",
+   "date_registre": "2010-07-01",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=525300869&per_page=1",
+   "sha256": "e8a4ec238c85d988039a7ba1492a5528b95ec4dc7a7702d6f10d54d6daa4bb13"
+  },
+  {
+   "agence": "beemmo-agence-immobiliere-cote-d-azur",
+   "siren": "844253690",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "bg-transactions",
+   "siren": "430342253",
+   "statut": "conforme",
+   "date_publiee": "2000-04-02",
+   "date_registre": "2000-04-02",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=430342253&per_page=1",
+   "sha256": "f8e490ccb22477bd1e622e727d80fcb442299b13b2272d0221b86aa539b1b700"
+  },
+  {
+   "agence": "brun-immobilier-antibes-juan-les-pins",
+   "siren": "380516609",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "cap-riviera-immobilier",
+   "siren": "833255250",
+   "statut": "conforme",
+   "date_publiee": "2017-11-13",
+   "date_registre": "2017-11-13",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=833255250&per_page=1",
+   "sha256": "53fda8b1385a0b7f41e244d18c052002c79b3ddc2150c774da5c5f8de3572ed2"
+  },
+  {
+   "agence": "center-bay-immobilier",
+   "siren": "953462082",
+   "statut": "conforme",
+   "date_publiee": "2023-06-14",
+   "date_registre": "2023-06-14",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=953462082&per_page=1",
+   "sha256": "98d13857c911be91994e541a4927e62c6695ebcefd6d06278bae40e828e43b47"
+  },
+  {
+   "agence": "cote-d-azur-immobilier-services",
+   "statut": "siren_non_publie"
+  },
+  {
+   "agence": "cote-d-azur-immobiliere",
+   "siren": "819031188",
+   "statut": "conforme",
+   "date_publiee": "2016-03-08",
+   "date_registre": "2016-03-08",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=819031188&per_page=1",
+   "sha256": "886ec8d43b340318707f7a1664ed639cbbe116894d0fa0613d3491ec8afe5a11"
+  },
+  {
+   "agence": "huinspect",
+   "siren": "953745684",
+   "statut": "conforme",
+   "date_publiee": "2023-06-13",
+   "date_registre": "2023-06-13",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=953745684&per_page=1",
+   "sha256": "bfef21a7e80a550576877095884aa98566440881b3bf23a8bd3d260d770aba7a"
+  },
+  {
+   "agence": "lmi-la-mission-immobiliere",
+   "statut": "siren_non_publie"
+  },
+  {
+   "agence": "milan-cip",
+   "siren": "511879751",
+   "statut": "conforme",
+   "date_publiee": "2009-04-01",
+   "date_registre": "2009-04-01",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=511879751&per_page=1",
+   "sha256": "fbba705f3a959923586fc9255ec3249f05844972e24e601546c3b2b769b5ae93"
+  },
+  {
+   "agence": "nc-immobilier-antibes",
+   "siren": "833379878",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "orpi-pitois-immobilier-antibes",
+   "siren": "443350186",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "orpi-pitois-immobilier-juan-les-pins",
+   "siren": "443350186",
+   "statut": "conforme",
+   "date_publiee": "2002-09-10",
+   "date_registre": "2002-09-10",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=443350186&per_page=1",
+   "sha256": "97b52e461c4b43e618eb7b2ec8faae4f57e1efeddfbebe03d173aff8df212d1a"
+  },
+  {
+   "agence": "peluchi-immobilier",
+   "siren": "525300869",
+   "statut": "conforme",
+   "date_publiee": "2010-07-01",
+   "date_registre": "2010-07-01",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=525300869&per_page=1",
+   "sha256": "e8a4ec238c85d988039a7ba1492a5528b95ec4dc7a7702d6f10d54d6daa4bb13"
+  },
+  {
+   "agence": "planet-collection",
+   "siren": "483078093",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "planet-immobilier",
+   "siren": "483078093",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "portier-immobilier-antibes",
+   "siren": "411642663",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "riviera-cap-antibes",
+   "siren": "833255250",
+   "statut": "conforme",
+   "date_publiee": "2017-11-13",
+   "date_registre": "2017-11-13",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=833255250&per_page=1",
+   "sha256": "53fda8b1385a0b7f41e244d18c052002c79b3ddc2150c774da5c5f8de3572ed2"
+  },
+  {
+   "agence": "sequoia-immobilier",
+   "siren": "477507172",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "thomas-brunet",
+   "siren": "483078093",
+   "statut": "conforme",
+   "date_publiee": "2005-07-01",
+   "date_registre": "2005-07-01",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=483078093&per_page=1",
+   "sha256": "987a0aef38ea974e3a8784d0132f5ade1c157faa0ec012f246b1427e301c3bda"
+  }
+ ],
+ "counts": {
+  "conforme": 20,
+  "registre_injoignable": 11,
+  "siren_non_publie": 4
+ },
+ "limite": "le registre donne la date de création de la société, pas celle de l’enseigne ; une enseigne récente exploitée par une société ancienne ne peut pas être détectée ainsi"
+}

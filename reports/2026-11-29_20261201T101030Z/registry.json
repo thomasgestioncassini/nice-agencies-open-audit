@@ -1,0 +1,1360 @@
+{
+ "rows": [
+  {
+   "agence": "aagestion",
+   "siren": "399763002",
+   "statut": "conforme",
+   "date_publiee": "1995-01-01",
+   "date_registre": "1995-01-01",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=399763002&per_page=1",
+   "sha256": "81b2288b712122331f1a3ca35931bb64cbd9372dec776d2436fdf811544c3005"
+  },
+  {
+   "agence": "abyla-bosse",
+   "siren": "400178588",
+   "statut": "conforme",
+   "date_publiee": "1995-04-01",
+   "date_registre": "1995-04-01",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=400178588&per_page=1",
+   "sha256": "78b05cd67c636777f448e14dc4927a5011ec82347d52aabf02ab57118d72d2c5"
+  },
+  {
+   "agence": "agence-auguste-immobilier",
+   "statut": "siren_non_publie"
+  },
+  {
+   "agence": "agence-clemenceau",
+   "siren": "880616420",
+   "statut": "conforme",
+   "date_publiee": "2020-01-02",
+   "date_registre": "2020-01-02",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=880616420&per_page=1",
+   "sha256": "5c8467324af08982f24fd9ab094a4ba7a4ffa8b068e184c0ff59cf4df80a24b6"
+  },
+  {
+   "agence": "agence-du-port",
+   "siren": "821286614",
+   "statut": "conforme",
+   "date_publiee": "2016-06-27",
+   "date_registre": "2016-06-27",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=821286614&per_page=1",
+   "sha256": "ccdb5f9fbfaf47ee28e99a5656202ec86730efda6df13166359744db0c2fd089"
+  },
+  {
+   "agence": "agence-immo2nice",
+   "siren": "813618659",
+   "statut": "conforme",
+   "date_publiee": "2015-09-15",
+   "date_registre": "2015-09-15",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=813618659&per_page=1",
+   "sha256": "907d61f49f161436ef933e786c3aa81f4bb65a7f606c8c81cfd70bbd2277278d"
+  },
+  {
+   "agence": "agence-immobiliere-bogalet-immobilier-nice",
+   "siren": "905371217",
+   "statut": "conforme",
+   "date_publiee": "2021-11-15",
+   "date_registre": "2021-11-15",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=905371217&per_page=1",
+   "sha256": "1bd57cd78ca09973d98184e866b94fb300e3c3672b231dfb43d8a232d97a7376"
+  },
+  {
+   "agence": "agence-immobiliere-century-21-a-cimiez-lafage",
+   "siren": "478261233",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "agence-immobiliere-century-21-maison-de-l-immobilier",
+   "siren": "349534115",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "agence-immobiliere-nice-citya-baie-des-anges",
+   "siren": "380435248",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "agence-nice-gambetta",
+   "siren": "817573181",
+   "statut": "conforme",
+   "date_publiee": "2016-01-04",
+   "date_registre": "2016-01-04",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=817573181&per_page=1",
+   "sha256": "1191aa26947f16915d760a2a082cb21122fdf2cf34b44d8428aaf87d4ffbcd0b"
+  },
+  {
+   "agence": "agence-privilege",
+   "siren": "538779729",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "agence-privilege-2",
+   "siren": "538779729",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "agence-winter-immobilier",
+   "siren": "394227128",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "agence-winter-immobilier-gioffredo",
+   "siren": "394227128",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "agency-capitol",
+   "siren": "314398512",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "agency-fabron",
+   "siren": "814646592",
+   "statut": "conforme",
+   "date_publiee": "2015-11-12",
+   "date_registre": "2015-11-12",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=814646592&per_page=1",
+   "sha256": "c662ddb927c184c92007337ad6238c5685be4e80ee902ea5a07844c4e19a8eb0"
+  },
+  {
+   "agence": "agit",
+   "siren": "442281127",
+   "statut": "conforme",
+   "date_publiee": "2002-06-01",
+   "date_registre": "2002-06-01",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=442281127&per_page=1",
+   "sha256": "ddfb23e832fce040d4f38799ad2623bbb80bfa88547836644580a460357796e3"
+  },
+  {
+   "agence": "aifel-immobilier",
+   "siren": "495165250",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "akorimmo-nice-centre",
+   "siren": "511186363",
+   "statut": "conforme",
+   "date_publiee": "2009-03-18",
+   "date_registre": "2009-03-18",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=511186363&per_page=1",
+   "sha256": "901b0d47594b083de5bb641f8a660d9723580e26e8cbf1dd6aceb5317a8bee12"
+  },
+  {
+   "agence": "akorimmo-nice-nord",
+   "siren": "511186363",
+   "statut": "conforme",
+   "date_publiee": "2009-03-18",
+   "date_registre": "2009-03-18",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=511186363&per_page=1",
+   "sha256": "901b0d47594b083de5bb641f8a660d9723580e26e8cbf1dd6aceb5317a8bee12"
+  },
+  {
+   "agence": "ang-immobilier",
+   "siren": "817573181",
+   "statut": "conforme",
+   "date_publiee": "2016-01-04",
+   "date_registre": "2016-01-04",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=817573181&per_page=1",
+   "sha256": "1191aa26947f16915d760a2a082cb21122fdf2cf34b44d8428aaf87d4ffbcd0b"
+  },
+  {
+   "agence": "antares-conseil-nathalie-mille",
+   "siren": "501778245",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "aparte-immobilier",
+   "siren": "817660897",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "arthurimmo",
+   "siren": "804806412",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "arthurimmo-com-lmi-la-maison-immobiliere",
+   "siren": "804806412",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "ashley-parker-agence-carre-d-or",
+   "siren": "443739784",
+   "statut": "conforme",
+   "date_publiee": "2002-10-14",
+   "date_registre": "2002-10-14",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=443739784&per_page=1",
+   "sha256": "e802a6bf3a4c6abd5340c5cbd1f7cdc90f471c33a16fcb900e0b14d332eb4c71"
+  },
+  {
+   "agence": "ashley-parker-agence-cimiez",
+   "siren": "443739784",
+   "statut": "conforme",
+   "date_publiee": "2002-10-14",
+   "date_registre": "2002-10-14",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=443739784&per_page=1",
+   "sha256": "e802a6bf3a4c6abd5340c5cbd1f7cdc90f471c33a16fcb900e0b14d332eb4c71"
+  },
+  {
+   "agence": "ashley-parker-agence-le-port",
+   "siren": "443739784",
+   "statut": "conforme",
+   "date_publiee": "2002-10-14",
+   "date_registre": "2002-10-14",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=443739784&per_page=1",
+   "sha256": "e802a6bf3a4c6abd5340c5cbd1f7cdc90f471c33a16fcb900e0b14d332eb4c71"
+  },
+  {
+   "agence": "ashley-parker-agence-mont-boron",
+   "siren": "443739784",
+   "statut": "conforme",
+   "date_publiee": "2002-10-14",
+   "date_registre": "2002-10-14",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=443739784&per_page=1",
+   "sha256": "e802a6bf3a4c6abd5340c5cbd1f7cdc90f471c33a16fcb900e0b14d332eb4c71"
+  },
+  {
+   "agence": "belgravia",
+   "siren": "804817666",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "bellevue-gestion",
+   "siren": "944218478",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "blue-residences",
+   "siren": "809672710",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "bomarche",
+   "siren": "394928576",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "borne-et-delaunay-valperga",
+   "siren": "971800735",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "cabinet-agir-gestion-locative-et-transaction-immobiliere",
+   "siren": "442281127",
+   "statut": "conforme",
+   "date_publiee": "2002-06-01",
+   "date_registre": "2002-06-01",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=442281127&per_page=1",
+   "sha256": "ddfb23e832fce040d4f38799ad2623bbb80bfa88547836644580a460357796e3"
+  },
+  {
+   "agence": "cabinet-amandola",
+   "siren": "422482570",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "cabinet-assalit-syndic",
+   "siren": "431430297",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "cabinet-borne-et-delaunay",
+   "siren": "971800735",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "cabinet-cordier",
+   "siren": "397422833",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "cabinet-cordier-bd-virgile-barel",
+   "siren": "397422833",
+   "statut": "conforme",
+   "date_publiee": "1994-06-17",
+   "date_registre": "1994-06-17",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=397422833&per_page=1",
+   "sha256": "d50e630428daf6d75f02b138e6c9dc7a640f2e780be6628a9a3eaabdad1e1ceb"
+  },
+  {
+   "agence": "cabinet-deger",
+   "siren": "333499986",
+   "statut": "conforme",
+   "date_publiee": "1985-09-16",
+   "date_registre": "1985-09-16",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=333499986&per_page=1",
+   "sha256": "c8c4a523a1a0294f229afe40af3da26169a6b706a9a99539f767b70f6a71fd87"
+  },
+  {
+   "agence": "cabinet-merengone-associes",
+   "siren": "533987293",
+   "statut": "conforme",
+   "date_publiee": "2011-08-01",
+   "date_registre": "2011-08-01",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=533987293&per_page=1",
+   "sha256": "94ffb9aa9ee7cc3a9fa528927681535e4936c933625e9303fc4f6ed45ba98e01"
+  },
+  {
+   "agence": "cabinet-rasori",
+   "siren": "441695657",
+   "statut": "conforme",
+   "date_publiee": "2002-04-08",
+   "date_registre": "2002-04-08",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=441695657&per_page=1",
+   "sha256": "e7b218feb0c65694f5679babd0b4b08a9feec7ba6750a2e98fa5e3aafec662ae"
+  },
+  {
+   "agence": "cabinet-reynier",
+   "siren": "339972804",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "cabinet-vogue",
+   "siren": "502612815",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "cabinet-vogue-bd-victor-hugo",
+   "siren": "502612815",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "century-21-gilles-bosse-immobilier",
+   "siren": "453784258",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "century-21-gilles-bosse-immobilier-pessicart",
+   "siren": "453784258",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "century-21-lafage-horeca-commerces",
+   "siren": "839358454",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "century-21-lafage-promenade",
+   "siren": "478261233",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "century-21-lafage-transactions",
+   "siren": "478261233",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "century-21-lafage-transactions-nice-bonaparte",
+   "siren": "478261233",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "century-21-lafage-transactions-nice-mont-boron",
+   "siren": "478261233",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "cimiez-immobilier",
+   "siren": "510085798",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "cimiez-residences-boulevard-de-cimiez",
+   "siren": "809672710",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "cimiez-residences-cap-de-croix",
+   "siren": "809672710",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "citya-dalbera-gestion",
+   "siren": "380435248",
+   "statut": "conforme",
+   "date_publiee": "1991-01-02",
+   "date_registre": "1991-01-02",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=380435248&per_page=1",
+   "sha256": "ea0d3bcbb3b3468314fc6e416e306e4dacfd1b36628d75f38ef2fe63df79ea0c"
+  },
+  {
+   "agence": "confiance-immobiliere",
+   "siren": "503449779",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "confiance-immobiliere-av-de-la-californie",
+   "siren": "503449779",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "cot-ouest-immobilier-napoleon-iii",
+   "siren": "451688949",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "cot-ouest-immobilier-nice-la-lanterne",
+   "siren": "451688949",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "cot-ouest-real-nice",
+   "siren": "451688949",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "cote-riviera-agence-massena",
+   "siren": "503698664",
+   "statut": "conforme",
+   "date_publiee": "2008-04-01",
+   "date_registre": "2008-04-01",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=503698664&per_page=1",
+   "sha256": "18ad559eadedfa75964e6030e8329a7b58d704622d0ffd1aa322da806518565e"
+  },
+  {
+   "agence": "cote-sea-immobilier",
+   "siren": "401119169",
+   "statut": "conforme",
+   "date_publiee": "1995-05-09",
+   "date_registre": "1995-05-09",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=401119169&per_page=1",
+   "sha256": "42e57096ea958e0c1236c53f86e97e0ac23a39064a2e41af8c99ca9cc4b774ed"
+  },
+  {
+   "agence": "cp-immo-massena",
+   "siren": "834288490",
+   "statut": "conforme",
+   "date_publiee": "2017-12-22",
+   "date_registre": "2017-12-22",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=834288490&per_page=1",
+   "sha256": "dc6cd816317b8f913cda6fcfaba5e97eb6070270eb8b172e6305cd85cb32ad51"
+  },
+  {
+   "agence": "de-portu-immobilier",
+   "siren": "502419377",
+   "statut": "conforme",
+   "date_publiee": "2008-01-02",
+   "date_registre": "2008-01-02",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=502419377&per_page=1",
+   "sha256": "be4bd087575eaf6ae656a4fbce8cd1b30d4a9a7cb3fb13d6b4b8e9fb0cd04aab"
+  },
+  {
+   "agence": "easy-property-fabron",
+   "siren": "510085798",
+   "statut": "conforme",
+   "date_publiee": "2008-10-01",
+   "date_registre": "2008-10-01",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=510085798&per_page=1",
+   "sha256": "5af4973907530c6c5d0d69e5705c1765a3b5d4a49de3bfb62d85a8713a8db9dd"
+  },
+  {
+   "agence": "engel-volkers-nice",
+   "siren": "808801955",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "etude-lotte-gallo",
+   "siren": "491096491",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "fit-immobilier",
+   "siren": "342698008",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "fit-immobilier-port",
+   "siren": "342698008",
+   "statut": "conforme",
+   "date_publiee": "1987-10-14",
+   "date_registre": "1987-10-14",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=342698008&per_page=1",
+   "sha256": "8d3f7febab0adcc3d23a41167951dc5b05ea52bcf6d008103fb0103451e24739"
+  },
+  {
+   "agence": "foncia-nice-est",
+   "siren": "503698664",
+   "statut": "conforme",
+   "date_publiee": "2008-04-01",
+   "date_registre": "2008-04-01",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=503698664&per_page=1",
+   "sha256": "18ad559eadedfa75964e6030e8329a7b58d704622d0ffd1aa322da806518565e"
+  },
+  {
+   "agence": "foncia-nice-ouest",
+   "siren": "503698664",
+   "statut": "conforme",
+   "date_publiee": "2008-04-01",
+   "date_registre": "2008-04-01",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=503698664&per_page=1",
+   "sha256": "18ad559eadedfa75964e6030e8329a7b58d704622d0ffd1aa322da806518565e"
+  },
+  {
+   "agence": "foncia-transaction-riviera-nice-massena",
+   "siren": "503698664",
+   "statut": "conforme",
+   "date_publiee": "2008-04-01",
+   "date_registre": "2008-04-01",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=503698664&per_page=1",
+   "sha256": "18ad559eadedfa75964e6030e8329a7b58d704622d0ffd1aa322da806518565e"
+  },
+  {
+   "agence": "france-properties-real-estate",
+   "siren": "832564470",
+   "statut": "conforme",
+   "date_publiee": "2017-11-01",
+   "date_registre": "2017-11-01",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=832564470&per_page=1",
+   "sha256": "f50587d9f0ee329fecc0ea8e28a03633b38d32b0fcfd5bf6fe94f1a04e21deeb"
+  },
+  {
+   "agence": "french-riviera-property",
+   "siren": "478261233",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "gairaut-immobilier-nice-nord",
+   "siren": "441489416",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "gecko-immobilier-nice-centre",
+   "siren": "490825791",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "gecko-immobilier-nice-port",
+   "siren": "490825791",
+   "statut": "conforme",
+   "date_publiee": "2006-06-23",
+   "date_registre": "2006-06-23",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=490825791&per_page=1",
+   "sha256": "1c7ec3ac7dfe3339a9478ac040f182aed240c6f738c3fcedf3de01a000dc273e"
+  },
+  {
+   "agence": "gestion-cassini",
+   "siren": "400877866",
+   "statut": "conforme",
+   "date_publiee": "1995-05-02",
+   "date_registre": "1995-05-02",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=400877866&per_page=1",
+   "sha256": "d7f3066399a8c776f03f0d2ae018132859c6301246326cf2d6ee510b80235a57"
+  },
+  {
+   "agence": "giletta-immobilier",
+   "siren": "432482933",
+   "statut": "conforme",
+   "date_publiee": "2000-04-27",
+   "date_registre": "2000-04-27",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=432482933&per_page=1",
+   "sha256": "fe63af0021a2173b47ed2fd6f1c4d9cd19027213b4948cf2f69af69c4acded02"
+  },
+  {
+   "agence": "grand-bleu-estate",
+   "siren": "823781760",
+   "statut": "conforme",
+   "date_publiee": "2016-11-08",
+   "date_registre": "2016-11-08",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=823781760&per_page=1",
+   "sha256": "ea73787df04e3619a964050848fd00d71d51e29dd2c480af6521b53e452598c7"
+  },
+  {
+   "agence": "groupe-nice-transactions",
+   "siren": "451454730",
+   "statut": "conforme",
+   "date_publiee": "2004-01-10",
+   "date_registre": "2004-01-10",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=451454730&per_page=1",
+   "sha256": "d41667700677e47d5c5f12c062557a737d7ff8ad5b70a8d9b1ee0569a531b217"
+  },
+  {
+   "agence": "groupe-nice-transactions-est",
+   "siren": "451454730",
+   "statut": "conforme",
+   "date_publiee": "2004-01-10",
+   "date_registre": "2004-01-10",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=451454730&per_page=1",
+   "sha256": "d41667700677e47d5c5f12c062557a737d7ff8ad5b70a8d9b1ee0569a531b217"
+  },
+  {
+   "agence": "gubernatis-immobilier-agence-immobiliere-vente-appartement-maison-vill",
+   "siren": "533987293",
+   "statut": "conforme",
+   "date_publiee": "2011-08-01",
+   "date_registre": "2011-08-01",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=533987293&per_page=1",
+   "sha256": "94ffb9aa9ee7cc3a9fa528927681535e4936c933625e9303fc4f6ed45ba98e01"
+  },
+  {
+   "agence": "home-gestion-service",
+   "siren": "415130616",
+   "statut": "conforme",
+   "date_publiee": "1998-01-07",
+   "date_registre": "1998-01-07",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=415130616&per_page=1",
+   "sha256": "75b6b2d85ca61a6f4ffea89da7ddf7df4506c5c5fd441b1705a7877fdb32e333"
+  },
+  {
+   "agence": "home-on-riviera",
+   "siren": "503310252",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "ici-info-conseil-immobilier",
+   "siren": "441695657",
+   "statut": "conforme",
+   "date_publiee": "2002-04-08",
+   "date_registre": "2002-04-08",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=441695657&per_page=1",
+   "sha256": "e7b218feb0c65694f5679babd0b4b08a9feec7ba6750a2e98fa5e3aafec662ae"
+  },
+  {
+   "agence": "immo-cp-musiciens-rue-verdi",
+   "siren": "834288490",
+   "statut": "conforme",
+   "date_publiee": "2017-12-22",
+   "date_registre": "2017-12-22",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=834288490&per_page=1",
+   "sha256": "dc6cd816317b8f913cda6fcfaba5e97eb6070270eb8b172e6305cd85cb32ad51"
+  },
+  {
+   "agence": "immo-gestion",
+   "siren": "349534115",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "immobilier2nice-maison2nice-gestion2nice",
+   "siren": "813618659",
+   "statut": "conforme",
+   "date_publiee": "2015-09-15",
+   "date_registre": "2015-09-15",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=813618659&per_page=1",
+   "sha256": "907d61f49f161436ef933e786c3aa81f4bb65a7f606c8c81cfd70bbd2277278d"
+  },
+  {
+   "agence": "immobiliere-prestige",
+   "siren": "437613045",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "immobiliere-roseland-nice-ouest",
+   "siren": "422512574",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "immovendu",
+   "siren": "400877866",
+   "statut": "conforme",
+   "date_publiee": "1995-05-02",
+   "date_registre": "1995-05-02",
+   "source_anciennete": "exception_editeur_depot_de_marque",
+   "enseigne_depuis": "2024",
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=400877866&per_page=1",
+   "sha256": "d7f3066399a8c776f03f0d2ae018132859c6301246326cf2d6ee510b80235a57"
+  },
+  {
+   "agence": "l-adresse-cec-cessole-nice-nord",
+   "siren": "350791422",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "l-adresse-cec-gestion",
+   "siren": "350791422",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "l-agence-rivoli",
+   "siren": "798374161",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "l-immobiliere-du-port",
+   "siren": "821286614",
+   "statut": "conforme",
+   "date_publiee": "2016-06-27",
+   "date_registre": "2016-06-27",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=821286614&per_page=1",
+   "sha256": "ccdb5f9fbfaf47ee28e99a5656202ec86730efda6df13166359744db0c2fd089"
+  },
+  {
+   "agence": "la-maison-orea-carre-d-or",
+   "siren": "823781760",
+   "statut": "conforme",
+   "date_publiee": "2016-11-08",
+   "date_registre": "2016-11-08",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=823781760&per_page=1",
+   "sha256": "ea73787df04e3619a964050848fd00d71d51e29dd2c480af6521b53e452598c7"
+  },
+  {
+   "agence": "la-maison-orea-felix-faure",
+   "siren": "823781760",
+   "statut": "conforme",
+   "date_publiee": "2016-11-08",
+   "date_registre": "2016-11-08",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=823781760&per_page=1",
+   "sha256": "ea73787df04e3619a964050848fd00d71d51e29dd2c480af6521b53e452598c7"
+  },
+  {
+   "agence": "la-maison-orea-nice-cimiez-riviera",
+   "siren": "823781760",
+   "statut": "conforme",
+   "date_publiee": "2016-11-08",
+   "date_registre": "2016-11-08",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=823781760&per_page=1",
+   "sha256": "ea73787df04e3619a964050848fd00d71d51e29dd2c480af6521b53e452598c7"
+  },
+  {
+   "agence": "la-maison-orea-nice-nord",
+   "siren": "823781760",
+   "statut": "conforme",
+   "date_publiee": "2016-11-08",
+   "date_registre": "2016-11-08",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=823781760&per_page=1",
+   "sha256": "ea73787df04e3619a964050848fd00d71d51e29dd2c480af6521b53e452598c7"
+  },
+  {
+   "agence": "la-maison-orea-nice-ouest",
+   "siren": "823781760",
+   "statut": "conforme",
+   "date_publiee": "2016-11-08",
+   "date_registre": "2016-11-08",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=823781760&per_page=1",
+   "sha256": "ea73787df04e3619a964050848fd00d71d51e29dd2c480af6521b53e452598c7"
+  },
+  {
+   "agence": "la-maison-orea-nice-port",
+   "siren": "823781760",
+   "statut": "conforme",
+   "date_publiee": "2016-11-08",
+   "date_registre": "2016-11-08",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=823781760&per_page=1",
+   "sha256": "ea73787df04e3619a964050848fd00d71d51e29dd2c480af6521b53e452598c7"
+  },
+  {
+   "agence": "lafayette-transactions",
+   "siren": "478261233",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "lambda-immobilier-bo-marche",
+   "siren": "394928576",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "laugier-properties",
+   "siren": "443739784",
+   "statut": "conforme",
+   "date_publiee": "2002-10-14",
+   "date_registre": "2002-10-14",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=443739784&per_page=1",
+   "sha256": "e802a6bf3a4c6abd5340c5cbd1f7cdc90f471c33a16fcb900e0b14d332eb4c71"
+  },
+  {
+   "agence": "leprince-immobilier",
+   "siren": "801820184",
+   "statut": "conforme",
+   "date_publiee": "2014-03-24",
+   "date_registre": "2014-03-24",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=801820184&per_page=1",
+   "sha256": "1c206a8c4de0e5d23dfe67a4ba4eb74cee016d2c4c8d6d15bed9ebfd68a3b741"
+  },
+  {
+   "agence": "leprince-immobilier-cimiez",
+   "siren": "801820184",
+   "statut": "conforme",
+   "date_publiee": "2014-03-24",
+   "date_registre": "2014-03-24",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=801820184&per_page=1",
+   "sha256": "1c206a8c4de0e5d23dfe67a4ba4eb74cee016d2c4c8d6d15bed9ebfd68a3b741"
+  },
+  {
+   "agence": "les-belles-terres",
+   "siren": "510085798",
+   "statut": "conforme",
+   "date_publiee": "2008-10-01",
+   "date_registre": "2008-10-01",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=510085798&per_page=1",
+   "sha256": "5af4973907530c6c5d0d69e5705c1765a3b5d4a49de3bfb62d85a8713a8db9dd"
+  },
+  {
+   "agence": "m-a-v-developpement-immobilier",
+   "siren": "500769252",
+   "statut": "conforme",
+   "date_publiee": "2007-10-15",
+   "date_registre": "2007-10-15",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=500769252&per_page=1",
+   "sha256": "a9d6b514c5e3f8b2f5afa0c650b41e235d61dc76c243528c15b6ec7ba3670025"
+  },
+  {
+   "agence": "maison-06",
+   "siren": "511186363",
+   "statut": "conforme",
+   "date_publiee": "2009-03-18",
+   "date_registre": "2009-03-18",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=511186363&per_page=1",
+   "sha256": "901b0d47594b083de5bb641f8a660d9723580e26e8cbf1dd6aceb5317a8bee12"
+  },
+  {
+   "agence": "maison-a-nice",
+   "siren": "819687401",
+   "statut": "conforme",
+   "date_publiee": "2016-04-13",
+   "date_registre": "2016-04-13",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=819687401&per_page=1",
+   "sha256": "78839a9bed74ad104403eaf4ee66b390b36e3e2d79e574a9b12aaaa71da31b38"
+  },
+  {
+   "agence": "midem-nice-ouest-immobilier",
+   "siren": "439100934",
+   "statut": "conforme",
+   "date_publiee": "2001-09-01",
+   "date_registre": "2001-09-01",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=439100934&per_page=1",
+   "sha256": "59bcb7b4650c92aad303f19353ab77152e6db3f45b4cce63d9db4782d00bfb21"
+  },
+  {
+   "agence": "miramar-immobilier",
+   "siren": "323113795",
+   "statut": "conforme",
+   "date_publiee": "1981-11-12",
+   "date_registre": "1981-11-12",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=323113795&per_page=1",
+   "sha256": "bbb0f973b3c738b835075d3ffc8726f389697816f0c985fe9e8a99f3384bf456"
+  },
+  {
+   "agence": "mon-reseau-immo",
+   "siren": "539887638",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "nice-carre-d-or",
+   "siren": "832564470",
+   "statut": "conforme",
+   "date_publiee": "2017-11-01",
+   "date_registre": "2017-11-01",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=832564470&per_page=1",
+   "sha256": "f50587d9f0ee329fecc0ea8e28a03633b38d32b0fcfd5bf6fe94f1a04e21deeb"
+  },
+  {
+   "agence": "nice-carre-d-or-immobilier",
+   "siren": "832564470",
+   "statut": "conforme",
+   "date_publiee": "2017-11-01",
+   "date_registre": "2017-11-01",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=832564470&per_page=1",
+   "sha256": "f50587d9f0ee329fecc0ea8e28a03633b38d32b0fcfd5bf6fe94f1a04e21deeb"
+  },
+  {
+   "agence": "nice-nord-immo",
+   "siren": "507939171",
+   "statut": "conforme",
+   "date_publiee": "2008-09-01",
+   "date_registre": "2008-09-01",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=507939171&per_page=1",
+   "sha256": "321e29d0a67fcaa851e09ff99b8e3b57f14b89ee4a23ddf2d7559325ce37da9b"
+  },
+  {
+   "agence": "nice-properties-massena",
+   "siren": "350499877",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "nice-properties-opera",
+   "siren": "350499877",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "nice-properties-promenade",
+   "siren": "350499877",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "norait-immobilier",
+   "siren": "808428783",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "norait-immobilier-rue-cros-de-capeu",
+   "siren": "808428783",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "omaison",
+   "siren": "819687401",
+   "statut": "conforme",
+   "date_publiee": "2016-04-13",
+   "date_registre": "2016-04-13",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=819687401&per_page=1",
+   "sha256": "78839a9bed74ad104403eaf4ee66b390b36e3e2d79e574a9b12aaaa71da31b38"
+  },
+  {
+   "agence": "optimmo",
+   "siren": "431430297",
+   "statut": "conforme",
+   "date_publiee": "2000-05-10",
+   "date_registre": "2000-05-10",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=431430297&per_page=1",
+   "sha256": "12180185487c495a6ee8ed9fe25b1e0ef0010854d5cc1c25717dd49ed55fca0d"
+  },
+  {
+   "agence": "optimmo-arson-agence-immobiliere-a-nice",
+   "siren": "431430297",
+   "statut": "conforme",
+   "date_publiee": "2000-05-10",
+   "date_registre": "2000-05-10",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=431430297&per_page=1",
+   "sha256": "12180185487c495a6ee8ed9fe25b1e0ef0010854d5cc1c25717dd49ed55fca0d"
+  },
+  {
+   "agence": "optimmo-syndic-gestion-nice-ouest",
+   "siren": "431430297",
+   "statut": "conforme",
+   "date_publiee": "2000-05-10",
+   "date_registre": "2000-05-10",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=431430297&per_page=1",
+   "sha256": "12180185487c495a6ee8ed9fe25b1e0ef0010854d5cc1c25717dd49ed55fca0d"
+  },
+  {
+   "agence": "palais-immobilier-agence-de-nice-saint-antoine-ginestiere",
+   "siren": "814646592",
+   "statut": "conforme",
+   "date_publiee": "2015-11-12",
+   "date_registre": "2015-11-12",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=814646592&per_page=1",
+   "sha256": "c662ddb927c184c92007337ad6238c5685be4e80ee902ea5a07844c4e19a8eb0"
+  },
+  {
+   "agence": "palais-immobilier-agence-du-vieux-nice",
+   "siren": "391026531",
+   "statut": "conforme",
+   "date_publiee": "1993-04-15",
+   "date_registre": "1993-04-15",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=391026531&per_page=1",
+   "sha256": "6dfab385abbebb0ae66f44463b3ab8092bdefd373ed8b0d7c93f454ce6cb615c"
+  },
+  {
+   "agence": "palais-immobilier-araucaria",
+   "siren": "814646592",
+   "statut": "conforme",
+   "date_publiee": "2015-11-12",
+   "date_registre": "2015-11-12",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=814646592&per_page=1",
+   "sha256": "c662ddb927c184c92007337ad6238c5685be4e80ee902ea5a07844c4e19a8eb0"
+  },
+  {
+   "agence": "palais-immobilier-liberation",
+   "siren": "391026531",
+   "statut": "conforme",
+   "date_publiee": "1993-04-15",
+   "date_registre": "1993-04-15",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=391026531&per_page=1",
+   "sha256": "6dfab385abbebb0ae66f44463b3ab8092bdefd373ed8b0d7c93f454ce6cb615c"
+  },
+  {
+   "agence": "palais-immobilier-prestige-agence-de-nice-port-mont-boron",
+   "siren": "814646592",
+   "statut": "conforme",
+   "date_publiee": "2015-11-12",
+   "date_registre": "2015-11-12",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=814646592&per_page=1",
+   "sha256": "c662ddb927c184c92007337ad6238c5685be4e80ee902ea5a07844c4e19a8eb0"
+  },
+  {
+   "agence": "postillon-immobilier",
+   "siren": "797669413",
+   "statut": "conforme",
+   "date_publiee": "2013-10-01",
+   "date_registre": "2013-10-01",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=797669413&per_page=1",
+   "sha256": "3dedf0a007865cb0c573fdc7cb8b948660c4573e8ab929d791439a487d0bb705"
+  },
+  {
+   "agence": "postillon-patrimoine",
+   "siren": "797669413",
+   "statut": "conforme",
+   "date_publiee": "2013-10-01",
+   "date_registre": "2013-10-01",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=797669413&per_page=1",
+   "sha256": "3dedf0a007865cb0c573fdc7cb8b948660c4573e8ab929d791439a487d0bb705"
+  },
+  {
+   "agence": "resid-immo",
+   "siren": "399834373",
+   "statut": "conforme",
+   "date_publiee": "1995-02-02",
+   "date_registre": "1995-02-02",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=399834373&per_page=1",
+   "sha256": "ee73e0175f81cc238b1abd71a3da9ee09fa8e5da3608c3e26bb0d18d396ed08b"
+  },
+  {
+   "agence": "sas-reutter-invest",
+   "siren": "984852533",
+   "statut": "conforme",
+   "date_publiee": "2024-01-24",
+   "date_registre": "2024-01-24",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=984852533&per_page=1",
+   "sha256": "64587b3794c75bacb3498e6e2d63919ee875c01b7601a3c33f728c24f2feb330"
+  },
+  {
+   "agence": "sixieme-avenue-nice-liberation",
+   "siren": "803291418",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "sixieme-avenue-nice-port",
+   "siren": "803291418",
+   "statut": "conforme",
+   "date_publiee": "2014-06-27",
+   "date_registre": "2014-06-27",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=803291418&per_page=1",
+   "sha256": "09a02af4cac9ae7e974691a96768f2b0196aff6f3f07e4b942c2e0d5f4b0b4d7"
+  },
+  {
+   "agence": "sixieme-avenue-nice-port-rue-bonaparte",
+   "siren": "803291418",
+   "statut": "conforme",
+   "date_publiee": "2014-06-27",
+   "date_registre": "2014-06-27",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=803291418&per_page=1",
+   "sha256": "09a02af4cac9ae7e974691a96768f2b0196aff6f3f07e4b942c2e0d5f4b0b4d7"
+  },
+  {
+   "agence": "square-habitat-nice",
+   "siren": "449530203",
+   "statut": "registre_injoignable",
+   "erreur": "HTTPError"
+  },
+  {
+   "agence": "square-habitat-nice-republique",
+   "siren": "449530203",
+   "statut": "conforme",
+   "date_publiee": "2003-08-01",
+   "date_registre": "2003-08-01",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=449530203&per_page=1",
+   "sha256": "4ccbfaa920fa250c9a404dd404c40f5aff74c2059eb1170f4aec9fc6cbc98d82"
+  },
+  {
+   "agence": "square-habitat-transaction-nice-gambetta",
+   "siren": "449530203",
+   "statut": "conforme",
+   "date_publiee": "2003-08-01",
+   "date_registre": "2003-08-01",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=449530203&per_page=1",
+   "sha256": "4ccbfaa920fa250c9a404dd404c40f5aff74c2059eb1170f4aec9fc6cbc98d82"
+  },
+  {
+   "agence": "tetra-finance",
+   "siren": "492556436",
+   "statut": "conforme",
+   "date_publiee": "2006-10-26",
+   "date_registre": "2006-10-26",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=492556436&per_page=1",
+   "sha256": "b2272426630af00f3714d30dc0d364d880f7644f5474160d196fcb2bada1ef60"
+  },
+  {
+   "agence": "turner-consultant",
+   "siren": "487971681",
+   "statut": "conforme",
+   "date_publiee": "2006-01-02",
+   "date_registre": "2006-01-02",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=487971681&per_page=1",
+   "sha256": "6323e525574cc87c929727006d13fb467a03382b2fb208e0caf4218ab7045221"
+  },
+  {
+   "agence": "turner-international-real-estate-consulting",
+   "siren": "487971681",
+   "statut": "conforme",
+   "date_publiee": "2006-01-02",
+   "date_registre": "2006-01-02",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=487971681&per_page=1",
+   "sha256": "6323e525574cc87c929727006d13fb467a03382b2fb208e0caf4218ab7045221"
+  },
+  {
+   "agence": "viager-europe-cabinet-daubry",
+   "siren": "414535575",
+   "statut": "conforme",
+   "date_publiee": "1997-11-19",
+   "date_registre": "1997-11-19",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=414535575&per_page=1",
+   "sha256": "ad1bdf6d98c29a1d1877084d49f329ee4aae41eecad94cce53225b9aa17b6803"
+  },
+  {
+   "agence": "vincent-bosse-immobilier",
+   "siren": "823915954",
+   "statut": "conforme",
+   "date_publiee": "2016-11-23",
+   "date_registre": "2016-11-23",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=823915954&per_page=1",
+   "sha256": "7a92796335650ce44d7b4bd4ed001ebc46ca88bda5a036d43133a44b1ab3d2df"
+  },
+  {
+   "agence": "votre-agence-immo",
+   "siren": "507939171",
+   "statut": "conforme",
+   "date_publiee": "2008-09-01",
+   "date_registre": "2008-09-01",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=507939171&per_page=1",
+   "sha256": "321e29d0a67fcaa851e09ff99b8e3b57f14b89ee4a23ddf2d7559325ce37da9b"
+  },
+  {
+   "agence": "votre-agence-immo-nice-est",
+   "siren": "507939171",
+   "statut": "conforme",
+   "date_publiee": "2008-09-01",
+   "date_registre": "2008-09-01",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=507939171&per_page=1",
+   "sha256": "321e29d0a67fcaa851e09ff99b8e3b57f14b89ee4a23ddf2d7559325ce37da9b"
+  },
+  {
+   "agence": "votre-agence-immo-nice-nord",
+   "siren": "507939171",
+   "statut": "conforme",
+   "date_publiee": "2008-09-01",
+   "date_registre": "2008-09-01",
+   "source_anciennete": "registre_des_entreprises",
+   "enseigne_depuis": null,
+   "preuve": "https://recherche-entreprises.api.gouv.fr/search?q=507939171&per_page=1",
+   "sha256": "321e29d0a67fcaa851e09ff99b8e3b57f14b89ee4a23ddf2d7559325ce37da9b"
+  }
+ ],
+ "counts": {
+  "conforme": 88,
+  "siren_non_publie": 1,
+  "registre_injoignable": 63
+ },
+ "limite": "le registre donne la date de création de la société, pas celle de l’enseigne ; une enseigne récente exploitée par une société ancienne ne peut pas être détectée ainsi"
+}

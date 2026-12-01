@@ -1,0 +1,801 @@
+{
+ "counts": {
+  "lu": 19,
+  "contenu_insuffisant (page dynamique ?)": 1
+ },
+ "rows": [
+  {
+   "agence": "aequalis-immobilier-a-saint-laurent-du-var",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://medias.twimmopro.com/agencetwimmonet/378/378/5e4283b19b793ab85500834e-bareme.pdf",
+   "utc": "2026-12-01T10:29:27+00:00",
+   "http": 200,
+   "sha256": "671fb177f44fe6ed2fadd65f70d664143ec4cc6231005545ba058d3ebe52d23e",
+   "bytes": 97513,
+   "format": "pdf",
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "AEQUALIS IMMOBILIER TARIFS DES HONORAIRES Saint Laurent du Var le, 01/01/2020 LOCATION DE LOCAUX COMMERCIAUX : 15% HT soit 18% TTC du loyer triennal hors taxes à la charge du preneur. Honoraires de réd…",
+    "…e, 01/01/2020 LOCATION DE LOCAUX COMMERCIAUX : 15% HT soit 18% TTC du loyer triennal hors taxes à la charge du preneur. Honoraires de rédaction de bail : 500 € HT soit 6000 € TTC à la charge exclusive de preneur. LOCATION DE LOCAUX PROFESSIONNELS 16% HT soit 19.2% TTC du loyer annuel hors taxes. Honoraires de rédaction d…",
+    "…C à la charge exclusive de preneur. LOCATION DE LOCAUX PROFESSIONNELS 16% HT soit 19.2% TTC du loyer annuel hors taxes. Honoraires de rédaction de bail : 500 € HT soit 600 € TTC à la charge exclusive du preneur. LOCATION A USAGE D’HABITATION A la charge du locataire : - Prestations de visite, de constitution du dossier e…"
+   ]
+  },
+  {
+   "agence": "agence-de-cagnes",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème trouvé mais illisible par notre outil : 20 sur 100 (valeur fixe)",
+     "points": "20",
+     "max": "100",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://www.agencedecagnes.com/en/legals/fees",
+   "utc": "2026-12-01T10:29:28+00:00",
+   "http": 200,
+   "sha256": "9c0037815967a590158213d981b908f2d01b620633ea551cbe12f6233987d994",
+   "bytes": 32435,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": []
+  },
+  {
+   "agence": "agence-immo-sud-av-des-oliviers",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "0",
+     "max": "30",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://www.agenceimmo-sud.com/honoraires",
+   "utc": "2026-12-01T10:29:29+00:00",
+   "http": 200,
+   "sha256": "13787864c565abb71b6623130d856cfc10be004d8ea20a14471a199db1f30a89",
+   "bytes": 185285,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "Honoraires | Agence Immo-Sud Espace propriétaire 0 fr Menu Accueil ACHETER Retour Appartements Maisons & Villas Terrains Garages / Parkings Locaux commerciaux Neuf Louer …",
+    "…MBERANNONCES% annonces\"> Voir les 30 annonces Réinitialiser Faites estimer votre bien par un professionnel Estimer votre bien Agence immobilière Cagnes-sur-Mer Honoraires Maison Appartement Type de mandat: Tous types de mandat Prix de vente Valeur 149 000 € 9 000 € 150 000 € - 999 999 € 6 % > 1 000 000 € 5 % Parking/Garage/Box T…",
+    "…ue de Nice 06800 Cagnes-sur-Mer Restons connectés Agence membre Adhérents Nos partenaires Mentions légales Admin POLITIQUE DE PROTECTION DES DONNÉES - RGPD Nos honoraires Politique RGPD Cookies © 2026 | Tous droits réservés Réalisé par Comme beaucoup, notre site utilise les cookies On aimerait vous accompagner pendant votre visi…"
+   ]
+  },
+  {
+   "agence": "agence-immobiliere-lamy-prom-de-la-plage",
+   "page": "site",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "0",
+     "max": "67",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "0",
+     "max": "30",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "0",
+     "max": "34",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://www.lamy-immobilier.fr/nos-agences-immobilieres/alpes-maritimes-06/cagnes-sur-mer-06800/lamy-cagnes-sur-mer",
+   "utc": "2026-12-01T10:29:30+00:00",
+   "http": 200,
+   "sha256": "95b04b58c279d705ffd70a55775f29ec2fef34afde602afac43814d6c70aae86",
+   "bytes": 79563,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": []
+  },
+  {
+   "agence": "agence-port-immo",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "48",
+     "max": "48",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://medias.twimmopro.com/agencetwimmonet/653/653/67bf298aa113f0e7170c6b25-bareme.pdf",
+   "utc": "2026-12-01T10:29:31+00:00",
+   "http": 200,
+   "sha256": "05c96997ff21271e73dfb2d1aa5a8ffe20c1925a19836faf2047e467111608de",
+   "bytes": 52910,
+   "format": "pdf",
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "BAREME DES HONORAIRES DE L'AGENCE BAREME DES HONORAIRES DE L'AGENCE TRANSACTION VENTE, LOCATION ET LOCAUX COMMERCIAUX TRANSACTION VENTE, LOCATION ET LOCAUX COMMERCIAUX Tarifs applic…",
+    "… LOCAUX COMMERCIAUX TRANSACTION VENTE, LOCATION ET LOCAUX COMMERCIAUX Tarifs applicables au 01/01/2025 Pour un prix de vente inférieur ou égal à 130000 € : 6 % TTC avec une rémunération forfaitaire minimale de 8000 € TTC. Pour un prix de vente supérieur ou égal à 130000 € : 6 % TTC du prix de vente. Principe du non-cumul …",
+    "…on forfaitaire minimale de 8000 € TTC. Pour un prix de vente supérieur ou égal à 130000 € : 6 % TTC du prix de vente. Principe du non-cumul : l'application des honoraires prévus pour une tranche de prix est exclusive des autres tranches. Nos honoraires sont immédiatement exigibles le jour où la vente est eﬀectivement conclue et …"
+   ]
+  },
+  {
+   "agence": "angelique-agency-agence-immobiliere-vence",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://medias.twimmopro.com/agencetwimmonet/977/977/67e3db716b549ab97504f6b7-bareme.pdf",
+   "utc": "2026-12-01T10:29:32+00:00",
+   "http": 200,
+   "sha256": "2ae010c151d2583bd633fd13ab19befac432838cb0228a8fef912e7c9c9149e7",
+   "bytes": 189907,
+   "format": "pdf",
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "… 91 20 - P . 06 01 57 24 44 - info@angeliqueagency.com - www.angeliqueagency.com RCS Grasse B 929 102 838 - Code NAF 6831Z - SIRET 929 102 838 00018 Barème des Honoraires Transactions Remplace et annule le barème précédent pour tous les nouveaux mandats de vente qui commencent au 01-08-2024 ou ultérieur HONORAIRES DE VENTES DE B…",
+    "…écédent pour tous les nouveaux mandats de vente qui commencent au 01-08-2024 ou ultérieur HONORAIRES DE VENTES DE BIENS IMMOBILIERS DANS L’ ANCIEN PRIX DU BIEN HT TTC Jusqu’à 80 000 € 7% Avec un minima de 6 000 Euros 8,4% De 80 001 € à 100 000 € 6,4% Avec un minima de 6 000 Euros 8% De 100 001 € à 250 000 € 4,8% Avec un …",
+    "…es taux s’entendent TVA Comprise 10% Vente Terrain € Ces taux s’entendent TVA Comprise 10% • Avis de valeur comprenant : Etude du marché avec Mandat de Vente : Honoraires offerts • Avis de valeur comprenant Etude du marché sans Mandat de Vente : Honoraires 150 €TTC Note : les avis de valeurs sont proposés dans un rayon de 15km a…"
+   ]
+  },
+  {
+   "agence": "cabinet-europazur-av-de-nice",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème trouvé mais illisible par notre outil : 20 sur 100 (valeur fixe)",
+     "points": "20",
+     "max": "100",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://api.apimo.pro/document_agency/21153?secret=0829c88b65",
+   "utc": "2026-12-01T10:29:33+00:00",
+   "http": 200,
+   "sha256": "1fb90d239678fef60b1aa24cd784eae623884d06370661fec18a2231e48e37fc",
+   "bytes": 199797,
+   "format": "pdf",
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "Barème des honoraires de transaction (Immeubles et fonds de commerce) Pour un prix de vente inférieur à 120 000 € TTC : 7.5% TTC du prix de vente avec un minimum de 5 500 € TTC 7 % …",
+    "… de transaction (Immeubles et fonds de commerce) Pour un prix de vente inférieur à 120 000 € TTC : 7.5% TTC du prix de vente avec un minimum de 5 500 € TTC 7 % TTC pour les copropriétaires EUROPAZUR Pour un prix de vente compris entre 120 000 € TTC et 149 999 € TTC : 7% TTC du prix de vente 6,5% TTC pour les copropriétair…",
+    "…ompris entre 120 000 € TTC et 149 999 € TTC : 7% TTC du prix de vente 6,5% TTC pour les copropriétaires EUROPAZUR Pour un prix de vente compris entre 150 000 € TTC et 199 999 € TTC : 6.5% TTC du prix de vente 6% TTC pour les copropriétaires EUROPAZUR Pour un prix de vente compris entre 200 000 € TTC et 399 999 € TTC : 6 %…"
+   ]
+  },
+  {
+   "agence": "chez-soi-immo-a-cagnes-sur-mer",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "48",
+     "max": "48",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://medias.twimmopro.com/agencetwimmonet/633/633/64efacb147541100690e5ac7-bareme.pdf",
+   "utc": "2026-12-01T10:29:34+00:00",
+   "http": 200,
+   "sha256": "bbc6232f7497585463b737159a209745451abfca255cc459664e90be73a228c9",
+   "bytes": 157290,
+   "format": "pdf",
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "TABLEAU D’HONORAIRES D’AGENCE TTC Au 01 Août 2020, T.V.A. en vigueur 20% Vente appartement, Villa, Vente Viager Vente Terrain Vente Parking, garage, cave Vente Droit au bail ou Fon…",
+    "…² Bailleur + 3 € /m²Locataire Location garage (bail et état des lieux compris) Forfait de 150 € pour le locataire Forfait de 150 € pour le propriétaire (1) Les honoraires affichés sont à la charge du vendeur, cependant, dans certains cas, à la demande du mandant, les honoraires pourront être à la signature du mandat à la charge …",
+    "…t, les honoraires pourront être à la signature du mandat à la charge de l’acquéreur, ils seront précisés dans ce sens sur le mandat de vente.(2) Le montant des honoraires pourra être arrondi au millier.(3) Il est précisé ici, qu’après c oncertation de la mission, le mandant et le ou les mandataires conviennent librement de la ba…"
+   ]
+  },
+  {
+   "agence": "delain-immobilier-cagnes-sur-mer",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://medias.twimmopro.com/agencetwimmonet/515/515/63653fe25d34210e6500834d-bareme.pdf",
+   "utc": "2026-12-01T10:29:36+00:00",
+   "http": 200,
+   "sha256": "7bd46ccc4959ac7c8bea71698f376d94b6620d90929bb2f5b7085afaf357b809",
+   "bytes": 79274,
+   "format": "pdf",
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "HONORAIRES D’AGENCE 2022 SERVICE LOCATION GESTION. Honoraires de gestion saisonnières : 25% TTC du Loyer. SERVICE TRANSACTIONS. Pour les appartements et villas De 0 à 60.…",
+    "…RVICE LOCATION GESTION. Honoraires de gestion saisonnières : 25% TTC du Loyer. SERVICE TRANSACTIONS. Pour les appartements et villas De 0 à 60.000 €uros :8,40% TTC. De 60.001 à 150.000 €uros : 7,20%TTC. Au delà de 150.000 €uros : 5%TTC. Pour Les Terrains : 10% TTC."
+   ]
+  },
+  {
+   "agence": "immobiliere-villette",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "48",
+     "max": "48",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://visuels.twimmo.net/bareme/1026/1026/688c6948852287dfe907c923-bareme.pdf",
+   "utc": "2026-12-01T10:29:38+00:00",
+   "http": 200,
+   "sha256": "50b214a450d6eb37e2aabef2139865182d8c9f5d32b1ff54e7140b0af61218c3",
+   "bytes": 228952,
+   "format": "pdf",
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "HONORAIRES DE L'AGENCE TRANSACTION Tarifs applicables au 01 janvier 2025 TRANSACTION VENTE Principe du non-cumul : l'application des honoraires prévus pour une tranche de…",
+    "…u 01 janvier 2025 TRANSACTION VENTE Principe du non-cumul : l'application des honoraires prévus pour une tranche de prix est exclusive des autres tranches. Nos honoraires sont immédiatement exigibles le jour où la vente est effectivement conclue et constatée dans un seul acte écrit contenant l’engagement des parties. Le redevabl…",
+    "…immédiatement exigibles le jour où la vente est effectivement conclue et constatée dans un seul acte écrit contenant l’engagement des parties. Le redevable des honoraires est le Mandant (vendeur) ou l'acquéreur selon ce qui est prévu au mandat. Prestations Proposées : Honoraires TTC : Vente : Modalités (%, forfait, tranches) : A…"
+   ]
+  },
+  {
+   "agence": "k-m-commercialisation",
+   "page": "site",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "0",
+     "max": "67",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "0",
+     "max": "30",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "0",
+     "max": "34",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://www.km-immobilier.fr/",
+   "utc": "2026-12-01T10:29:39+00:00",
+   "http": 200,
+   "sha256": "3a532e46f70bad830efbc6e385598b363c89b323eb48afca7f2f33963e86d386",
+   "bytes": 69883,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": []
+  },
+  {
+   "agence": "l-agence-privee-immobilier",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "48",
+     "max": "48",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://files.netty.immo/file/company55874oif/1446/48oY4/bareme_honoraires_lagenceprivee_01_02_2025_1.pdf",
+   "utc": "2026-12-01T10:29:40+00:00",
+   "http": 200,
+   "sha256": "47fbcc2f78c7c78ad54cad7d027a4d71f8235f5de40101511be4759adc4611e6",
+   "bytes": 280056,
+   "format": "pdf",
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "HONORAIRES DE TRANSACTION (honoraires au 01/02/2025) *TVA au taux en vigueur de 20% incluse. En cas d'inter-cabinet, nos honoraires ne dépasseront pas les valeurs exprimé…",
+    "… ne dépasseront pas les valeurs exprimées au présent barème ainsi que la valeur indiquée sur le mandat de vente et/ou de recherche consenti par le mandant. Ces honoraires comprennent les prestations de visite, de négociation et de construction de dossier de vente. TYPE DE BIEN PRIX DE VENTE HONORAIRES maximums pratiqués TTC* EN …",
+    "…estations de visite, de négociation et de construction de dossier de vente. TYPE DE BIEN PRIX DE VENTE HONORAIRES maximums pratiqués TTC* EN % DU PRIX DE VENTE A LA CHARGE DU FORFAIT MINIMUM Appartements / Maisons 0 € 700 000 € 6 % VENDEUR ou ACQUEREUR 7 000 € > 700 000 € 5 % VENDEUR ou ACQUEREUR Caves, Parkings, Garages 10 % VEN…"
+   ]
+  },
+  {
+   "agence": "la-pinede-immobilier-cagnes-sur-mer",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "48",
+     "max": "48",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://medias.twimmopro.com/agencetwimmonet/852/852/60b8ac5a5d34213cdd00834d-bareme.pdf",
+   "utc": "2026-12-01T10:29:41+00:00",
+   "http": 200,
+   "sha256": "007402d45c2b66aadf37fcb708de502a4bb704982742fe49b6182e44f4bf6b8a",
+   "bytes": 186305,
+   "format": "pdf",
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "…2 84 info@pinede-immobilier.com www.pinede-immobilier.com R.C.S. Antibes 788 714 418 – CPI : 0605 2018 000 026 128 délivrée par la CCI Nice Côte d’Azur TABLEAU HONORAIRES D’AGENCE Au 1er Avril 2017. TVA en vigueur 20% TRANSACTION REMUNERATION -VENTE APPARTEMENT ET VILLA 5% TTC DU PRIX DE VENTE AVEC UN FORFAIT MINIMUM DE 7.000 EU…",
+    "…GENCE Au 1er Avril 2017. TVA en vigueur 20% TRANSACTION REMUNERATION -VENTE APPARTEMENT ET VILLA 5% TTC DU PRIX DE VENTE AVEC UN FORFAIT MINIMUM DE 7.000 EUROS TTC -VENTE TERRAIN 10% TTC DU PRIX DE VENTE -VENTE MURS COMMERCIAUX 10% TTC DU PRIX DE VENTE -VENTE GARAGE 15% TTC OU UN FORFAIT MINIMUM DE 2.500 EUROS TTC Les Man…",
+    "… DU PRIX DE VENTE -VENTE MURS COMMERCIAUX 10% TTC DU PRIX DE VENTE -VENTE GARAGE 15% TTC OU UN FORFAIT MINIMUM DE 2.500 EUROS TTC Les Mandats de vente dont les honoraires sont à la charge de l’acquéreur apparaîtront en pourcentage sur les publicités. LOCATION REMUNERATION LOCATION D’HABITATION VIDE OU MEUBLES (soumis à la loi du…"
+   ]
+  },
+  {
+   "agence": "la-residence-agence-immobiliere-a-cagnes-sur-mer",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "48",
+     "max": "48",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://www.laresidence.fr/agences-immobilieres/cagnes-sur-mer/bareme",
+   "utc": "2026-12-01T10:29:42+00:00",
+   "http": 200,
+   "sha256": "277fc3fa15d9920f6ac0f22e3ec224e39b73481a0d49a1214dc6807d862c74f6",
+   "bytes": 3000001,
+   "format": "pdf",
+   "status": "contenu_insuffisant (page dynamique ?)"
+  },
+  {
+   "agence": "lmnp-immobilier",
+   "page": "site",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "0",
+     "max": "67",
+     "date_observation": "2026-11-22"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "0",
+     "max": "30",
+     "date_observation": "2026-11-22"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-22"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "0",
+     "max": "34",
+     "date_observation": "2026-11-22"
+    }
+   ],
+   "url": "http://lmnp-immobilier.com/",
+   "utc": "2026-12-01T10:29:44+00:00",
+   "http": 200,
+   "sha256": "d05f2c9ab17b83e99ea5dbabd71ab79ccfcf540e450bddb680b62c5bb64de757",
+   "bytes": 207004,
+   "status": "lu",
+   "text_truncated": true,
+   "citations": [
+    "…us contacter par Téléphone 0.782.478.675 contact@lmnp-immobilier.com Besoin d'un conseil ou d'informations. EN SAVOIR PLUS RÉSIDENCES SENIORS Rendement de 4,3% HT/HT FRAIS NOTAIRE OFFERTS OVÉLIA NÎMES EN SAVOIR PLUS OVÉLIA MAUGUIO EN SAVOIR PLUS OVÉLIA NARBONNE EN SAVOIR PLUS RÉSIDENCE CONVERGENCE Rendement de 4,6% HT/HT…"
+   ]
+  },
+  {
+   "agence": "martinez-immobilier-cros-de-cagnes",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "48",
+     "max": "48",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://www.martinezimmobilier.com/docs/honoraires.pdf",
+   "utc": "2026-12-01T10:29:46+00:00",
+   "http": 200,
+   "sha256": "5f31b74bcb820549f07ed551607c8a8d545fbe4c48c18a9849ef42e8680e8042",
+   "bytes": 190072,
+   "format": "pdf",
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "…n°CPI 0605 2016 000 005 981 Nos estimations dans le cadre de successions, donations et tous autres dont le bien est non confié à l'agence sont fixées à 200,00€ TTC. Nos honoraires VEFA-Promotion immobilière sont calculés selon le tarif promoteur en vigueur. CONDITIONS GENERALES DES PRESTATIONS Décret du 10/01/2017 Nos hon…",
+    "…eur en vigueur. CONDITIONS GENERALES DES PRESTATIONS Décret du 10/01/2017 Nos honoraires d'agence \"Ventes\"sont toutes taxes comprises (TVA au taux en vigueur). A la charge du VENDEUR sauf convention expresse indiquée au mandat de vente. Nos honoraires sont perçus uniquement en cas de vente réalisée par notre agence à la signature…",
+    "…nte confié à l'agence. ACHAT - VENTE Ancien et Programmes neufs SARL au capital de 8 000,00 € Caisse de garantie SMA Paris n°28465Q RCS Antibes 488 725 375 10% TTC Maximum du prix de vente avec un minimum forfaitaire de 10.000,00€ TTC HONORAIRES DE VENTE BAREME D'HONORAIRES DE NEGOCIATION VENTE En vigueur à compter du 01/…"
+   ]
+  },
+  {
+   "agence": "mavimo",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://www.mavimo.net/estimer/",
+   "utc": "2026-12-01T10:29:48+00:00",
+   "http": 200,
+   "sha256": "371e9425150c35f52bc7934326ff2fad39ab1b88f889f4b330360d54a2ec5cd2",
+   "bytes": 56954,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "…de son expérience depuis plus de 15 ans sur le marché local MAVIMO vous garantit une évaluation rapide et juste de la valeur de votre bien et du marché actuel. HONORAIRES DE TRANSACTIONS Biens < à 25 00 Euros Forfait 3 000 Euros TTC Biens dont le prix est compris entre 25 000 et 65 000 euros Forfait 4 500 Euros TTC Biens dont le…",
+    "…s dont le prix est compris entre 25 000 et 65 000 euros Forfait 4 500 Euros TTC Biens dont le prix est compris entre 65 000 et 80 000 euros Forfait 6 500 Euros TTC Biens dont le prix est compris entre 80 000 et 120 000 euros Forfait 7 200 Euros TTC Biens dont le prix est à partir de 120 000 euros 6 % TTC Vos coordonnées N…"
+   ]
+  },
+  {
+   "agence": "mon-chasseur-immo",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-22"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-22"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "48",
+     "max": "48",
+     "date_observation": "2026-11-22"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-22"
+    }
+   ],
+   "url": "https://www.monchasseurimmo.com/achat-immobilier/tarifs",
+   "utc": "2026-12-01T10:30:03+00:00",
+   "http": 200,
+   "sha256": "e628ea90f5a82631f258bd1ecd7c9b9287f6e4e93f5ca127965085b113fad06e",
+   "bytes": 83922,
+   "status": "lu",
+   "text_truncated": true,
+   "citations": [
+    "Achat Immobilier : Combien coûte un chasseur immobilier ? | Mon Chasseur Immo Acheter Notre service Une offre dédiée 100% aux acquéreurs Nos honoraires Un paiement au succès de la mission Les étapes de l'achat Les conseils de nos experts Investir Notre service Une offre dédiée aux investisseurs Nos honoraires …",
+    "…é pour sécuriser votre achat, vous faire gagner du temps et vous aider à acheter au bon prix. Parlez-nous de votre projet Vu dans les médias Pas de frais caché Honoraires au succès Des honoraires transparents, parce que la confiance, ça compte Notre engagement est total : pas de bien trouvé, pas d'honoraires. C'est notre façon d…",
+    "…as d'honoraires. C'est notre façon de vous garantir que nous sommes pleinement investis dans la réussite de votre projet immobilier. Budget de votre projet Nos honoraires (TTC) Jusqu'à 250 000 € 7 900 € De 250 001 € à 1 200 000 € 3,15 % De 1 200 001 € à 1 800 000 € 2,65 % Plus de 1 800 001 € 2,5 % + bonus négociation : nous part…"
+   ]
+  },
+  {
+   "agence": "puccetti-vence-immobilier",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "48",
+     "max": "48",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://medias.twimmopro.com/agencetwimmonet/513/513/695e622597087c8fcb0787d3-bareme.pdf",
+   "utc": "2026-12-01T10:30:03+00:00",
+   "http": 200,
+   "sha256": "4769ee9be9bbe8782800a2550c516a0a37867e9877f3ac0ed609fd948ce6e8bf",
+   "bytes": 192029,
+   "format": "pdf",
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "HONORAIRES VENTES GESTION LOCATIVE MAISONS ET APPARTEMENTS : 6,00 % TTC Prix de vente inf érieur à 80.000 € Forfait de 5.000 € TTC TERRAINS : 9,00 % TTC MURS LOCAUX COMME…",
+    "…€ TTC TERRAINS : 9,00 % TTC MURS LOCAUX COMMERCIAUX : 10,00 % TT C BAUX D’HABITATION soumis à la loi du 6 juillet 1989 Visite, constitution de dossier, 10 .09€ TTC/m² surface habitable à charge du bailleur +Rédaction de bail et entremise négociation 10 .09€ TTC/m² surface habitable à charge du locataire Etat des lieux 3.0…",
+    "… surface habitable à charge du bailleur +Rédaction de bail et entremise négociation 10 .09€ TTC/m² surface habitable à charge du locataire Etat des lieux 3.03€ TTC /m² surface habitable à charge du bailleur et 3.03€ TTC /m² surface habitable à charge du bailleur Frais d’entremise inclus BAUX PROFESSIONNEL S Visite, consti…"
+   ]
+  },
+  {
+   "agence": "tourrettes-sur-loup-immobilier",
+   "page": "bareme",
+   "points_publies": [
+    {
+     "critere": "Barème publié",
+     "points": "67",
+     "max": "67",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Montants TTC",
+     "points": "30",
+     "max": "30",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Payeur indiqué (vendeur ou acquéreur)",
+     "points": "0",
+     "max": "48",
+     "date_observation": "2026-11-21"
+    },
+    {
+     "critere": "Barème complet (toutes les tranches de prix)",
+     "points": "34",
+     "max": "34",
+     "date_observation": "2026-11-21"
+    }
+   ],
+   "url": "https://www.tsl-immo.com/i/redac/honoraires",
+   "utc": "2026-12-01T10:30:04+00:00",
+   "http": 200,
+   "sha256": "f4f854abc692e6761772a0543878d4e04b4ac399c73efdbf5fb0b1a391ce4862",
+   "bytes": 42951,
+   "status": "lu",
+   "text_truncated": false,
+   "citations": [
+    "…os Maisons de Village Appartements Terrains immobilier professionnel Estimer L'agence Présentation L'équipe VIVRE À TOURRETTES Avis clients Contact Accueil Nos Honoraires Nos honoraires Fonds de commerces Type de mandat: Tous types de mandat Nos tarifs TTC (taux actuel TVA) à compter du 01 Avril 2017 - Villas : 6% du prix de ven…",
+    "…om Nous suivre Se connecter Espace propriétaire site réalisé par © 2026 | Tous droits réservés | Traduction powered by Google Plan du site Mentions légales Nos honoraires Liens Admin Politique RGPD Site internet compatible multi-supports, un seul site adaptable à tous les types d'écrans. On en reste là Comme beaucoup, notre site…"
+   ]
+  }
+ ]
+}

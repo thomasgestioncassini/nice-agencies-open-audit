@@ -1,0 +1,147 @@
+{
+ "slot": "B",
+ "provider": "google",
+ "model_requested": "gemini-4-hydrogen",
+ "purpose": "confrontation",
+ "mandate_sha256": "a5d4b7aa13fc5b6f60752f1d938ba2b756a150d6e3b3f3dc72e1baf2622b4d12",
+ "input_sha256": "d7c5ce4068f76b5da1a705b9ed81033af717d9f6d45eb95f01ac6797c5937b2b",
+ "input_chars": 140810,
+ "estimate_usd": 0.5221,
+ "model": "gemini-4-hydrogen",
+ "tokens_in": 48183,
+ "tokens_out": 10010,
+ "finish_reason": "STOP · identifiant de réponse WaIOa7aWM5mXvMcP2tPJwA4",
+ "usd": 0.1473,
+ "status": "ok",
+ "errors": [],
+ "output": {
+  "positions": [
+   {
+    "id": "A-1",
+    "position": "confirme",
+    "justification": "Les chiffres sont exacts dans tests_biais.avis_non_precises : 3 715 avis non précisés tous comptés sur 5 143 avis comptés (part_dans_les_avis_comptes : 0,722 ; exclus_faute_de_profil : 0), et scenario_sans_non_precises indique 100 rangs changés, déplacement maximal 58, médian 9,0 et top10_inchanges 6. La prudence sur l'interprétation sans les textes individuels est fondée."
+   },
+   {
+    "id": "A-2",
+    "position": "confirme",
+    "justification": "classement.editeur vaut SARL GESTION CASSINI et classement.agences_editeur cite gestion-cassini et immovendu, absentes du classement local (agences_editeur vide, tests_biais.groups.editeur.n = 0 et voisines_editeur.n = 0). Le mandat confirme que ces deux agences sont classées à Nice, maintenant un conflit d'intérêts structurel non quantifiable localement."
+   },
+   {
+    "id": "A-3",
+    "position": "confirme",
+    "justification": "Pour cabinet-europazur-av-de-nice, points_publies indique un forfait de 20/100 pour barème illisible au 21/11/2026, alors que la relecture du 01/12/2026 (HTTP 200, format pdf, status lu, text_truncated false) restitue une grille complète avec taux TTC et forfaits garage/cave. La réserve temporelle (10 jours d'écart) et l'omission exacte de 400 000 € entre 399 999 € et > 400 000 € sont exactement relevées."
+   },
+   {
+    "id": "A-4",
+    "position": "confirme",
+    "justification": "Les trois agences ont 34/34 en complétude dans baremes_relus malgré des lacunes littérales : aequalis-immobilier-a-saint-laurent-du-var passe de < 150.000€ (appartement) à > 150.000€ (appartements/villas), omettant 150 000 € et les villas < 150 000 € ; agence-immo-sud-av-des-oliviers affiche « 149 000 € 9 000 € », « 150 000 € - 999 999 € 6 % » et « > 1 000 000 € 5 % », laissant 1 000 000 € hors tranche et la première ligne ambiguë ; mavimo écrit « Biens < à 25 00 Euros » avant « entre 25 000 et 65 000 euros ». Les autres critères publiés correspondent bien aux textes relus."
+   },
+   {
+    "id": "A-5",
+    "position": "confirme",
+    "justification": "Dans tests_biais.groups, grand_volume_avis (n=37, note_moyenne 72,83, avis 80,1) devance petit_volume_avis (n=37, note_moyenne 53,37, avis 50,3) de 19,46 points de note et 29,8 points de pilier Avis. Les poids v6 cités (30,1 %, 7,6 %, 5,9 % sur 43,6 %) concordent avec I-14, et l'absence de mesure directe de taille d'agence est justement rappelée."
+   },
+   {
+    "id": "A-6",
+    "position": "confirme",
+    "justification": "Dans tests_biais.groups, vente_seule (n=18, note_moyenne 56,46, hono 38,3) est en retrait de 9,63 points de note et 35,2 points d'Honoraires par rapport à vente_et_location_ou_gestion (n=93, note_moyenne 66,09, hono 73,5). Avec un poids de 17,9 %, cet écart brut de pilier équivaut à 6,30 points de note, sans démonstration causale."
+   },
+   {
+    "id": "A-7",
+    "position": "confirme",
+    "justification": "Le classement de Cagnes-sur-Mer inclut des acteurs situés à Saint-Laurent-du-Var (k-m-commercialisation, promotion et commercialisation) ou Tourrettes-sur-Loup (tourrettes-sur-loup-immobilier), un site d'investissement national (lmnp-immobilier) et un chasseur dédié aux acquéreurs (mon-chasseur-immo). Le classement en hypothèse demandant une justification du périmètre et de la comparabilité est rigoureux."
+   },
+   {
+    "id": "A-8",
+    "position": "confirme",
+    "justification": "Dans tests_biais.groups, reseau (n=14, note_moyenne 74,92, hono 83,5, info 82,7) dépasse independante (n=97, note_moyenne 63,03, hono 65,5, info 55,5) de 11,89 points de note, 18,0 points en Honoraires et 27,2 points en Information. La référence à config/networks.json et les limites (absence de contrôle sur le volume ou les activités) sont exactes."
+   },
+   {
+    "id": "A-9",
+    "position": "confirme",
+    "justification": "Le paquet documente effectivement ces traitements hétérogènes : poids fixe 0,5 par avis sur plateformes incomplètes (I-1), redistribution de la régularité (I-6), recalcul de Service sur les seuls problèmes (I-14), imputation à 50 pour ancienneté inconnue (V-10d) et forfait 20/100 pour barème illisible (agence-de-cagnes, cabinet-europazur-av-de-nice). L'effet nul observé pour I-6 est conforme à effet_des_regles_vs_texte_initial.I-6."
+   },
+   {
+    "id": "A-10",
+    "position": "confirme",
+    "justification": "Dans registre_entreprises.rows, immobiliere-villette a le statut siren_non_publie et figure dans V-10d, tandis que son document relu dans baremes_relus mentionne explicitement « RCS Antibes n°348 422 833 ». Les réserves sur le décalage temporel et la vérification juridique sont pertinentes."
+   },
+   {
+    "id": "A-11",
+    "position": "confirme",
+    "justification": "Dans tests_biais, sans_anciennete modifie 91 rangs (max 8, médian 3, top10_inchanges 9), mais societe_moins_10_ans (n=24, note 67,26, anc 30,8, serv 73,7) et societe_10_ans_et_plus (n=71, note 67,30, anc 86,7, serv 61,8) ont quasiment la même note moyenne (écart de 0,04 point), malgré un écart moyen de 55,9 points d'ancienneté (2,12 points pondérés à 3,8 %)."
+   },
+   {
+    "id": "A-12",
+    "position": "confirme",
+    "justification": "V-10d recense 16 agences sur 111 (14,4 %) imputées à 50. D'après I-10 (0 à 20 ans proportionnel) et le poids de 3,8 %, la valeur 50 correspond à 10 ans et vaut 1,90 point de note, créant un écart maximal de 1,90 point par rapport aux extrêmes 0 et 100."
+   },
+   {
+    "id": "A-13",
+    "position": "confirme",
+    "justification": "V-7 signale 11 cas sur 8 agences listées, avec statuts.dedoublonnage à non_verifie, tandis que I-13 décrit la détection textuelle par préfixe. L'absence des textes d'avis empêche de trancher si ces écarts proviennent du périmètre d'export ou d'erreurs de comptage, et V-6 à zéro ne prouve pas l'exactitude du dédoublonnage."
+   },
+   {
+    "id": "A-14",
+    "position": "confirme",
+    "justification": "I-7 signale explicitement la contradiction entre la règle appliquée (piliers arrondis au dixième, note totale au centième servant au rang) et la citation publique « Les agences sont rangées selon leur note exacte ». Le contrôle effet_des_regles_vs_texte_initial.I-7 montre 86 notes changées (77,5 %) et 0 rang changé."
+   },
+   {
+    "id": "A-15",
+    "position": "confirme",
+    "justification": "resultats_deterministes.statuts indique texte_documentation complete et texte_coherence aucune_contradiction_repertoriee, alors que regles_appliquees_absentes_ou_contraires_au_texte recense deux contradictions (I-4, I-7), deux ambiguïtés (I-6, I-11) et plusieurs points non documentés (I-1, I-2, I-8, I-10, I-13). La distinction sur la portée du mot pilier dans I-6 et sur les champs documented_by/contradicted_by est exacte."
+   },
+   {
+    "id": "A-16",
+    "position": "confirme",
+    "justification": "recalcul.m_ref vaut 4,47 et I-2 précise qu'il s'agit d'une moyenne simple des notes moyennes des agences de Nice (avec un exemple antérieur à 4,453 au 15/11/2026), sans fournir les données niçoises dans ce paquet. Le recalcul indépendant de m_ref et l'impact des agences de l'éditeur à Nice ne sont donc pas vérifiables ici."
+   },
+   {
+    "id": "A-17",
+    "position": "confirme",
+    "justification": "Les quatre notes maximales de agence-port-immo et la-pinede-immobilier-cagnes-sur-mer appellent bien ces nuances : chez Port Immo, les tranches <= 130000 € (min 8000 €) et >= 130000 € (6 %) se chevauchent à 130 000 € (8 000 € vs 7 800 €) et le forfait garage de 3000 euros n'affiche pas TTC ; chez La Pinède, le payeur par défaut n'est déduit qu'indirectement d'une phrase sur les mandats à charge acquéreur."
+   },
+   {
+    "id": "A-18",
+    "position": "confirme",
+    "justification": "Dans baremes_relus, agence-de-cagnes ne fournit que des liens de téléchargement sans texte du barème ; agence-immobiliere-lamy-prom-de-la-plage et k-m-commercialisation pointent vers des pages générales sans barème ; lmnp-immobilier pointe vers une page générale tronquée (text_truncated true) ; la-residence-agence-immobiliere-a-cagnes-sur-mer a le statut contenu_insuffisant malgré HTTP 200. Aucun de ces cinq dossiers ne permet une validation complète sur le seul texte fourni."
+   },
+   {
+    "id": "A-19",
+    "position": "confirme",
+    "justification": "registre_entreprises.counts donne 30 conformes, 4 siren_non_publie et 10 registre_injoignable (HTTPError). V-10 confirme la cohérence de date pour 10 groupes partageant un même SIREN, et V-10b, V-10c, V-10e, V-10f sont tous à 0. L'impossibilité de distinguer l'âge de l'enseigne de celui de la société est conforme à la limite indiquée dans le paquet."
+   },
+   {
+    "id": "A-20",
+    "position": "confirme",
+    "justification": "V-12a relève 3 écarts d'un avis (chez-soi-immo-a-cagnes-sur-mer Google 10 vs 11, square-habitat-transaction-cagnes-sur-mer Immodvisor 5 vs 4, era-b-a-immobilier Immodvisor 4 vs 3), tous conformes au contrôle V-12 (0 dépassement sur 100 plateformes complètes avec tolérance de 10 % ou 2 avis)."
+   },
+   {
+    "id": "A-21",
+    "position": "confirme",
+    "justification": "Dans baremes_relus, angelique-agency-agence-immobiliere-vence, delain-immobilier-cagnes-sur-mer et tourrettes-sur-loup-immobilier obtiennent toutes 67/67, 30/30, 0/48 et 34/34. Leurs textes relus montrent bien une grille publiée, des montants TTC, l'absence de mention du payeur en vente et une couverture complète des niveaux de prix."
+   },
+   {
+    "id": "A-22",
+    "position": "confirme",
+    "justification": "chez-soi-immo-a-cagnes-sur-mer, immobiliere-villette, l-agence-privee-immobilier, martinez-immobilier-cros-de-cagnes, mon-chasseur-immo et puccetti-vence-immobilier obtiennent les 4 maximums (67, 30, 48, 34), corroborés sur le principe par les textes relus : présence d'une grille complète (avec réserves mineures de bornes pour Villette et Mon Chasseur Immo, dont le texte est tronqué), mentions TTC et indication explicite du payeur (vendeur, acquéreur ou choix au mandat)."
+   },
+   {
+    "id": "A-23",
+    "position": "confirme",
+    "justification": "Dans tests_biais.scenarios, les douze scénarios plus20/moins20 conservent tous 10 agences dans le top 10 (top10_inchanges 10) malgré jusqu'à 77 rangs changés (avis_plus20/moins20, déplacement max 7) et un déplacement max de 9 (hono_moins20). sans_anciennete conserve 9 agences et scenario_sans_non_precises 6 seulement, ce qui est exactement rapporté."
+   },
+   {
+    "id": "A-24",
+    "position": "confirme",
+    "justification": "recalcul rapporte 111 notes conformes et 0 rang divergent, V-15a à V-15e et V-13a/b/d/e sont à 0, et echantillon détaille un tirage avec instantané engagé, drand et vérifications BLS tout en mêlant 20 tirages aléatoires et 24 sélections anciennete_comparable (44 dossiers au total). Avec statuts.donnees_primaires à non_verifiees, il s'agit bien de garanties rapportées non revérifiées indépendamment."
+   },
+   {
+    "id": "A-25",
+    "position": "confirme",
+    "justification": "Dans tests_biais.groups, estimation_en_ligne (n=79, note 68,03) surpasse sans_estimation_en_ligne (n=32, note 55,88) de 12,15 points, mais methode.version et groups_definition.outils_numeriques indiquent que l'estimation en ligne est exclue du score (tout comme HTTPS, confidentialité et niveau des honoraires). L'interprétation en simple association et l'absence de groupe sans site sont exactes."
+   }
+  ],
+  "commentaire": "L'ensemble des 25 constats (A-1 à A-25) est confirmé après vérification croisée avec toutes les sections du paquet (resultats_deterministes, tests_biais, registre_entreprises, baremes_relus et echantillon). Tous les chiffres cités correspondent exactement aux données fournies, les statuts de preuve et les niveaux de gravité sont appropriés, les limites méthodologiques (absence des textes d'avis, des données niçoises et des pages complètes dans certains cas) sont systématiquement rappelées, et aucun élément ne justifie de contestation ni de réserve sur une interprétation abusive."
+ }
+}
