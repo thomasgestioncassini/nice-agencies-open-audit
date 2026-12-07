@@ -3,6 +3,10 @@
   "execution": "45125648084",
   "manifeste": "reports/antibes_2026-11-23_20261123T064035Z/manifest.json"
  },
+ "00ae25be9492ad375b868d4f83f67f2abddf1ded3472e64291527ddb850c6417": {
+  "execution": "47767208995",
+  "manifeste": "reports/cagnes-sur-mer_2026-12-07_20261207T065244Z/manifest.json"
+ },
  "00cbd6fb9a02b69c5ea245d180217b5fcdc7ea2bf20fb33710b5c3aee4ff5561": {
   "execution": "44184269530",
   "manifeste": "reports/2026-11-17_20261117T215302Z/manifest.json"
@@ -39,6 +43,10 @@
   "execution": "45351766176",
   "manifeste": "reports/2026-11-23_20261124T075651Z/manifest.json"
  },
+ "28a5611f70725e147e5e272927aea28172ac169951a6cc657f5390c7b450776b": {
+  "execution": "47767208995",
+  "manifeste": "reports/cannes_2026-12-07_20261207T065240Z/manifest.json"
+ },
  "2ad08665163cad350f484ac8af086c1bd249cf770a7842214eda10f169228fa0": {
   "execution": "44184269530",
   "manifeste": "reports/2026-11-17_20261117T215237Z/manifest.json"
@@ -46,6 +54,14 @@
  "2cab989b326e10ce6b2e276162aa5fa02440d37aba08b3abdbbbb9330d52cc0b": {
   "execution": "44184269530",
   "manifeste": "reports/2026-11-17_20261117T215311Z/manifest.json"
+ },
+ "2e9500d37c05636d0d5d9050fb379b3aa60085c08b84e96b00e45176f1570b17": {
+  "execution": "47767208995",
+  "manifeste": "reports/2026-12-07_20261207T065233Z/manifest.json"
+ },
+ "3762e4b73abe9ea267bb34b609ae636ad5272d7f32ebbf92a39483d4cd81cdd9": {
+  "execution": "47767208995",
+  "manifeste": "reports/antibes_2026-12-07_20261207T065242Z/manifest.json"
  },
  "3ae17dd37b62a149ec69902d08e68ba4320ef28ec382b7fa591f4cb6adcb814c": {
   "execution": "44184269530",
@@ -58,6 +74,10 @@
  "5de553328191f47c321da76a4f55c9ef25bb3eb8e131e3d347fa54b4d26d360b": {
   "execution": "46369304387",
   "manifeste": "reports/menton_2026-11-29_20261130T065138Z/manifest.json"
+ },
+ "743b0a0f6eff215356be984b5b5ad3a28145d01178c5cceaa25fd094071126e5": {
+  "execution": "47767208995",
+  "manifeste": "reports/grasse_2026-12-07_20261207T065247Z/manifest.json"
  },
  "74c9a83bada1c09b38c51e55cb2358bfa94f56d363c6f4d44f3f26da1717c283": {
   "execution": "46369304387",
@@ -90,6 +110,10 @@
  "b2e33010c5ce4f44bab68a2547f5a45c24b84b064926d4ff73cabb08dc6393c7": {
   "execution": "45351766176",
   "manifeste": "reports/antibes_2026-11-23_20261124T075753Z/manifest.json"
+ },
+ "b8e31d9136add64d523d2a8833cd3f2ebffcb7aea2ba14ce32e6323c87e3f76c": {
+  "execution": "47767208995",
+  "manifeste": "reports/menton_2026-12-07_20261207T065246Z/manifest.json"
  },
  "bf3fcbb93977d060d7225e5c01e9e83617b164e6624034ac493c49747f1a9316": {
   "execution": "46369304387",
