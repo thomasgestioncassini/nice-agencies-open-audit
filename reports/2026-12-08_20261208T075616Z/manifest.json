@@ -1,0 +1,33 @@
+{
+ "report_id": "2026-12-08_20261208T075616Z",
+ "outputs_sha256": {
+  "anomalies.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+  "calculations.csv": "f04ff6afe752d18e02f06798f0682d1cb211c8b05a59846789fcac16500f448c",
+  "gestion-calculations.csv": "ee24a29cbb33d03b63f9c9ce031e3216ce719a9a8d53058c321f8fa6507d775f",
+  "report.json": "8d8a168302674b6769166b51ef34c2127a95ffb95c32e9336a036f0b09671cbe",
+  "report.md": "e0e63aad6a920611ab48c3e00aa7e6fc9f0beac4606b7e86e9b2493a7325c60b"
+ },
+ "snapshot": "snapshots/2026-12-08",
+ "snapshot_manifest_sha256": "3164ca63f5ef75eabf694bd4c5c861673ca2247fc5e4d617012ceeecb7e64420",
+ "inputs_sha256": {
+  "agences.csv": "da4e4521701c8f2286ae2ef2d14f847c7627eb3cdb402f4235979188c3117a66",
+  "agregats-plateformes.csv": "3e08930d85088dfb781dcc61c609d631e656d2121981082836137bd7032ad15e",
+  "avis-elementaires.csv": "ad504cf4bece5c4783912d865b62631ba4b25aecdcd7001587c0f73c8ed6b3b7",
+  "calcul.zip": "f79926b292e47092f2f4356c3dc2f64d4ca0fa348fc6178daeb5ca09d34f074a",
+  "classement-notes.txt": "27d579bceb39682081fa2eeaa58dc7297b6b732457a184d96b9d253c1c31a163",
+  "criteres-sites.csv": "a56373973bb57dfedfe15970059846cb4224d3435ace3a3f97ac962f296cee25",
+  "gestion-agences.csv": "a6985e7d2a1c27fa31d413d11220cfa7783effb3e06dce858593b854a518cc42",
+  "gestion-avis.csv": "7b3b7340669fe4066cb9a06e8ad0983f3c433af8dba9747ff43a7245e0d330c7",
+  "gestion-criteres.csv": "2a40c4286247fffc7c4c0ee031a678bfed63b21c0b0f82562e58bc70599ac000",
+  "gestion-methode.html": "823d57959328c226a10492c9cb2a9094a75c40551fd3753b012062685de4ce71",
+  "gestion-parametres.json": "43c144ddeef2ff802d63b81264ff5c1768661fcd9bc91a5992b6b5bd49fb914d",
+  "lectures.csv": "da1298c360ae69261116f2d584a57fa002c8cff359d9250db428ec86a6b34b13",
+  "methode-details.html": "d82517b114a0c5361b3cf5f2624848cd51887f990ca307317a5967af845ab902",
+  "parametres.json": "7f1b382660ee6e3ea5d93af84255b1d493e4cab4bb477684ca98ade179c02fe4",
+  "relectures-exceptionnelles.csv": "b5806af6283784ed012e4bd3a8f24dc08810088ec0698568e99db24ca94e51c8",
+  "sources-agences.csv": "977bace6916ae8586227964fcb1a6d6b9b5bd7b7572e4b01cd3c2e6f11a7ad25"
+ },
+ "code_version": "0e9a54751279e9fc4c561c6af674e2120bc1863b",
+ "python": "3.12.16",
+ "command": "python -m auditor run snapshots/2026-12-08"
+}
