@@ -1,0 +1,26 @@
+{
+ "report_id": "cagnes-sur-mer_2026-12-13_20261214T073355Z",
+ "outputs_sha256": {
+  "anomalies.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+  "calculations.csv": "eab70a4147493440415daf5615e1475e6894ba31cb52a162cf1fab6fb1eb9af6",
+  "report.json": "c68c59ea9fc274ea25374ea3a8cc50b6b83af864736bbe4aecd4776dbb0707dc",
+  "report.md": "158280efc91b124865e8a61151f82f1d21490846b1472047b2d1f7c465e018f8"
+ },
+ "snapshot": "snapshots-villes/cagnes-sur-mer/2026-12-13",
+ "snapshot_manifest_sha256": "b821699e9c6bf5ec3e7be6abf76ca0a4b6c8ecdde08ac81071a4170c452afbe7",
+ "inputs_sha256": {
+  "agences.csv": "adf27c55b68796efdf458a85f0088ea93abe8f990cfff187c78096db4575ebb3",
+  "agregats-plateformes.csv": "c5a2e2eda5811de993f786564f9707c012214e8d3ca62eea3d1d4e5904a459b7",
+  "agregats-reference-nice.csv": "3e08930d85088dfb781dcc61c609d631e656d2121981082836137bd7032ad15e",
+  "avis-elementaires.csv": "59e326536fb81635ee22a8143c8c23d72fcdadf7cc3edc26ba8f698c37cfc639",
+  "criteres-sites.csv": "132bfac6ca65d8ea5b2e54b168d78e94a5b5c10457afc8cfc9301057cbf17f36",
+  "lectures.csv": "5986a6f89bd0b5c422ebe46d40c752fbb875e03adaf8d1a4cf11dcb7668786f7",
+  "methode-details.html": "c96c9d58c07ad0606506c4be7df45858561a3544be006d39c60d8ccf348c30f4",
+  "parametres.json": "066074d8b7410d03e9bb5cda013fd2401f28e89227919beb18a84d2c0d74753e",
+  "relectures-exceptionnelles.csv": "82ef97640a08ca1370165415418e5c5072802009d7e823a0842a177d8d093f4a",
+  "sources-agences.csv": "7b42b4157363590329b77814729a5a10395f7e2afe2aaf25bf358aaf0841963c"
+ },
+ "code_version": "c9a43623dab83e7ea5ccc8282e9f4b5ab5aa6091",
+ "python": "3.12.16",
+ "command": "python -m auditor run snapshots-villes/cagnes-sur-mer/2026-12-13"
+}

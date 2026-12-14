@@ -1,0 +1,26 @@
+{
+ "report_id": "grasse_2026-12-13_20261214T073359Z",
+ "outputs_sha256": {
+  "anomalies.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+  "calculations.csv": "613bfade1250f6e6ba7c1fac579d439ef1f6933c18bda4685f6d541f78299d36",
+  "report.json": "561c21c1c0999ec71b0c09742bce8f0985fcb3f8f6344a5b5d3d8160c421f1f0",
+  "report.md": "4f0af103687df4f48ba1385c721330816c0a6f622b3531a293f519a105824983"
+ },
+ "snapshot": "snapshots-villes/grasse/2026-12-13",
+ "snapshot_manifest_sha256": "dcc71e6b80849077849269eac0357de77775d9deee6beb09709e684691a4af92",
+ "inputs_sha256": {
+  "agences.csv": "9a22f577d3c3701248137e5b50eb77d93ba76f8725e050149b955eecd52b6b88",
+  "agregats-plateformes.csv": "e80f9484853cfcc410597286b5ad5df9593829e16ba937cf0d3392940b1a951d",
+  "agregats-reference-nice.csv": "3e08930d85088dfb781dcc61c609d631e656d2121981082836137bd7032ad15e",
+  "avis-elementaires.csv": "33c6872a870733d8eb3c2d5849d9a7ebd1f5815dddf32f120e1ead2b7442d8e1",
+  "criteres-sites.csv": "db2e53ade53b127b71c413ece1aafe59b19b6fd14bf678f410b32cc24481e133",
+  "lectures.csv": "7a90fb7a78ca2154626abc6174640784148378882ea14226e458f4c69ee2e7aa",
+  "methode-details.html": "d4e8406270f53ef7f4558ea5450b35aa1f35b1a3f11218a110eb2da39e73845a",
+  "parametres.json": "066d9a3a8459f6462567185244f8612bb65687f9a3abda2baaf8e200ec50e80c",
+  "relectures-exceptionnelles.csv": "82ef97640a08ca1370165415418e5c5072802009d7e823a0842a177d8d093f4a",
+  "sources-agences.csv": "5637215401a392c5a8fb75f6addfa5aca566282fa5e57fac6a7290ee3ea406d3"
+ },
+ "code_version": "c9a43623dab83e7ea5ccc8282e9f4b5ab5aa6091",
+ "python": "3.12.16",
+ "command": "python -m auditor run snapshots-villes/grasse/2026-12-13"
+}
