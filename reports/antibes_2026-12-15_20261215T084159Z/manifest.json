@@ -1,0 +1,26 @@
+{
+ "report_id": "antibes_2026-12-15_20261215T084159Z",
+ "outputs_sha256": {
+  "anomalies.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+  "calculations.csv": "c6c111b29f54b567dcc2a8552e7baaabf3480122f40b39780a2b7547db5c770c",
+  "report.json": "43f77ee0e769c54e8bb92f5b32a09dd2977cc95f860d7ddb464ce037211f0a30",
+  "report.md": "8f95572434cc1346a9b55d308e8b51bd33d98773c74599c553f9adaa2b95b2ae"
+ },
+ "snapshot": "snapshots-villes/antibes/2026-12-15",
+ "snapshot_manifest_sha256": "635adbf96029f512d43cc06759c94cb186638ff9394408bde4d4e54b3051f369",
+ "inputs_sha256": {
+  "agences.csv": "ce5d9c7094ee748550c6fb64934c4b54c898abb8526c611297f5cb974cb2723a",
+  "agregats-plateformes.csv": "cdc00ba1cb9642051ef32539ef4fe59fee642cf6fb8fe4c2d2cd155c2c03c694",
+  "agregats-reference-nice.csv": "3e08930d85088dfb781dcc61c609d631e656d2121981082836137bd7032ad15e",
+  "avis-elementaires.csv": "4e2b0e4ae60824b0ee7cd1b1c84ef714cece1267edbb2d6bf78d328c6ba69948",
+  "criteres-sites.csv": "d37bd760bfbecb3d4566ab804e6699971a8d8ebc7b7cd11ded25204a3669ee85",
+  "lectures.csv": "3f6a1686a4f00682a3b2de093d649a88f460a321e94600af515d3299d1020670",
+  "methode-details.html": "a29e5a4d0296a9d38e0e94d2ac659840b5bca3a2ac2eb52a094023ec0474ede4",
+  "parametres.json": "918db11766e2c954080d8469ac8da46731324c8765e0a30fa19098be7bdbffb0",
+  "relectures-exceptionnelles.csv": "82ef97640a08ca1370165415418e5c5072802009d7e823a0842a177d8d093f4a",
+  "sources-agences.csv": "8675d9f6ad17282f950c1bbdeb6d478f4401f790be85fdb216e61be0baa4f3ba"
+ },
+ "code_version": "b3ff660c106b0ddb4afaabcdf5902f421b596e89",
+ "python": "3.12.16",
+ "command": "python -m auditor run snapshots-villes/antibes/2026-12-15"
+}

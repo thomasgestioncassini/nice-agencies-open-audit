@@ -1,0 +1,145 @@
+{
+ "date_releve": "2026-12-15",
+ "ville": "cagnes-sur-mer",
+ "fetch": {
+  "started_utc": "2026-12-15T08:42:00+00:00",
+  "base": "https://meilleures-agences-immo-cotedazur.fr",
+  "ville": "cagnes-sur-mer",
+  "files": {
+   "parametres.json": {
+    "url": "https://meilleures-agences-immo-cotedazur.fr/methode/reproduction/cagnes-sur-mer/parametres.json?audit=1797324120",
+    "http_status": 200,
+    "bytes": 1254,
+    "sha256": "f8ef70e5e0ad043b9f2ea8bc81b5301d6a46a0589963cb3034f5b08b15f2a4bb",
+    "fetched_utc": "2026-12-15T08:42:00+00:00"
+   },
+   "agences.csv": {
+    "url": "https://meilleures-agences-immo-cotedazur.fr/methode/reproduction/cagnes-sur-mer/agences.csv?audit=1797324120",
+    "http_status": 200,
+    "bytes": 11714,
+    "sha256": "9816eb3342aa210a7855943e123869f9d282d484c68bd058151cbd1f8d048c8e",
+    "fetched_utc": "2026-12-15T08:42:00+00:00"
+   },
+   "avis-elementaires.csv": {
+    "url": "https://meilleures-agences-immo-cotedazur.fr/methode/reproduction/cagnes-sur-mer/avis-elementaires.csv?audit=1797324120",
+    "http_status": 200,
+    "bytes": 731639,
+    "sha256": "59e326536fb81635ee22a8143c8c23d72fcdadf7cc3edc26ba8f698c37cfc639",
+    "fetched_utc": "2026-12-15T08:42:00+00:00"
+   },
+   "agregats-plateformes.csv": {
+    "url": "https://meilleures-agences-immo-cotedazur.fr/methode/reproduction/cagnes-sur-mer/agregats-plateformes.csv?audit=1797324120",
+    "http_status": 200,
+    "bytes": 4478,
+    "sha256": "c5a2e2eda5811de993f786564f9707c012214e8d3ca62eea3d1d4e5904a459b7",
+    "fetched_utc": "2026-12-15T08:42:01+00:00"
+   },
+   "criteres-sites.csv": {
+    "url": "https://meilleures-agences-immo-cotedazur.fr/methode/reproduction/cagnes-sur-mer/criteres-sites.csv?audit=1797324120",
+    "http_status": 200,
+    "bytes": 289540,
+    "sha256": "132bfac6ca65d8ea5b2e54b168d78e94a5b5c10457afc8cfc9301057cbf17f36",
+    "fetched_utc": "2026-12-15T08:42:01+00:00"
+   },
+   "sources-agences.csv": {
+    "url": "https://meilleures-agences-immo-cotedazur.fr/methode/reproduction/cagnes-sur-mer/sources-agences.csv?audit=1797324120",
+    "http_status": 200,
+    "bytes": 45701,
+    "sha256": "689a487f1686c34151eb9fb82cfde25771b2e3e2c5072790b7bc9c884eda9d02",
+    "fetched_utc": "2026-12-15T08:42:01+00:00"
+   },
+   "lectures.csv": {
+    "url": "https://meilleures-agences-immo-cotedazur.fr/methode/reproduction/cagnes-sur-mer/lectures.csv?audit=1797324120",
+    "http_status": 200,
+    "bytes": 22771,
+    "sha256": "5986a6f89bd0b5c422ebe46d40c752fbb875e03adaf8d1a4cf11dcb7668786f7",
+    "fetched_utc": "2026-12-15T08:42:01+00:00"
+   },
+   "relectures-exceptionnelles.csv": {
+    "url": "https://meilleures-agences-immo-cotedazur.fr/methode/reproduction/cagnes-sur-mer/relectures-exceptionnelles.csv?audit=1797324120",
+    "http_status": 200,
+    "bytes": 85,
+    "sha256": "82ef97640a08ca1370165415418e5c5072802009d7e823a0842a177d8d093f4a",
+    "fetched_utc": "2026-12-15T08:42:01+00:00"
+   },
+   "methode-details.html": {
+    "url": "https://meilleures-agences-immo-cotedazur.fr/methode/details/?audit=1797324120",
+    "http_status": 200,
+    "bytes": 112105,
+    "sha256": "9be7ad604869e07520dc52546d737f9f03c9824adda97697319cde94d901ef74",
+    "fetched_utc": "2026-12-15T08:42:01+00:00"
+   },
+   "agregats-reference-nice.csv": {
+    "url": "https://meilleures-agences-immo-cotedazur.fr/methode/reproduction/cagnes-sur-mer/agregats-reference-nice.csv?audit=1797324120",
+    "http_status": 200,
+    "bytes": 22052,
+    "sha256": "3e08930d85088dfb781dcc61c609d631e656d2121981082836137bd7032ad15e",
+    "fetched_utc": "2026-12-15T08:42:01+00:00"
+   }
+  },
+  "errors": []
+ },
+ "inputs": {
+  "agences.csv": {
+   "sha256": "9816eb3342aa210a7855943e123869f9d282d484c68bd058151cbd1f8d048c8e",
+   "archive": "agences.csv.gz",
+   "archive_sha256": "cb04d94e16982efa17f0384946a4c58e9c24d7f0af105ab9763689b909762198"
+  },
+  "agregats-plateformes.csv": {
+   "sha256": "c5a2e2eda5811de993f786564f9707c012214e8d3ca62eea3d1d4e5904a459b7",
+   "archive": "agregats-plateformes.csv.gz",
+   "archive_sha256": "bb80c4dc39bb537696b95f8280fbdf4bf592ae25f5ec401daf7636f67c829054"
+  },
+  "agregats-reference-nice.csv": {
+   "sha256": "3e08930d85088dfb781dcc61c609d631e656d2121981082836137bd7032ad15e",
+   "archive": "agregats-reference-nice.csv.gz",
+   "archive_sha256": "5ecb354c9f3367fdd76d028cbe9f8bbd9b0c92849d7597f3f9fe131a6a89984c"
+  },
+  "avis-elementaires.csv": {
+   "sha256": "59e326536fb81635ee22a8143c8c23d72fcdadf7cc3edc26ba8f698c37cfc639",
+   "archive": "avis-elementaires.csv.gz",
+   "archive_sha256": "8f6b58ec64de8fa588b4c713920a1e81c4dd7776ed30346522275e8d7ace2583"
+  },
+  "criteres-sites.csv": {
+   "sha256": "132bfac6ca65d8ea5b2e54b168d78e94a5b5c10457afc8cfc9301057cbf17f36",
+   "archive": "criteres-sites.csv.gz",
+   "archive_sha256": "2215d30c3519819937c48b3d3edf1cab6480de5a32ccc7235214871fed8916cf"
+  },
+  "lectures.csv": {
+   "sha256": "5986a6f89bd0b5c422ebe46d40c752fbb875e03adaf8d1a4cf11dcb7668786f7",
+   "archive": "lectures.csv.gz",
+   "archive_sha256": "5d53fa33e2ef85efe663719f52c5ace4e52ce96104913cddb8ae94f495b2eb1e"
+  },
+  "methode-details.html": {
+   "sha256": "9be7ad604869e07520dc52546d737f9f03c9824adda97697319cde94d901ef74",
+   "archive": "methode-details.html.gz",
+   "archive_sha256": "e22326763896dc524e7f78ebdf1d17268251120685fb72b662b3891579b9e422"
+  },
+  "parametres.json": {
+   "sha256": "f8ef70e5e0ad043b9f2ea8bc81b5301d6a46a0589963cb3034f5b08b15f2a4bb",
+   "archive": "parametres.json.gz",
+   "archive_sha256": "2ec06b352833f618ae007965bfeeea3f1d72b1c1f926e66901f7f3cb17622d5f"
+  },
+  "relectures-exceptionnelles.csv": {
+   "sha256": "82ef97640a08ca1370165415418e5c5072802009d7e823a0842a177d8d093f4a",
+   "archive": "relectures-exceptionnelles.csv.gz",
+   "archive_sha256": "f18fae2a7dd1f1c63b63c430fc9013068670cf08eafb9db9db5dac98fcb8ebac"
+  },
+  "sources-agences.csv": {
+   "sha256": "689a487f1686c34151eb9fb82cfde25771b2e3e2c5072790b7bc9c884eda9d02",
+   "archive": "sources-agences.csv.gz",
+   "archive_sha256": "b72049c06ff21c895c55d89e05687a0cb212062cf44fc74638538a30ed9e9f91"
+  }
+ },
+ "archived_utc": "2026-12-15T08:42:01+00:00",
+ "draw_planned": {
+  "utc": "2026-12-22T06:00:00+00:00",
+  "drand_round": 35038612,
+  "rule": "premier mardi 06:00 UTC après la date du relevé"
+ },
+ "archive_run": {
+  "id": "49499295393",
+  "url": "https://github.com/thomasgestioncassini/nice-agencies-open-audit/actions/runs/49499295393"
+ },
+ "auditor_code": "b3ff660c106b0ddb4afaabcdf5902f421b596e89"
+}

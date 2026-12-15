@@ -1,0 +1,40 @@
+{
+ "planned": {
+  "utc": "2026-12-15T06:00:00+00:00",
+  "drand_round": 34837012,
+  "rule": "premier mardi 06:00 UTC après la date du relevé"
+ },
+ "committed_snapshot": "antibes/2026-12-08",
+ "candidates": {
+  "antibes/2026-12-08": {
+   "errors": [],
+   "proof": {
+    "run_id": "48014801923",
+    "repository": "thomasgestioncassini/nice-agencies-open-audit",
+    "path": ".github/workflows/archive.yml",
+    "conclusion": "success",
+    "updated_at": "2026-12-08T07:59:54Z",
+    "created_at": "2026-12-08T07:55:16Z",
+    "html_url": "https://github.com/thomasgestioncassini/nice-agencies-open-audit/actions/runs/48014801923",
+    "engagement_lines": [
+     "ENGAGEMENT relevé 2026-12-08 · SHA-256 du manifeste 3164ca63f5ef75eabf694bd4c5c861673ca2247fc5e4d617012ceeecb7e64420 · archivé 2026-12-08T07:55:34+00:00",
+     "ENGAGEMENT relevé cannes/2026-12-08 · SHA-256 du manifeste 05ef0c658bcbb7ffcc6ac95be54c9a2858608cfd24ba01f0c71553e7ac2f6dbc · archivé 2026-12-08T07:56:23+00:00",
+     "ENGAGEMENT relevé antibes/2026-12-08 · SHA-256 du manifeste bd290d21ad8252bcd8f73faf015f0edd56401b9a069daa1fae36030e84837a2e · archivé 2026-12-08T07:56:56+00:00",
+     "ENGAGEMENT relevé cagnes-sur-mer/2026-12-08 · SHA-256 du manifeste 39193cf1cce53bda07fbc35374db9468f5122c018dc698f9cdf71cbdc14519fc · archivé 2026-12-08T07:57:30+00:00",
+     "ENGAGEMENT relevé menton/2026-12-08 · SHA-256 du manifeste 1edc65b2c56b4b7a6c57ad276023db11445994a5836f774a700f1d77375a7aa5 · archivé 2026-12-08T07:58:03+00:00",
+     "ENGAGEMENT relevé grasse/2026-12-08 · SHA-256 du manifeste 4751289cef8a6f210c985d01f73e4d80cffe272067cc257baf28921a4c7fa674 · archivé 2026-12-08T07:58:36+00:00"
+    ]
+   }
+  }
+ },
+ "beacon": {
+  "chain": "52db9ba70e0cc0f6eaf7803dd07447a1f5477735fd3f661792ba94600c84e971",
+  "round": 34837012,
+  "randomness": "c9ef2036bfdbf9eade7dac7dcdc5b930db96d2d31341aa149675208f267dccfb",
+  "signature": "b0561748ed495da126d135f5319f3dbe74599fd42ece2065d05016f5921c3695cd3cb41191a2f2d28cc082d455634305",
+  "url": "https://api.drand.sh/52db9ba70e0cc0f6eaf7803dd07447a1f5477735fd3f661792ba94600c84e971/public/34837012",
+  "fetched_utc": "2026-12-15T08:41:27+00:00"
+ },
+ "checks_errors": [],
+ "bls_signature_verified": true
+}
