@@ -1,0 +1,26 @@
+{
+ "report_id": "cannes_2026-12-24_20261228T144640Z",
+ "outputs_sha256": {
+  "anomalies.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+  "calculations.csv": "7c844187da7706df256a77a62d1e1307fe445c4e9c16e265e6b3340873ea3a8e",
+  "report.json": "448dfeaa864e0cfa8588c524627b8a5eee5ddcd4374e6d429926443ec910a146",
+  "report.md": "fe3d14bf29756504d7ffc8a09d51271c85dadaf3940515c29d9623254e6153a4"
+ },
+ "snapshot": "snapshots-villes/cannes/2026-12-24",
+ "snapshot_manifest_sha256": "9d0fc5c24b1e254b7803e3b54d95db1d012b081514bb1c3f0ef0510c6653541a",
+ "inputs_sha256": {
+  "agences.csv": "9edbc4bba502a1321a56896be52fb73891c3b66dd9d528eca7516c702cb8986f",
+  "agregats-plateformes.csv": "64eb5682f7da2f8b166268209514bcd381c460731704ce6f5a30d336ed492bc4",
+  "agregats-reference-nice.csv": "3e08930d85088dfb781dcc61c609d631e656d2121981082836137bd7032ad15e",
+  "avis-elementaires.csv": "1771b30e3eff8f5631d3f869d20d7192a4275e27fcdda15c3f3fcf63212d88f5",
+  "criteres-sites.csv": "886048d27798e5381a6542ec18089f019e44eca5824d9f39a04fb3c762ffab79",
+  "lectures.csv": "472f1d879329779dc1bee4fcf3a38e234648ccebafeb7278b40db207c4ed0212",
+  "methode-details.html": "c6ea80158925df25aff1eb9b639d95aa42c652182bad63e7084fc6168fbb20ec",
+  "parametres.json": "0e3dfe68d10c3ad22b49e5a04011becb54d27dfe7f0be7da081f9ee3f25f7d12",
+  "relectures-exceptionnelles.csv": "82ef97640a08ca1370165415418e5c5072802009d7e823a0842a177d8d093f4a",
+  "sources-agences.csv": "a8ef0011b59e04ec8ad52df3e4958d8bfccc30116824b0ccce454d0d512fad8e"
+ },
+ "code_version": "801852a27271eff34a724e395f2431598f0fa73d",
+ "python": "3.12.16",
+ "command": "python -m auditor run snapshots-villes/cannes/2026-12-24"
+}

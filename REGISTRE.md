@@ -2,10 +2,16 @@
 
 Tous les rapports du dépôt, du plus récent au plus ancien, y compris les rapports incomplets, en échec et les tests. Recalculé à chaque exécution ; les rapports eux-mêmes sont dans `reports/`. Ce registre n’est pas une certification du classement (docs/portee-et-limites.md).
 
-206 rapports, dont 13 audits des deux IA et 74 avec attestation Sigstore.
+212 rapports, dont 13 audits des deux IA et 80 avec attestation Sigstore.
 
 | Rapport | Ville | Type | Relevé | Méthode | Calculs | Doublons | Gestion locative | Audit IA | Attestation |
 |---|---|---|---|---|---|---|---|---|---|
+| [grasse_2026-12-24_20261228T144912Z](reports/grasse_2026-12-24_20261228T144912Z/) | Grasse | recalcul | 2026-12-24 | v6 du 18/11/2026 | conforme | non vérifié | — | — | exécution 52318229426 |
+| [menton_2026-12-24_20261228T144837Z](reports/menton_2026-12-24_20261228T144837Z/) | Menton | recalcul | 2026-12-24 | v6 du 18/11/2026 | conforme | non vérifié | — | — | exécution 52318229426 |
+| [cagnes-sur-mer_2026-12-24_20261228T144800Z](reports/cagnes-sur-mer_2026-12-24_20261228T144800Z/) | Cagnes-sur-Mer | recalcul | 2026-12-24 | v6 du 18/11/2026 | conforme | non vérifié | — | — | exécution 52318229426 |
+| [antibes_2026-12-24_20261228T144720Z](reports/antibes_2026-12-24_20261228T144720Z/) | Antibes | recalcul | 2026-12-24 | v6 du 18/11/2026 | conforme | non vérifié | — | — | exécution 52318229426 |
+| [cannes_2026-12-24_20261228T144640Z](reports/cannes_2026-12-24_20261228T144640Z/) | Cannes | recalcul | 2026-12-24 | v6 du 18/11/2026 | conforme | non vérifié | — | — | exécution 52318229426 |
+| [2026-12-24_20261228T144558Z](reports/2026-12-24_20261228T144558Z/) | Nice | recalcul | 2026-12-24 | v6 du 18/11/2026 | conforme | ÉCARTS | conforme | — | exécution 52318229426 |
 | [grasse_2026-12-21_20261222T144406Z](reports/grasse_2026-12-21_20261222T144406Z/) | Grasse | recalcul | 2026-12-21 | v6 du 18/11/2026 | conforme | non vérifié | — | — | exécution 51082704773 |
 | [menton_2026-12-21_20261222T144155Z](reports/menton_2026-12-21_20261222T144155Z/) | Menton | recalcul | 2026-12-21 | v6 du 18/11/2026 | conforme | non vérifié | — | — | exécution 51082704773 |
 | [cagnes-sur-mer_2026-12-21_20261222T143946Z](reports/cagnes-sur-mer_2026-12-21_20261222T143946Z/) | Cagnes-sur-Mer | recalcul | 2026-12-21 | v6 du 18/11/2026 | conforme | non vérifié | — | — | exécution 51082704773 |
