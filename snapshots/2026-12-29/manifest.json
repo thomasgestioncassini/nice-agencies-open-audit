@@ -1,0 +1,217 @@
+{
+ "date_releve": "2026-12-29",
+ "ville": "nice",
+ "fetch": {
+  "started_utc": "2026-12-29T15:22:05+00:00",
+  "base": "https://meilleures-agences-immo-cotedazur.fr",
+  "ville": null,
+  "files": {
+   "parametres.json": {
+    "url": "https://meilleures-agences-immo-cotedazur.fr/methode/reproduction/parametres.json?audit=1798557725",
+    "http_status": 200,
+    "bytes": 1241,
+    "sha256": "dc67c9b20880136d344065751d8ed5c244ad354d5e186ffdde2fe0e1d4bba864",
+    "fetched_utc": "2026-12-29T15:22:05+00:00"
+   },
+   "agences.csv": {
+    "url": "https://meilleures-agences-immo-cotedazur.fr/methode/reproduction/agences.csv?audit=1798557725",
+    "http_status": 200,
+    "bytes": 53583,
+    "sha256": "5925e3108e798c3aa1e618ca5ecf92856c1f3bd41ff56c26fdd13a51d2251cae",
+    "fetched_utc": "2026-12-29T15:22:05+00:00"
+   },
+   "avis-elementaires.csv": {
+    "url": "https://meilleures-agences-immo-cotedazur.fr/methode/reproduction/avis-elementaires.csv?audit=1798557725",
+    "http_status": 200,
+    "bytes": 4270682,
+    "sha256": "ad504cf4bece5c4783912d865b62631ba4b25aecdcd7001587c0f73c8ed6b3b7",
+    "fetched_utc": "2026-12-29T15:22:06+00:00"
+   },
+   "agregats-plateformes.csv": {
+    "url": "https://meilleures-agences-immo-cotedazur.fr/methode/reproduction/agregats-plateformes.csv?audit=1798557725",
+    "http_status": 200,
+    "bytes": 22052,
+    "sha256": "3e08930d85088dfb781dcc61c609d631e656d2121981082836137bd7032ad15e",
+    "fetched_utc": "2026-12-29T15:22:06+00:00"
+   },
+   "criteres-sites.csv": {
+    "url": "https://meilleures-agences-immo-cotedazur.fr/methode/reproduction/criteres-sites.csv?audit=1798557725",
+    "http_status": 200,
+    "bytes": 1105645,
+    "sha256": "a56373973bb57dfedfe15970059846cb4224d3435ace3a3f97ac962f296cee25",
+    "fetched_utc": "2026-12-29T15:22:06+00:00"
+   },
+   "sources-agences.csv": {
+    "url": "https://meilleures-agences-immo-cotedazur.fr/methode/reproduction/sources-agences.csv?audit=1798557725",
+    "http_status": 200,
+    "bytes": 194149,
+    "sha256": "9f7fff3bcb6d48e8e2b1f684a237e4aa972faa851d344ab1aef0b174a52f70a9",
+    "fetched_utc": "2026-12-29T15:22:06+00:00"
+   },
+   "lectures.csv": {
+    "url": "https://meilleures-agences-immo-cotedazur.fr/methode/reproduction/lectures.csv?audit=1798557725",
+    "http_status": 200,
+    "bytes": 372606,
+    "sha256": "da1298c360ae69261116f2d584a57fa002c8cff359d9250db428ec86a6b34b13",
+    "fetched_utc": "2026-12-29T15:22:07+00:00"
+   },
+   "relectures-exceptionnelles.csv": {
+    "url": "https://meilleures-agences-immo-cotedazur.fr/methode/reproduction/relectures-exceptionnelles.csv?audit=1798557725",
+    "http_status": 200,
+    "bytes": 2046,
+    "sha256": "b5806af6283784ed012e4bd3a8f24dc08810088ec0698568e99db24ca94e51c8",
+    "fetched_utc": "2026-12-29T15:22:07+00:00"
+   },
+   "classement-notes.txt": {
+    "url": "https://meilleures-agences-immo-cotedazur.fr/classement-notes.txt?audit=1798557725",
+    "http_status": 200,
+    "bytes": 98107,
+    "sha256": "3ba242800f939b7aa9d6bd3f33968e29b9d956cb65b0db683e9a47bc9b23bf35",
+    "fetched_utc": "2026-12-29T15:22:07+00:00"
+   },
+   "methode-details.html": {
+    "url": "https://meilleures-agences-immo-cotedazur.fr/methode/details/?audit=1798557725",
+    "http_status": 200,
+    "bytes": 113130,
+    "sha256": "4b4a80987b2cac6c763c02806697ccf7894ffd224c9c9a1781c36fd1a735c9ab",
+    "fetched_utc": "2026-12-29T15:22:07+00:00"
+   },
+   "calcul.zip": {
+    "url": "https://meilleures-agences-immo-cotedazur.fr/methode/code/meilleure-agence-nice-calcul.zip?audit=1798557725",
+    "http_status": 200,
+    "bytes": 14387330,
+    "sha256": "cc884ace87aaa590524855973774af7c0377e965f4a6fa4ad6e0c8424a0cd995",
+    "fetched_utc": "2026-12-29T15:22:08+00:00"
+   },
+   "gestion-parametres.json": {
+    "url": "https://meilleures-agences-immo-cotedazur.fr/methode/gestion-locative/reproduction/parametres.json?audit=1798557725",
+    "http_status": 200,
+    "bytes": 791,
+    "sha256": "66ad994eb2044853371e5e4c0e9c4b49c6fd3d2aab1b28c643419a23dd91fa46",
+    "fetched_utc": "2026-12-29T15:22:08+00:00"
+   },
+   "gestion-agences.csv": {
+    "url": "https://meilleures-agences-immo-cotedazur.fr/methode/gestion-locative/reproduction/agences.csv?audit=1798557725",
+    "http_status": 200,
+    "bytes": 46396,
+    "sha256": "4f4e797dedec05cf8e14df6c71dcc1b48a8fea45a1c69bbb6619ede4f5d6ede1",
+    "fetched_utc": "2026-12-29T15:22:08+00:00"
+   },
+   "gestion-avis.csv": {
+    "url": "https://meilleures-agences-immo-cotedazur.fr/methode/gestion-locative/reproduction/avis.csv?audit=1798557725",
+    "http_status": 200,
+    "bytes": 138119,
+    "sha256": "ca1978f71a0448b8691c5909ade4bb2a9c9a843453f6aa908180b24560ec2a16",
+    "fetched_utc": "2026-12-29T15:22:08+00:00"
+   },
+   "gestion-criteres.csv": {
+    "url": "https://meilleures-agences-immo-cotedazur.fr/methode/gestion-locative/reproduction/criteres.csv?audit=1798557725",
+    "http_status": 200,
+    "bytes": 471575,
+    "sha256": "e7b8ec741d947ee1904779cdc7306f110f6b3ee9b76625fd4e22bbe2bc64b9c4",
+    "fetched_utc": "2026-12-29T15:22:09+00:00"
+   },
+   "gestion-methode.html": {
+    "url": "https://meilleures-agences-immo-cotedazur.fr/methode/gestion-locative/?audit=1798557725",
+    "http_status": 200,
+    "bytes": 42702,
+    "sha256": "38b1ec673482075fc3a6ad20eb214656262b11f382ecb7a7f140c3da53a0f41c",
+    "fetched_utc": "2026-12-29T15:22:09+00:00"
+   }
+  },
+  "errors": []
+ },
+ "inputs": {
+  "agences.csv": {
+   "sha256": "5925e3108e798c3aa1e618ca5ecf92856c1f3bd41ff56c26fdd13a51d2251cae",
+   "archive": "agences.csv.gz",
+   "archive_sha256": "9b3b93d6288db56b58e0b86194d6c6960ec2ac2557f5b9298d819ab85b83bf7c"
+  },
+  "agregats-plateformes.csv": {
+   "sha256": "3e08930d85088dfb781dcc61c609d631e656d2121981082836137bd7032ad15e",
+   "archive": "agregats-plateformes.csv.gz",
+   "archive_sha256": "5ecb354c9f3367fdd76d028cbe9f8bbd9b0c92849d7597f3f9fe131a6a89984c"
+  },
+  "avis-elementaires.csv": {
+   "sha256": "ad504cf4bece5c4783912d865b62631ba4b25aecdcd7001587c0f73c8ed6b3b7",
+   "archive": "avis-elementaires.csv.gz",
+   "archive_sha256": "270cf46da53fbc91cf6c2c2d662816d4ab210c5fe9a9adaafd05aea13aa7cae4"
+  },
+  "calcul.zip": {
+   "sha256": "cc884ace87aaa590524855973774af7c0377e965f4a6fa4ad6e0c8424a0cd995",
+   "archive": "calcul.zip.gz",
+   "archive_sha256": "8546b495a2c9c8536cb3377de719b446b16f4502ddc569d1a8e3ee54846b7c3d"
+  },
+  "classement-notes.txt": {
+   "sha256": "3ba242800f939b7aa9d6bd3f33968e29b9d956cb65b0db683e9a47bc9b23bf35",
+   "archive": "classement-notes.txt.gz",
+   "archive_sha256": "42ae7bff01d0444552cfceeba5430ea408afe9ce6ec9e563c30b051156e5e819"
+  },
+  "criteres-sites.csv": {
+   "sha256": "a56373973bb57dfedfe15970059846cb4224d3435ace3a3f97ac962f296cee25",
+   "archive": "criteres-sites.csv.gz",
+   "archive_sha256": "44644c4df60c271efbb1d6c16ada576154f566603092485f336e06256ec9065d"
+  },
+  "gestion-agences.csv": {
+   "sha256": "4f4e797dedec05cf8e14df6c71dcc1b48a8fea45a1c69bbb6619ede4f5d6ede1",
+   "archive": "gestion-agences.csv.gz",
+   "archive_sha256": "ad624a139c0b80815ca8e8ed4a478a190f434a66d0ef8197bad90453afdc75d7"
+  },
+  "gestion-avis.csv": {
+   "sha256": "ca1978f71a0448b8691c5909ade4bb2a9c9a843453f6aa908180b24560ec2a16",
+   "archive": "gestion-avis.csv.gz",
+   "archive_sha256": "7d55ed01bdfe9756b1186f45a44c964acc19328ae123509a23bcc4509fbb2d56"
+  },
+  "gestion-criteres.csv": {
+   "sha256": "e7b8ec741d947ee1904779cdc7306f110f6b3ee9b76625fd4e22bbe2bc64b9c4",
+   "archive": "gestion-criteres.csv.gz",
+   "archive_sha256": "1e51e83141d422f9c691512359d9c9d4b13b14afaf280f738c8f7086c5f28824"
+  },
+  "gestion-methode.html": {
+   "sha256": "38b1ec673482075fc3a6ad20eb214656262b11f382ecb7a7f140c3da53a0f41c",
+   "archive": "gestion-methode.html.gz",
+   "archive_sha256": "c75e749b1ff49be1f9c226c0ab42106dcdb8139a63584c86eb05bc89fffe0a51"
+  },
+  "gestion-parametres.json": {
+   "sha256": "66ad994eb2044853371e5e4c0e9c4b49c6fd3d2aab1b28c643419a23dd91fa46",
+   "archive": "gestion-parametres.json.gz",
+   "archive_sha256": "bbd520349e562a14f1a11e19f25b513d9b30a7b3a09459a581722d70b82127ac"
+  },
+  "lectures.csv": {
+   "sha256": "da1298c360ae69261116f2d584a57fa002c8cff359d9250db428ec86a6b34b13",
+   "archive": "lectures.csv.gz",
+   "archive_sha256": "3c7f0472b884eccfbf0cc4b98558c6c54568669a0005121f7363e31ff31eb45c"
+  },
+  "methode-details.html": {
+   "sha256": "4b4a80987b2cac6c763c02806697ccf7894ffd224c9c9a1781c36fd1a735c9ab",
+   "archive": "methode-details.html.gz",
+   "archive_sha256": "9edc0933f6dcce504bf5b7746bbaf52dbb35c4c106dd4e6cfb99709e3b4e70bb"
+  },
+  "parametres.json": {
+   "sha256": "dc67c9b20880136d344065751d8ed5c244ad354d5e186ffdde2fe0e1d4bba864",
+   "archive": "parametres.json.gz",
+   "archive_sha256": "236da91574ee243806371895b07bd2f3e31933d7ca29aeb42796e007eb7a6d23"
+  },
+  "relectures-exceptionnelles.csv": {
+   "sha256": "b5806af6283784ed012e4bd3a8f24dc08810088ec0698568e99db24ca94e51c8",
+   "archive": "relectures-exceptionnelles.csv.gz",
+   "archive_sha256": "546bec51a369e7b8192fa2a122e902ea2f6453e478783d7eed33f6efadcdf13f"
+  },
+  "sources-agences.csv": {
+   "sha256": "9f7fff3bcb6d48e8e2b1f684a237e4aa972faa851d344ab1aef0b174a52f70a9",
+   "archive": "sources-agences.csv.gz",
+   "archive_sha256": "3f230729d51402075edb279a2b956db66362d1ee8a683bc40837dc4bd38f3a5d"
+  }
+ },
+ "archived_utc": "2026-12-29T15:22:10+00:00",
+ "draw_planned": {
+  "utc": "2027-01-05T06:00:00+00:00",
+  "drand_round": 35441812,
+  "rule": "premier mardi 06:00 UTC après la date du relevé"
+ },
+ "archive_run": {
+  "id": "52551282934",
+  "url": "https://github.com/thomasgestioncassini/nice-agencies-open-audit/actions/runs/52551282934"
+ },
+ "auditor_code": "a7218e3e1f207a6072dd6fd8279295fba2b7d052"
+}
